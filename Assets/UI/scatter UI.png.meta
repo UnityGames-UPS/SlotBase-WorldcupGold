@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: 3acbd5e12f9119d418a917c980a654c6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1024337676983133500
+    second: scatter UI_0
+  - first:
+      213: 3007168049205001080
+    second: scatter UI_1
+  - first:
+      213: -7752201476980421277
+    second: scatter UI_2
+  - first:
+      213: 8636936542042511804
+    second: scatter UI_3
+  - first:
+      213: -3703493320407452644
+    second: scatter UI_4
+  - first:
+      213: -5142341043438754107
+    second: scatter UI_5
+  - first:
+      213: 6118585358655903499
+    second: scatter UI_6
+  - first:
+      213: -9017608982193246131
+    second: scatter UI_7
+  - first:
+      213: 4793961222419967564
+    second: scatter UI_8
+  - first:
+      213: 3106055882996378037
+    second: scatter UI_9
+  - first:
+      213: 623672148606458130
+    second: scatter UI_10
+  - first:
+      213: -4631707843155575255
+    second: scatter UI_11
+  - first:
+      213: 38971494613686895
+    second: scatter UI_12
+  - first:
+      213: -465200521548299836
+    second: scatter UI_13
+  - first:
+      213: 1652529597655325661
+    second: scatter UI_14
+  - first:
+      213: 4800821802929188189
+    second: scatter UI_15
+  - first:
+      213: -7172614256040841053
+    second: scatter UI_16
+  - first:
+      213: -7602420897187945430
+    second: scatter UI_17
+  - first:
+      213: -4014844100963179525
+    second: scatter UI_18
+  - first:
+      213: 2480295755411752451
+    second: scatter UI_19
+  - first:
+      213: -4697467587576454777
+    second: scatter UI_20
+  - first:
+      213: -1106423145188690200
+    second: scatter UI_21
+  - first:
+      213: 6670801233126661553
+    second: scatter UI_22
+  - first:
+      213: -6134307245874881101
+    second: scatter UI_23
+  - first:
+      213: 6295839758522487795
+    second: scatter UI_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: scatter UI_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 25
+        width: 694
+        height: 640
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c35e0a6a0bd273e00800000000000000
+      internalID: 1024337676983133500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scatter UI_1
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 615
+        width: 152
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87bb4c8786b9bb920800000000000000
+      internalID: 3007168049205001080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scatter UI_2
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 657
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36dc25164d5aa6490800000000000000
+      internalID: -7752201476980421277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scatter UI_3
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 571
+        width: 204
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb9d80846009cd770800000000000000
+      internalID: 8636936542042511804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scatter UI_4
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 551
+        width: 73
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14f411727c8a9cc0800000000000000
+      internalID: -3703493320407452644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scatter UI_5
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 615
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c6ebe7f01cb2a8b0800000000000000
+      internalID: -5142341043438754107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scatter UI_6
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 579
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07579e47f499e450800000000000000
+      internalID: 6118585358655903499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scatter UI_7
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 561
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d40fff478640bd280800000000000000
+      internalID: -9017608982193246131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scatter UI_8
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 569
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ee6511552978240800000000000000
+      internalID: 4793961222419967564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scatter UI_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 556
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b9e2867e5dea1b20800000000000000
+      internalID: 3106055882996378037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scatter UI_10
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 547
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2191ef9c38ab7a800800000000000000
+      internalID: 623672148606458130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scatter UI_11
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 489
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e3259a14ed8bfb0800000000000000
+      internalID: -4631707843155575255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scatter UI_12
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 521
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a90dc2e547a8000800000000000000
+      internalID: 38971494613686895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scatter UI_13
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 507
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c189c327964b89f0800000000000000
+      internalID: -465200521548299836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scatter UI_14
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 498
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb9011e9e6fee610800000000000000
+      internalID: 1652529597655325661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scatter UI_15
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 488
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5d6b817ef1ff9240800000000000000
+      internalID: 4800821802929188189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scatter UI_16
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 433
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a078c51651c57c90800000000000000
+      internalID: -7172614256040841053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scatter UI_17
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 295
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a242b1e2976ce7690800000000000000
+      internalID: -7602420897187945430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scatter UI_18
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 281
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3648dcf886848c0800000000000000
+      internalID: -4014844100963179525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scatter UI_19
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 196
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3060a3f29d7cb6220800000000000000
+      internalID: 2480295755411752451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scatter UI_20
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 162
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 781289a0e1e3fceb0800000000000000
+      internalID: -4697467587576454777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scatter UI_21
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 46
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6f1c3f20235a0f0800000000000000
+      internalID: -1106423145188690200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scatter UI_22
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 45
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd90cbc062739c50800000000000000
+      internalID: 6670801233126661553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scatter UI_23
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 43
+        width: 115
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bdd5829f009edaa0800000000000000
+      internalID: -6134307245874881101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scatter UI_24
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 31
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f3938157e05f5750800000000000000
+      internalID: 6295839758522487795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      scatter UI_0: 1024337676983133500
+      scatter UI_1: 3007168049205001080
+      scatter UI_10: 623672148606458130
+      scatter UI_11: -4631707843155575255
+      scatter UI_12: 38971494613686895
+      scatter UI_13: -465200521548299836
+      scatter UI_14: 1652529597655325661
+      scatter UI_15: 4800821802929188189
+      scatter UI_16: -7172614256040841053
+      scatter UI_17: -7602420897187945430
+      scatter UI_18: -4014844100963179525
+      scatter UI_19: 2480295755411752451
+      scatter UI_2: -7752201476980421277
+      scatter UI_20: -4697467587576454777
+      scatter UI_21: -1106423145188690200
+      scatter UI_22: 6670801233126661553
+      scatter UI_23: -6134307245874881101
+      scatter UI_24: 6295839758522487795
+      scatter UI_3: 8636936542042511804
+      scatter UI_4: -3703493320407452644
+      scatter UI_5: -5142341043438754107
+      scatter UI_6: 6118585358655903499
+      scatter UI_7: -9017608982193246131
+      scatter UI_8: 4793961222419967564
+      scatter UI_9: 3106055882996378037
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

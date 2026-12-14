@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 79d1ee0a701b5b64ead9c8fee0b4de53
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6758931098478836226
+    second: Allwinx2_0
+  - first:
+      213: 6154695376611055916
+    second: Allwinx2_1
+  - first:
+      213: 7737556251221624956
+    second: Allwinx2_2
+  - first:
+      213: -5496317096040263671
+    second: Allwinx2_3
+  - first:
+      213: -6352735400789853350
+    second: Allwinx2_4
+  - first:
+      213: 3535943124572059462
+    second: Allwinx2_5
+  - first:
+      213: 8719630942164544426
+    second: Allwinx2_6
+  - first:
+      213: -6709270802286105997
+    second: Allwinx2_7
+  - first:
+      213: 5646401501779575771
+    second: Allwinx2_8
+  - first:
+      213: -8056858658191638132
+    second: Allwinx2_9
+  - first:
+      213: -8146947072187711769
+    second: Allwinx2_10
+  - first:
+      213: 2030163695438016448
+    second: Allwinx2_11
+  - first:
+      213: -5246692344398097482
+    second: Allwinx2_12
+  - first:
+      213: 1933666645198265551
+    second: Allwinx2_13
+  - first:
+      213: 8867797363414628061
+    second: Allwinx2_14
+  - first:
+      213: 4955612373106528379
+    second: Allwinx2_15
+  - first:
+      213: -1637222281482749349
+    second: Allwinx2_16
+  - first:
+      213: 4785405503594271759
+    second: Allwinx2_17
+  - first:
+      213: -7780082946104696237
+    second: Allwinx2_18
+  - first:
+      213: -6706142783337279225
+    second: Allwinx2_19
+  - first:
+      213: -7561032384076371887
+    second: Allwinx2_20
+  - first:
+      213: -3352569649621860872
+    second: Allwinx2_21
+  - first:
+      213: 1045540696531102066
+    second: Allwinx2_22
+  - first:
+      213: 6433881871079509645
+    second: Allwinx2_23
+  - first:
+      213: -6757456663676578990
+    second: Allwinx2_24
+  - first:
+      213: 625519615095399941
+    second: Allwinx2_25
+  - first:
+      213: 682588272136519617
+    second: Allwinx2_26
+  - first:
+      213: -2877933870954973377
+    second: Allwinx2_27
+  - first:
+      213: 3757708901041739225
+    second: Allwinx2_28
+  - first:
+      213: -9119874960195719276
+    second: Allwinx2_29
+  - first:
+      213: 1961558613467187414
+    second: Allwinx2_30
+  - first:
+      213: 2343023951846932125
+    second: Allwinx2_31
+  - first:
+      213: 4272109346971876004
+    second: Allwinx2_32
+  - first:
+      213: -5996319695063696295
+    second: Allwinx2_33
+  - first:
+      213: 5530107013369715561
+    second: Allwinx2_34
+  - first:
+      213: 8663865143839998139
+    second: Allwinx2_35
+  - first:
+      213: -7628931279523793354
+    second: Allwinx2_36
+  - first:
+      213: -6342234677400031845
+    second: Allwinx2_37
+  - first:
+      213: -861150603415046335
+    second: Allwinx2_38
+  - first:
+      213: 3605293200613852574
+    second: Allwinx2_39
+  - first:
+      213: 2555857540595394794
+    second: Allwinx2_40
+  - first:
+      213: -735125400442855495
+    second: Allwinx2_41
+  - first:
+      213: 3036115821330681853
+    second: Allwinx2_42
+  - first:
+      213: 7621490295169066224
+    second: Allwinx2_43
+  - first:
+      213: -2078809535563395587
+    second: Allwinx2_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Allwinx2_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 2
+        width: 697
+        height: 682
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20afb22160c8ccd50800000000000000
+      internalID: 6758931098478836226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_1
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 666
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2914a706ded96550800000000000000
+      internalID: 6154695376611055916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_2
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 668
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c780ba74a62516b60800000000000000
+      internalID: 7737556251221624956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_3
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 665
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9001d9dc8b829b3b0800000000000000
+      internalID: -5496317096040263671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_4
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 672
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b3fdbafcc86d7a0800000000000000
+      internalID: -6352735400789853350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_5
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 664
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6473a1e9981321130800000000000000
+      internalID: 3535943124572059462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_6
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 653
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aabe830b42a520970800000000000000
+      internalID: 8719630942164544426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_7
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 637
+        width: 38
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a26d7a0c1e3e2a0800000000000000
+      internalID: -6709270802286105997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_8
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 629
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3cdccff3c0c5e40800000000000000
+      internalID: 5646401501779575771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_9
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 625
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8105f8ccb9403090800000000000000
+      internalID: -8056858658191638132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_10
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 601
+        width: 67
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eeb75e5dca30fe80800000000000000
+      internalID: -8146947072187711769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_11
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 614
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf2a7eef179c2c10800000000000000
+      internalID: 2030163695438016448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_12
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 604
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3d3666c110037b0800000000000000
+      internalID: -5246692344398097482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_13
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 576
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc501d9193c5da10800000000000000
+      internalID: 1933666645198265551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_14
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 579
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd6797ae7beb01b70800000000000000
+      internalID: 8867797363414628061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_15
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 551
+        width: 31
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b709b87823fd5c440800000000000000
+      internalID: 4955612373106528379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_16
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 590
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5abdd5620b6749e0800000000000000
+      internalID: -1637222281482749349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_17
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 527
+        width: 12
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f049feb83fc296240800000000000000
+      internalID: 4785405503594271759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_18
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 563
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 352ea5af7c7970490800000000000000
+      internalID: -7780082946104696237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 414
+        width: 9
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701d1225baefee2a0800000000000000
+      internalID: -6706142783337279225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_20
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 299
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15827e35b11d11790800000000000000
+      internalID: -7561032384076371887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_21
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 196
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd78859aa74971d0800000000000000
+      internalID: -3352569649621860872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_22
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 127
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27963f659b1828e00800000000000000
+      internalID: 1045540696531102066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_23
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 122
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e058c397db94950800000000000000
+      internalID: 6433881871079509645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_24
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 78
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 253167887f0b832a0800000000000000
+      internalID: -6757456663676578990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_25
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 37
+        width: 106
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 506ecc996ca4ea800800000000000000
+      internalID: 625519615095399941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_26
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 96
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf7b80ca6a097900800000000000000
+      internalID: 682588272136519617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_27
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 63
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f37f9ae64668f08d0800000000000000
+      internalID: -2877933870954973377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_28
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 56
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d59ae71650162430800000000000000
+      internalID: 3757708901041739225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_29
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 40
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49fed89fa02bf6180800000000000000
+      internalID: -9119874960195719276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_30
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 16
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d8c1d98a2bd83b10800000000000000
+      internalID: 1961558613467187414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_31
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 22
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9e711eced7148020800000000000000
+      internalID: 2343023951846932125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_32
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 17
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa72e301d4994b30800000000000000
+      internalID: 4272109346971876004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_33
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 15
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95cbc08d10bc8cca0800000000000000
+      internalID: -5996319695063696295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_34
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 9
+        width: 41
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96b5cc56703eebc40800000000000000
+      internalID: 5530107013369715561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_35
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 19
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb0c878f17b3c3870800000000000000
+      internalID: 8663865143839998139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_36
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 22
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6363e1ccb67902690800000000000000
+      internalID: -7628931279523793354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_37
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 3
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d286bd92bdbf7a0800000000000000
+      internalID: -6342234677400031845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_38
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 3
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1473559b6149c04f0800000000000000
+      internalID: -861150603415046335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_39
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 2
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9548b57013980230800000000000000
+      internalID: 3605293200613852574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_40
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 7
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae821b344ea387320800000000000000
+      internalID: 2555857540595394794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_41
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 3
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf9c39d75f4cc5f0800000000000000
+      internalID: -735125400442855495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_42
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 9
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dffcb53e043722a20800000000000000
+      internalID: 3036115821330681853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_43
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 0
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f4a3a60b09f4c960800000000000000
+      internalID: 7621490295169066224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Allwinx2_44
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 0
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfd8c0dcdb59623e0800000000000000
+      internalID: -2078809535563395587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Allwinx2_0: 6758931098478836226
+      Allwinx2_1: 6154695376611055916
+      Allwinx2_10: -8146947072187711769
+      Allwinx2_11: 2030163695438016448
+      Allwinx2_12: -5246692344398097482
+      Allwinx2_13: 1933666645198265551
+      Allwinx2_14: 8867797363414628061
+      Allwinx2_15: 4955612373106528379
+      Allwinx2_16: -1637222281482749349
+      Allwinx2_17: 4785405503594271759
+      Allwinx2_18: -7780082946104696237
+      Allwinx2_19: -6706142783337279225
+      Allwinx2_2: 7737556251221624956
+      Allwinx2_20: -7561032384076371887
+      Allwinx2_21: -3352569649621860872
+      Allwinx2_22: 1045540696531102066
+      Allwinx2_23: 6433881871079509645
+      Allwinx2_24: -6757456663676578990
+      Allwinx2_25: 625519615095399941
+      Allwinx2_26: 682588272136519617
+      Allwinx2_27: -2877933870954973377
+      Allwinx2_28: 3757708901041739225
+      Allwinx2_29: -9119874960195719276
+      Allwinx2_3: -5496317096040263671
+      Allwinx2_30: 1961558613467187414
+      Allwinx2_31: 2343023951846932125
+      Allwinx2_32: 4272109346971876004
+      Allwinx2_33: -5996319695063696295
+      Allwinx2_34: 5530107013369715561
+      Allwinx2_35: 8663865143839998139
+      Allwinx2_36: -7628931279523793354
+      Allwinx2_37: -6342234677400031845
+      Allwinx2_38: -861150603415046335
+      Allwinx2_39: 3605293200613852574
+      Allwinx2_4: -6352735400789853350
+      Allwinx2_40: 2555857540595394794
+      Allwinx2_41: -735125400442855495
+      Allwinx2_42: 3036115821330681853
+      Allwinx2_43: 7621490295169066224
+      Allwinx2_44: -2078809535563395587
+      Allwinx2_5: 3535943124572059462
+      Allwinx2_6: 8719630942164544426
+      Allwinx2_7: -6709270802286105997
+      Allwinx2_8: 5646401501779575771
+      Allwinx2_9: -8056858658191638132
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

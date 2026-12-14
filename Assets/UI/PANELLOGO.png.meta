@@ -1,0 +1,663 @@
+fileFormatVersion: 2
+guid: c7b0479d5e824e44a8b97294eff97b95
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6925040394276481574
+    second: PANELLOGO_0
+  - first:
+      213: -4606555364547502834
+    second: PANELLOGO_1
+  - first:
+      213: -3981830487454105852
+    second: PANELLOGO_2
+  - first:
+      213: 5464201499777007211
+    second: PANELLOGO_3
+  - first:
+      213: -8530883018151039748
+    second: PANELLOGO_4
+  - first:
+      213: 3767496852232822931
+    second: PANELLOGO_5
+  - first:
+      213: -6863433790515986333
+    second: PANELLOGO_6
+  - first:
+      213: -3795254005899940906
+    second: PANELLOGO_7
+  - first:
+      213: -3558048022639559215
+    second: PANELLOGO_8
+  - first:
+      213: -8059476312283211432
+    second: PANELLOGO_9
+  - first:
+      213: 724078198818476919
+    second: PANELLOGO_10
+  - first:
+      213: 8010822000969940617
+    second: PANELLOGO_11
+  - first:
+      213: 4993520637082374749
+    second: PANELLOGO_12
+  - first:
+      213: -3414562603820560384
+    second: PANELLOGO_13
+  - first:
+      213: -4550418439567098396
+    second: PANELLOGO_14
+  - first:
+      213: 5424897409164068424
+    second: PANELLOGO_15
+  - first:
+      213: 7081324379611040476
+    second: PANELLOGO_16
+  - first:
+      213: -1608921628917841520
+    second: PANELLOGO_17
+  - first:
+      213: -4983092010254158640
+    second: PANELLOGO_18
+  - first:
+      213: -6681229118992431641
+    second: PANELLOGO_19
+  - first:
+      213: -1996528916532872364
+    second: PANELLOGO_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PANELLOGO_0
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 881
+        width: 494
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62aa4145c8faa1060800000000000000
+      internalID: 6925040394276481574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANELLOGO_1
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 1038
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0dd9f17d4a3210c0800000000000000
+      internalID: -4606555364547502834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANELLOGO_2
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 1040
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f3a7fa442bdb8c0800000000000000
+      internalID: -3981830487454105852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANELLOGO_3
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 1029
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e7d5f305eb4db40800000000000000
+      internalID: 5464201499777007211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANELLOGO_4
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 893
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfce1b2f7173c9980800000000000000
+      internalID: -8530883018151039748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANELLOGO_5
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 897
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3906db11d66d84430800000000000000
+      internalID: 3767496852232822931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANELLOGO_6
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 900
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 360c1e0e45f20c0a0800000000000000
+      internalID: -6863433790515986333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANELLOGO_7
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 896
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dba4f9f69c845bc0800000000000000
+      internalID: -3795254005899940906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANELLOGO_8
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 892
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ddb9ccbc264f9ec0800000000000000
+      internalID: -3558048022639559215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANELLOGO_9
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 884
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8591fa2befcf62090800000000000000
+      internalID: -8059476312283211432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANELLOGO_10
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 893
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7731e2619417c0a00800000000000000
+      internalID: 724078198818476919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANELLOGO_11
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 894
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e72beaa282c2f60800000000000000
+      internalID: 8010822000969940617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANELLOGO_12
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 900
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5290e7009c8c4540800000000000000
+      internalID: 4993520637082374749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANELLOGO_13
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 900
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00051f727690d90d0800000000000000
+      internalID: -3414562603820560384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANELLOGO_14
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 881
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed3732d98aa9d0c0800000000000000
+      internalID: -4550418439567098396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANELLOGO_15
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 886
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8464928837b194b40800000000000000
+      internalID: 5424897409164068424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANELLOGO_16
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 881
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda870a310be54260800000000000000
+      internalID: 7081324379611040476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANELLOGO_17
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 881
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 091c8ec8d46fba9e0800000000000000
+      internalID: -1608921628917841520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANELLOGO_18
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 886
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d4b6bdd73088dab0800000000000000
+      internalID: -4983092010254158640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANELLOGO_19
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 884
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5c573d3818743a0800000000000000
+      internalID: -6681229118992431641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANELLOGO_20
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 882
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b334a4787ea44e0800000000000000
+      internalID: -1996528916532872364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PANELLOGO_0: 6925040394276481574
+      PANELLOGO_1: -4606555364547502834
+      PANELLOGO_10: 724078198818476919
+      PANELLOGO_11: 8010822000969940617
+      PANELLOGO_12: 4993520637082374749
+      PANELLOGO_13: -3414562603820560384
+      PANELLOGO_14: -4550418439567098396
+      PANELLOGO_15: 5424897409164068424
+      PANELLOGO_16: 7081324379611040476
+      PANELLOGO_17: -1608921628917841520
+      PANELLOGO_18: -4983092010254158640
+      PANELLOGO_19: -6681229118992431641
+      PANELLOGO_2: -3981830487454105852
+      PANELLOGO_20: -1996528916532872364
+      PANELLOGO_3: 5464201499777007211
+      PANELLOGO_4: -8530883018151039748
+      PANELLOGO_5: 3767496852232822931
+      PANELLOGO_6: -6863433790515986333
+      PANELLOGO_7: -3795254005899940906
+      PANELLOGO_8: -3558048022639559215
+      PANELLOGO_9: -8059476312283211432
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
