@@ -35292,16 +35292,16 @@ MonoBehaviour:
     - {fileID: 1184233972}
   symbolWildSprite: {fileID: 5972920332032870460, guid: 78fb9136a59d6ef43832ac8b4d081ccd, type: 3}
   symbolScatterSprite: {fileID: -175910663573133777, guid: bdfea67036afee04796325d9f3b52fbf, type: 3}
-  symbolMummySprite: {fileID: 5809860778507736624, guid: fdba43e1672d0fb4aa9dadb550789f42, type: 3}
-  symbolGoblinSprite: {fileID: -9144408951345413445, guid: 1edd4d130d06df24d85a6eccfd85f58b, type: 3}
-  symbolVampireSprite: {fileID: 9012149309557271478, guid: a036c552f5641184c8fda9517c473bf4, type: 3}
-  symbolWerewolfSprite: {fileID: -194356074185171178, guid: c05c2b426e8ccbf4089cd13f9188e53d, type: 3}
+  symbolWorldCupSprite: {fileID: 5809860778507736624, guid: fdba43e1672d0fb4aa9dadb550789f42, type: 3}
+  symbolMedalSprite: {fileID: -9144408951345413445, guid: 1edd4d130d06df24d85a6eccfd85f58b, type: 3}
+  symbolShirtSprite: {fileID: 9012149309557271478, guid: a036c552f5641184c8fda9517c473bf4, type: 3}
+  symbolBallWingSprite: {fileID: -194356074185171178, guid: c05c2b426e8ccbf4089cd13f9188e53d, type: 3}
   symbolASprite: {fileID: -8680797543115379092, guid: 4f08d54c2d61ef541b0ca74c5a6f0737, type: 3}
   symbolKSprite: {fileID: 1646720447909147354, guid: 618bfb8a7083c414eb9b79bbbcaa1d13, type: 3}
   symbolQSprite: {fileID: -3859272008004827343, guid: 4f3abee6842422b4d96d5e5ba0502776, type: 3}
   symbolJSprite: {fileID: -581286770295223724, guid: 2cfd42c2951950049a43890c86d71bd1, type: 3}
   symbolTenSprite: {fileID: 3431137360805406265, guid: 3ad4939e089c4a140993c1b8da4fe0c5, type: 3}
-  symbolNineSprite: {fileID: 1441323368292921644, guid: f87e04a41a2e7d74c80f1348bf3fc75e, type: 3}
+  symbolKickBallSprite: {fileID: 1441323368292921644, guid: f87e04a41a2e7d74c80f1348bf3fc75e, type: 3}
   reelTransforms:
   - {fileID: 682958188}
   - {fileID: 501705546}

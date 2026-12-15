@@ -36,16 +36,16 @@ public class SlotView : MonoBehaviour
     [Header("Symbol Sprites - Assign by Name")]
     [FormerlySerializedAs("spriteLantern"), SerializeField] private Sprite symbolWildSprite;       // ID: 0
     [FormerlySerializedAs("spriteHammer"), SerializeField] private Sprite symbolScatterSprite;    // ID: 1
-    [SerializeField] private Sprite symbolMummySprite;       // ID: 2
-    [SerializeField] private Sprite symbolGoblinSprite;      // ID: 3
-    [SerializeField] private Sprite symbolVampireSprite;     // ID: 4
-    [SerializeField] private Sprite symbolWerewolfSprite;    // ID: 5
+    [SerializeField] private Sprite symbolWorldCupSprite;       // ID: 2
+    [SerializeField] private Sprite symbolMedalSprite;      // ID: 3
+    [SerializeField] private Sprite symbolShirtSprite;     // ID: 4
+    [SerializeField] private Sprite symbolBallWingSprite;    // ID: 5
     [SerializeField] private Sprite symbolASprite;           // ID: 6
     [SerializeField] private Sprite symbolKSprite;           // ID: 7
     [SerializeField] private Sprite symbolQSprite;           // ID: 8
     [SerializeField] private Sprite symbolJSprite;           // ID: 9
     [SerializeField] private Sprite symbolTenSprite;         // ID: 10
-    [SerializeField] private Sprite symbolNineSprite;        // ID: 11
+    [SerializeField] private Sprite symbolKickBallSprite;        // ID: 11
 
     // Internal array built from named sprites
     private Sprite[] symbolSprites;
@@ -509,16 +509,16 @@ public class SlotView : MonoBehaviour
         symbolSprites = new Sprite[12];
         symbolSprites[0] = symbolWildSprite;
         symbolSprites[1] = symbolScatterSprite;
-        symbolSprites[2] = symbolMummySprite;
-        symbolSprites[3] = symbolGoblinSprite;
-        symbolSprites[4] = symbolVampireSprite;
-        symbolSprites[5] = symbolWerewolfSprite;
+        symbolSprites[2] = symbolWorldCupSprite;
+        symbolSprites[3] = symbolMedalSprite;
+        symbolSprites[4] = symbolShirtSprite;
+        symbolSprites[5] = symbolBallWingSprite;
         symbolSprites[6] = symbolASprite;
         symbolSprites[7] = symbolKSprite;
         symbolSprites[8] = symbolQSprite;
         symbolSprites[9] = symbolJSprite;
         symbolSprites[10] = symbolTenSprite;
-        symbolSprites[11] = symbolNineSprite;
+        symbolSprites[11] = symbolKickBallSprite;
 
         // Validate
         for (int i = 0; i < symbolSprites.Length; i++)
