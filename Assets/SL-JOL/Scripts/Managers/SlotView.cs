@@ -35,18 +35,20 @@ public class SlotView : MonoBehaviour
 
     [Header("Symbol Sprites - Assign by Name")]
     [FormerlySerializedAs("spriteLantern"), SerializeField] private Sprite symbolWildSprite;       // ID: 0
-    [FormerlySerializedAs("spriteHammer"), SerializeField] private Sprite symbolScatterSprite;    // ID: 1
-    [SerializeField] private Sprite symbolWorldCupSprite;       // ID: 2
+    [FormerlySerializedAs("spriteHammer"), SerializeField] private Sprite symbolWorldCupSprite;    // ID: 1
+    [SerializeField] private Sprite symbolBallWingSprite;       // ID: 2
     [SerializeField] private Sprite symbolMedalSprite;      // ID: 3
     [SerializeField] private Sprite symbolShirtSprite;     // ID: 4
-    [SerializeField] private Sprite symbolBallWingSprite;    // ID: 5
-    [SerializeField] private Sprite symbolASprite;           // ID: 6
-    [SerializeField] private Sprite symbolKSprite;           // ID: 7
-    [SerializeField] private Sprite symbolQSprite;           // ID: 8
-    [SerializeField] private Sprite symbolJSprite;           // ID: 9
-    [SerializeField] private Sprite symbolTenSprite;         // ID: 10
-    [SerializeField] private Sprite symbolKickBallSprite;        // ID: 11
-
+    [SerializeField] private Sprite symbolWhistleSprite;    // ID: 5
+    [SerializeField] private Sprite symbolShoes1Sprite;           // ID: 6
+    [SerializeField] private Sprite symbolASprite;           // ID: 7
+    [SerializeField] private Sprite symbolKSprite;           // ID: 8
+    [SerializeField] private Sprite symbolQSprite;           // ID: 9
+    [SerializeField] private Sprite symbolJSprite;         // ID: 10
+    [SerializeField] private Sprite symbolTenSprite;        // ID: 11
+    [SerializeField] private Sprite symbolKickBallSprite;      // ID: 12
+    [SerializeField] private Sprite symbolShoesBallSprite;        // ID: 13
+    [SerializeField] private Sprite symbolScatterSprite;    // ID: 14
     // Internal array built from named sprites
     private Sprite[] symbolSprites;
 

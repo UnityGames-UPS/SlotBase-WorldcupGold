@@ -41,21 +41,160 @@ MonoBehaviour:
   m_GameObject: {fileID: 5836156470373647301}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a2e75989bcd4b4f2a98f26e98b7677a3, type: 3}
+  m_Script: {fileID: 11500000, guid: fa837be222cc14ccfaddffe4c61c71d8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CoinFountainPool
-  InitialCount: 20
-  PrefabToPool: {fileID: 7577211889013197533, guid: 86592076f6b8e49c2820369dd513aa40, type: 3}
-  ParentTransform: {fileID: 0}
-  ItemsInUse: []
-  spawnOrigin: {fileID: 0}
-  coinsPerBatch: 2
-  batchInterval: 0.2
-  coinFadeInDuration: 0.4
-  fallToY: -800
-  riseRange: {x: 400, y: 700}
-  driftXRange: {x: 400, y: 1000}
-  upDurationRange: {x: 0.45, y: 0.7}
-  downDurationRange: {x: 0.5, y: 0.8}
-  upEase: 6
-  downEase: 5
+  gameManager: {fileID: 0}
+  popupManager: {fileID: 0}
+  jsFunctCalls: {fileID: 0}
+  gameScreen: {fileID: 0}
+  betAmountText: {fileID: 0}
+  betPlusButton: {fileID: 0}
+  betMinusButton: {fileID: 0}
+  betAmountTextPortrait: {fileID: 0}
+  betPlusButtonPortrait: {fileID: 0}
+  betMinusButtonPortrait: {fileID: 0}
+  balanceText: {fileID: 0}
+  winAmountText: {fileID: 0}
+  winTextObject: {fileID: 0}
+  goodLuckObject: {fileID: 0}
+  balanceTextPortrait: {fileID: 0}
+  winAmountTextPortrait: {fileID: 0}
+  winTextObjectPortrait: {fileID: 0}
+  goodLuckObjectPortrait: {fileID: 0}
+  wheelScreen: {fileID: 0}
+  wheelSpinButton: {fileID: 0}
+  wheelSpinButton2: {fileID: 0}
+  wheelTitleTransform: {fileID: 0}
+  wheelTitleObjects: []
+  transitionBackFilm: {fileID: 0}
+  wheelCoinFountain: {fileID: 0}
+  wheelAnticlockwiseRotatingObject: {fileID: 0}
+  wheelRotationDuration: 8
+  wheelSpinButtonPortrait: {fileID: 0}
+  wheelSpinButtonPortrait2: {fileID: 0}
+  wheelTitleTransformPortrait: {fileID: 0}
+  universalWinPopup: {fileID: 0}
+  universalWinPopupRect: {fileID: 0}
+  uwpCongratulationsTitle: {fileID: 0}
+  uwpYouWonSubtitle: {fileID: 0}
+  uwpWinAmountText: {fileID: 0}
+  uwpFreeSpinCountText: {fileID: 0}
+  uwpFreeSpinObject: {fileID: 0}
+  uwpTakeButton: {fileID: 0}
+  uwpTakeButtonPortrait: {fileID: 0}
+  starFountain: {fileID: 0}
+  spinButton: {fileID: 0}
+  stopButton: {fileID: 0}
+  spinButtonPortrait: {fileID: 0}
+  stopButtonPortrait: {fileID: 0}
+  autoSpinStopButton: {fileID: 0}
+  autoSpinRemainingText: {fileID: 0}
+  autoSpinStopButtonPortrait: {fileID: 0}
+  autoSpinRemainingTextPortrait: {fileID: 0}
+  autoPlayPanel: {fileID: 0}
+  autoPlayPanelRect: {fileID: 0}
+  autoPlayCloseButton: {fileID: 0}
+  autoPlay10Button: {fileID: 0}
+  autoPlay50Button: {fileID: 0}
+  autoPlay100Button: {fileID: 0}
+  autoPlay200Button: {fileID: 0}
+  autoPlay500Button: {fileID: 0}
+  autoPlayInfiniteButton: {fileID: 0}
+  autoPlayPanelPortrait: {fileID: 0}
+  autoPlayPanelRectPortrait: {fileID: 0}
+  autoPlayCloseButtonPortrait: {fileID: 0}
+  autoPlay10ButtonPortrait: {fileID: 0}
+  autoPlay50ButtonPortrait: {fileID: 0}
+  autoPlay100ButtonPortrait: {fileID: 0}
+  autoPlay200ButtonPortrait: {fileID: 0}
+  autoPlay500ButtonPortrait: {fileID: 0}
+  autoPlayInfiniteButtonPortrait: {fileID: 0}
+  settingsPanel: {fileID: 0}
+  settingsPanelRect: {fileID: 0}
+  settingsOpenButton: {fileID: 0}
+  settingsCloseButton: {fileID: 0}
+  settingsBgCloseButton: {fileID: 0}
+  gameQuitButton: {fileID: 0}
+  settingsPanelPortrait: {fileID: 0}
+  settingsPanelRectPortrait: {fileID: 0}
+  settingsOpenButtonPortrait: {fileID: 0}
+  settingsCloseButtonPortrait: {fileID: 0}
+  settingsBgCloseButtonPortrait: {fileID: 0}
+  gameQuitButtonPortrait: {fileID: 0}
+  normalSpeedButton: {fileID: 0}
+  turboSpeedButton: {fileID: 0}
+  quickSpeedButton: {fileID: 0}
+  normalSpeedButtonPortrait: {fileID: 0}
+  turboSpeedButtonPortrait: {fileID: 0}
+  quickSpeedButtonPortrait: {fileID: 0}
+  soundPanel: {fileID: 0}
+  soundPanelRect: {fileID: 0}
+  musicSlider: {fileID: 0}
+  sfxSlider: {fileID: 0}
+  soundPanelCloseButton: {fileID: 0}
+  soundPanelOpenButton: {fileID: 0}
+  soundPanelOpenButtonPortrait: {fileID: 0}
+  gameRulesPanel: {fileID: 0}
+  gameRulesPanelRect: {fileID: 0}
+  gameRulesOpenButton: {fileID: 0}
+  gameRulesBackButton: {fileID: 0}
+  gameRulesOpenButtonPortrait: {fileID: 0}
+  guidePanel: {fileID: 0}
+  guidePanelRect: {fileID: 0}
+  guideOpenButton: {fileID: 0}
+  guideBackButton: {fileID: 0}
+  guideOpenButtonPortrait: {fileID: 0}
+  totalLineCountText: {fileID: 0}
+  totalLineCountTextPortrait: {fileID: 0}
+  ruleSymbol0Text: {fileID: 0}
+  ruleSymbol1Text: {fileID: 0}
+  ruleSymbol2Text: {fileID: 0}
+  ruleSymbol3Text: {fileID: 0}
+  ruleSymbol4Text: {fileID: 0}
+  ruleSymbol5Text: {fileID: 0}
+  ruleSymbol6Text: {fileID: 0}
+  ruleSymbol7Text: {fileID: 0}
+  ruleSymbol8Text: {fileID: 0}
+  ruleSymbol9Text: {fileID: 0}
+  freeGamesFeaturePanel: {fileID: 0}
+  freeGamesStartPanel: {fileID: 0}
+  freeGamesMidPanel: {fileID: 0}
+  gameLogo: {fileID: 0}
+  freeGamesEndPanel: {fileID: 0}
+  freeGamesBlackFilm: {fileID: 0}
+  freeGamesBrokenGlass: {fileID: 0}
+  landscapeGreyFilm: {fileID: 0}
+  portraitGreyFilm: {fileID: 0}
+  freeGamesStartButtonLandscape: {fileID: 0}
+  freeGamesStartButtonPortrait: {fileID: 0}
+  freeGamesTakeButtonLandscape: {fileID: 0}
+  freeGamesTakeButtonPortrait: {fileID: 0}
+  freeGamesContinueButton: {fileID: 0}
+  freeGamesEndTitle: {fileID: 0}
+  freeGamesRemainingSpriteText: {fileID: 0}
+  freeGamesGameWinSpriteText: {fileID: 0}
+  freeGamesFeatureWinSpriteText: {fileID: 0}
+  freeGamesTotalWinSpriteText: {fileID: 0}
+  freeGamesAmountCountDuration: 2
+  freeGamesStartDisplayDuration: 3
+  pingText: {fileID: 0}
+  pingTextPortrait: {fileID: 0}
+  grandJackpotText: {fileID: 0}
+  majorJackpotText: {fileID: 0}
+  minorJackpotText: {fileID: 0}
+  miniJackpotText: {fileID: 0}
+  grandJackpotTextPortrait: {fileID: 0}
+  majorJackpotTextPortrait: {fileID: 0}
+  minorJackpotTextPortrait: {fileID: 0}
+  miniJackpotTextPortrait: {fileID: 0}
+  grandJackpotIconPortrait: {fileID: 0}
+  majorJackpotIconPortrait: {fileID: 0}
+  minorJackpotIconPortrait: {fileID: 0}
+  miniJackpotIconPortrait: {fileID: 0}
+  expandButton: {fileID: 0}
+  shrinkButton: {fileID: 0}
+  expandButtonPortrait: {fileID: 0}
+  shrinkButtonPortrait: {fileID: 0}
+  rapidStopCooldown: 1
+  uwpAutoCloseDelay: 5
