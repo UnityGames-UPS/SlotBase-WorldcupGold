@@ -1,0 +1,8 @@
+ultrabigwin.png
+size:1085,164
+filter:Linear,Linear
+pma:true
+glow_yellow
+bounds:923,2,160,160
+ultra_bigwin
+bounds:2,24,919,138

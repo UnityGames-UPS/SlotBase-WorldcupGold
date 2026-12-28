@@ -1,0 +1,4342 @@
+fileFormatVersion: 2
+guid: 40cbff49925045943b1bbfde107f097f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7170711015385238318
+    second: SHOESBALL_0
+  - first:
+      213: 2846318978661892040
+    second: SHOESBALL_1
+  - first:
+      213: 3160888771972361232
+    second: SHOESBALL_2
+  - first:
+      213: -1597646417380178779
+    second: SHOESBALL_3
+  - first:
+      213: -7564657703102837950
+    second: SHOESBALL_4
+  - first:
+      213: -7718135387331250912
+    second: SHOESBALL_5
+  - first:
+      213: 3838617511281679289
+    second: SHOESBALL_6
+  - first:
+      213: -7295866332690290788
+    second: SHOESBALL_7
+  - first:
+      213: -6750881368835445257
+    second: SHOESBALL_8
+  - first:
+      213: 7075303849659132031
+    second: SHOESBALL_9
+  - first:
+      213: -4290535614661999621
+    second: SHOESBALL_10
+  - first:
+      213: -2046779413598790580
+    second: SHOESBALL_11
+  - first:
+      213: 467596510148540452
+    second: SHOESBALL_12
+  - first:
+      213: -1656217179656365268
+    second: SHOESBALL_13
+  - first:
+      213: -6669493561545721725
+    second: SHOESBALL_14
+  - first:
+      213: -8370892223916935503
+    second: SHOESBALL_15
+  - first:
+      213: 7215735189054138755
+    second: SHOESBALL_16
+  - first:
+      213: -2440281892796626573
+    second: SHOESBALL_17
+  - first:
+      213: -934582094185049303
+    second: SHOESBALL_18
+  - first:
+      213: 3362608274024969752
+    second: SHOESBALL_19
+  - first:
+      213: -8650951011590115902
+    second: SHOESBALL_20
+  - first:
+      213: 4602448879087000471
+    second: SHOESBALL_21
+  - first:
+      213: -8021190806394523788
+    second: SHOESBALL_22
+  - first:
+      213: -582541944348347362
+    second: SHOESBALL_23
+  - first:
+      213: -8851055885088674499
+    second: SHOESBALL_24
+  - first:
+      213: 2311595971597332132
+    second: SHOESBALL_25
+  - first:
+      213: -7808512806307318645
+    second: SHOESBALL_26
+  - first:
+      213: 2896580086963664870
+    second: SHOESBALL_27
+  - first:
+      213: -6559903431026065407
+    second: SHOESBALL_28
+  - first:
+      213: -4337749550032397789
+    second: SHOESBALL_29
+  - first:
+      213: -5964404430467931158
+    second: SHOESBALL_30
+  - first:
+      213: -1827735134703776394
+    second: SHOESBALL_31
+  - first:
+      213: -3867923181036527499
+    second: SHOESBALL_32
+  - first:
+      213: -7189369208218361710
+    second: SHOESBALL_33
+  - first:
+      213: -5178530232946046895
+    second: SHOESBALL_34
+  - first:
+      213: 117372426551974800
+    second: SHOESBALL_35
+  - first:
+      213: 2471203767839069313
+    second: SHOESBALL_36
+  - first:
+      213: -1789656170334535670
+    second: SHOESBALL_37
+  - first:
+      213: -4535184505498815448
+    second: SHOESBALL_38
+  - first:
+      213: 4574512681929033134
+    second: SHOESBALL_39
+  - first:
+      213: -7279725114423610813
+    second: SHOESBALL_40
+  - first:
+      213: -7477862179373403882
+    second: SHOESBALL_41
+  - first:
+      213: 4941297822354513111
+    second: SHOESBALL_42
+  - first:
+      213: -1548854658270176542
+    second: SHOESBALL_43
+  - first:
+      213: -7060575253714961654
+    second: SHOESBALL_44
+  - first:
+      213: 3344664660243149634
+    second: SHOESBALL_45
+  - first:
+      213: -7645154284353752024
+    second: SHOESBALL_46
+  - first:
+      213: -9198234722103042597
+    second: SHOESBALL_47
+  - first:
+      213: -4607112820099044869
+    second: SHOESBALL_48
+  - first:
+      213: 1779049137463122422
+    second: SHOESBALL_49
+  - first:
+      213: 5796256114202225085
+    second: SHOESBALL_50
+  - first:
+      213: -867101793094650278
+    second: SHOESBALL_51
+  - first:
+      213: -5681615095887698473
+    second: SHOESBALL_52
+  - first:
+      213: -4170358153939317475
+    second: SHOESBALL_53
+  - first:
+      213: -1187095973637830100
+    second: SHOESBALL_54
+  - first:
+      213: -7270510102703987970
+    second: SHOESBALL_55
+  - first:
+      213: -3251927333486644645
+    second: SHOESBALL_56
+  - first:
+      213: -4326268943323387046
+    second: SHOESBALL_57
+  - first:
+      213: -6548243435156263101
+    second: SHOESBALL_58
+  - first:
+      213: -3863671177939490750
+    second: SHOESBALL_59
+  - first:
+      213: 4087712905033915783
+    second: SHOESBALL_60
+  - first:
+      213: -2103542480687955377
+    second: SHOESBALL_61
+  - first:
+      213: -3266338125461874740
+    second: SHOESBALL_62
+  - first:
+      213: -350208197949142448
+    second: SHOESBALL_63
+  - first:
+      213: 1513124872829158970
+    second: SHOESBALL_64
+  - first:
+      213: 6207630415233176789
+    second: SHOESBALL_65
+  - first:
+      213: -4135876578121014398
+    second: SHOESBALL_66
+  - first:
+      213: -2073135057432626921
+    second: SHOESBALL_67
+  - first:
+      213: -6212298542142931840
+    second: SHOESBALL_68
+  - first:
+      213: -1738793341058027835
+    second: SHOESBALL_69
+  - first:
+      213: 2411129548563904761
+    second: SHOESBALL_70
+  - first:
+      213: 6910715359331919558
+    second: SHOESBALL_71
+  - first:
+      213: -6286476095386214407
+    second: SHOESBALL_72
+  - first:
+      213: -1741151802339728879
+    second: SHOESBALL_73
+  - first:
+      213: -4182454687963240028
+    second: SHOESBALL_74
+  - first:
+      213: -4465270772461387259
+    second: SHOESBALL_75
+  - first:
+      213: 1649936862695679291
+    second: SHOESBALL_76
+  - first:
+      213: -7670034924694960402
+    second: SHOESBALL_77
+  - first:
+      213: -4463731171529241146
+    second: SHOESBALL_78
+  - first:
+      213: 7337096033438134009
+    second: SHOESBALL_79
+  - first:
+      213: -2642461594765279643
+    second: SHOESBALL_80
+  - first:
+      213: -700870235377843976
+    second: SHOESBALL_81
+  - first:
+      213: 4687225869474777373
+    second: SHOESBALL_82
+  - first:
+      213: -7939303429726263890
+    second: SHOESBALL_83
+  - first:
+      213: 8606155575325017529
+    second: SHOESBALL_84
+  - first:
+      213: 4867056664143099249
+    second: SHOESBALL_85
+  - first:
+      213: 8365426205189133776
+    second: SHOESBALL_86
+  - first:
+      213: 7094139461665625011
+    second: SHOESBALL_87
+  - first:
+      213: 1416058561625680348
+    second: SHOESBALL_88
+  - first:
+      213: -1226544284266749779
+    second: SHOESBALL_89
+  - first:
+      213: -550635192408371432
+    second: SHOESBALL_90
+  - first:
+      213: 6213184653464623468
+    second: SHOESBALL_91
+  - first:
+      213: 6108451544333510406
+    second: SHOESBALL_92
+  - first:
+      213: -7701530537060379308
+    second: SHOESBALL_93
+  - first:
+      213: -6987732308543888232
+    second: SHOESBALL_94
+  - first:
+      213: 9180054134251019557
+    second: SHOESBALL_95
+  - first:
+      213: 3021675886365136730
+    second: SHOESBALL_96
+  - first:
+      213: 3825958971313856392
+    second: SHOESBALL_97
+  - first:
+      213: -8666694262047025565
+    second: SHOESBALL_98
+  - first:
+      213: 2493207931541335201
+    second: SHOESBALL_99
+  - first:
+      213: 5432447770481918888
+    second: SHOESBALL_100
+  - first:
+      213: -2757966881338943603
+    second: SHOESBALL_101
+  - first:
+      213: 5886631577366262196
+    second: SHOESBALL_102
+  - first:
+      213: -283103904104562640
+    second: SHOESBALL_103
+  - first:
+      213: -495031800964471742
+    second: SHOESBALL_104
+  - first:
+      213: -8545427113829516758
+    second: SHOESBALL_105
+  - first:
+      213: -3523871841007650599
+    second: SHOESBALL_106
+  - first:
+      213: -12549497162049070
+    second: SHOESBALL_107
+  - first:
+      213: -1655567007735279390
+    second: SHOESBALL_108
+  - first:
+      213: -1237098824147766920
+    second: SHOESBALL_109
+  - first:
+      213: -5246491916670187198
+    second: SHOESBALL_110
+  - first:
+      213: 8445203128598324085
+    second: SHOESBALL_111
+  - first:
+      213: 8542378892910059222
+    second: SHOESBALL_112
+  - first:
+      213: -3309884172995997404
+    second: SHOESBALL_113
+  - first:
+      213: -7634508607027623541
+    second: SHOESBALL_114
+  - first:
+      213: 8892244005711220197
+    second: SHOESBALL_115
+  - first:
+      213: -7644625602392322607
+    second: SHOESBALL_116
+  - first:
+      213: 2687722784217647327
+    second: SHOESBALL_117
+  - first:
+      213: -641401266651541253
+    second: SHOESBALL_118
+  - first:
+      213: 7217222809963102283
+    second: SHOESBALL_119
+  - first:
+      213: -5809703823413176546
+    second: SHOESBALL_120
+  - first:
+      213: -6315076108082158490
+    second: SHOESBALL_121
+  - first:
+      213: -312806495095941856
+    second: SHOESBALL_122
+  - first:
+      213: 4736828650823676885
+    second: SHOESBALL_123
+  - first:
+      213: -3097974026958764677
+    second: SHOESBALL_124
+  - first:
+      213: 1356629286176376481
+    second: SHOESBALL_125
+  - first:
+      213: 7247180231146114870
+    second: SHOESBALL_126
+  - first:
+      213: -8297962739635622284
+    second: SHOESBALL_127
+  - first:
+      213: -4331244439096231548
+    second: SHOESBALL_128
+  - first:
+      213: -7154014111896424053
+    second: SHOESBALL_129
+  - first:
+      213: -3904449468693550802
+    second: SHOESBALL_130
+  - first:
+      213: -8442430996258556819
+    second: SHOESBALL_131
+  - first:
+      213: -2630456781623311212
+    second: SHOESBALL_132
+  - first:
+      213: 2551283697350659412
+    second: SHOESBALL_133
+  - first:
+      213: -582973104381048115
+    second: SHOESBALL_134
+  - first:
+      213: -3389682245235478644
+    second: SHOESBALL_135
+  - first:
+      213: -4443718842422353380
+    second: SHOESBALL_136
+  - first:
+      213: -8951572094013711829
+    second: SHOESBALL_137
+  - first:
+      213: -8162366112142522922
+    second: SHOESBALL_138
+  - first:
+      213: 9007161364529060724
+    second: SHOESBALL_139
+  - first:
+      213: -5007823050895980796
+    second: SHOESBALL_140
+  - first:
+      213: 7612383091686085452
+    second: SHOESBALL_141
+  - first:
+      213: -1917577601706874448
+    second: SHOESBALL_142
+  - first:
+      213: 2926283483846258923
+    second: SHOESBALL_143
+  - first:
+      213: 614954142422410245
+    second: SHOESBALL_144
+  - first:
+      213: 7620366070761141466
+    second: SHOESBALL_145
+  - first:
+      213: 93324000727907501
+    second: SHOESBALL_146
+  - first:
+      213: -7457667809771874667
+    second: SHOESBALL_147
+  - first:
+      213: -464652142221719327
+    second: SHOESBALL_148
+  - first:
+      213: -5405666373729332550
+    second: SHOESBALL_149
+  - first:
+      213: -2845288524112653250
+    second: SHOESBALL_150
+  - first:
+      213: -2212047179776598215
+    second: SHOESBALL_151
+  - first:
+      213: 2156224351934138797
+    second: SHOESBALL_152
+  - first:
+      213: -3404702744166245710
+    second: SHOESBALL_153
+  - first:
+      213: -4530439198860196809
+    second: SHOESBALL_154
+  - first:
+      213: -2237506045975504366
+    second: SHOESBALL_155
+  - first:
+      213: 7991893789046730774
+    second: SHOESBALL_156
+  - first:
+      213: -7875637208027469195
+    second: SHOESBALL_157
+  - first:
+      213: -8982524775806137186
+    second: SHOESBALL_158
+  - first:
+      213: -113739880912023271
+    second: SHOESBALL_159
+  - first:
+      213: 1171221681459578104
+    second: SHOESBALL_160
+  - first:
+      213: -445783045025404605
+    second: SHOESBALL_161
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SHOESBALL_0
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 1761
+        width: 40
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d47bf4d2548c7c90800000000000000
+      internalID: -7170711015385238318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_1
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1779
+        width: 29
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf3898d708208720800000000000000
+      internalID: 2846318978661892040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_2
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 1757
+        width: 74
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ceeeb479bbddb20800000000000000
+      internalID: 3160888771972361232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_3
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 1767
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4016f4c0504d9e0800000000000000
+      internalID: -1597646417380178779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_4
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 1735
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b0227f5efe40790800000000000000
+      internalID: -7564657703102837950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_5
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1740
+        width: 50
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025bfb5f1cca3e490800000000000000
+      internalID: -7718135387331250912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_6
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1747
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bbd984e942854530800000000000000
+      internalID: 3838617511281679289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_7
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 1747
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c97634fb930efba90800000000000000
+      internalID: -7295866332690290788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_8
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 1752
+        width: 37
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fda2c9a92d0052a0800000000000000
+      internalID: -6750881368835445257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_9
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 1730
+        width: 89
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f78e2ec5d57803260800000000000000
+      internalID: 7075303849659132031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_10
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 1743
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3c8e73794f474c0800000000000000
+      internalID: -4290535614661999621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_11
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 1743
+        width: 32
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c9cd6b7f06893e0800000000000000
+      internalID: -2046779413598790580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_12
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 1745
+        width: 45
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 428bd9d6c8c3d7600800000000000000
+      internalID: 467596510148540452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_13
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 1364
+        width: 415
+        height: 411
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2bdea7004fe309e0800000000000000
+      internalID: -1656217179656365268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_14
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 1652
+        width: 112
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388ff4831f23173a0800000000000000
+      internalID: -6669493561545721725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_15
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 1733
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b6f95c8fdd94db80800000000000000
+      internalID: -8370892223916935503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_16
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 1725
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 389abd08ce0732460800000000000000
+      internalID: 7215735189054138755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_17
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 1664
+        width: 37
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3790a043c80622ed0800000000000000
+      internalID: -2440281892796626573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_18
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 1715
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923d8a67982b703f0800000000000000
+      internalID: -934582094185049303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_19
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1689
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8163c0cc8626aae20800000000000000
+      internalID: 3362608274024969752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_20
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 1709
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd6dd0c3e5a1f780800000000000000
+      internalID: -8650951011590115902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_21
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 1684
+        width: 27
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b10e6eede2fdf30800000000000000
+      internalID: 4602448879087000471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_22
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 1685
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47fa93da5710fa090800000000000000
+      internalID: -8021190806394523788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_23
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 1663
+        width: 38
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e14f95420356ae7f0800000000000000
+      internalID: -582541944348347362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_24
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 1693
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3da822419bba2580800000000000000
+      internalID: -8851055885088674499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_25
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 1681
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae684fe940741020800000000000000
+      internalID: 2311595971597332132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_26
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 1588
+        width: 115
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b84b6f359f692a390800000000000000
+      internalID: -7808512806307318645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_27
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 1588
+        width: 110
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e770fa0e38b23820800000000000000
+      internalID: 2896580086963664870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_28
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1627
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10043d8d59a86f4a0800000000000000
+      internalID: -6559903431026065407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_29
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1637
+        width: 22
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a55b144c73dc3c0800000000000000
+      internalID: -4337749550032397789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_30
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1625
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3613175cd2a3da0800000000000000
+      internalID: -5964404430467931158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_31
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 1624
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d0b78249492a6e0800000000000000
+      internalID: -1827735134703776394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_32
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1633
+        width: 28
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 570a1d72c50625ac0800000000000000
+      internalID: -3867923181036527499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_33
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 1572
+        width: 29
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2906309cbca3a3c90800000000000000
+      internalID: -7189369208218361710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_34
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 1429
+        width: 150
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15841aea03a2228b0800000000000000
+      internalID: -5178530232946046895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_35
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1470
+        width: 60
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b5e0f999df0a100800000000000000
+      internalID: 117372426551974800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_36
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1611
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18497addbba7b4220800000000000000
+      internalID: 2471203767839069313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_37
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 1471
+        width: 60
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a00cf11f13dd927e0800000000000000
+      internalID: -1789656170334535670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_38
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 1610
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82433ee78b9cf01c0800000000000000
+      internalID: -4535184505498815448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_39
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 1580
+        width: 13
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea546e22c0feb7f30800000000000000
+      internalID: 4574512681929033134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_40
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 1584
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3427a4cf39839fa90800000000000000
+      internalID: -7279725114423610813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_41
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 1574
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 611be1f97fb493890800000000000000
+      internalID: -7477862179373403882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_42
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 1597
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc1ad67034039440800000000000000
+      internalID: 4941297822354513111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_43
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1557
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ead81df4ec518ae0800000000000000
+      internalID: -1548854658270176542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_44
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 1555
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0bf76c173cc30e90800000000000000
+      internalID: -7060575253714961654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_45
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 1525
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2437896a9c2aa6e20800000000000000
+      internalID: 3344664660243149634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_46
+      rect:
+        serializedVersion: 2
+        x: 1427
+        y: 1429
+        width: 161
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 824f9042fa4f6e590800000000000000
+      internalID: -7645154284353752024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_47
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1536
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd526c214e495080800000000000000
+      internalID: -9198234722103042597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_48
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 1535
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf929d5bc4f3010c0800000000000000
+      internalID: -4607112820099044869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_49
+      rect:
+        serializedVersion: 2
+        x: 1589
+        y: 1428
+        width: 112
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f95474c3c370b810800000000000000
+      internalID: 1779049137463122422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_50
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 1527
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9a53ad930707050800000000000000
+      internalID: 5796256114202225085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_51
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1425
+        width: 43
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a563d76638f67f3f0800000000000000
+      internalID: -867101793094650278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_52
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 1424
+        width: 52
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d5ed1b3c29d621b0800000000000000
+      internalID: -5681615095887698473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_53
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 1483
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1d0b40ca59ef16c0800000000000000
+      internalID: -4170358153939317475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_54
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 1479
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a45016086968fe0800000000000000
+      internalID: -1187095973637830100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_55
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1484
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef2a0781595f91b90800000000000000
+      internalID: -7270510102703987970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_56
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 1478
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b523524d155ded2d0800000000000000
+      internalID: -3251927333486644645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_57
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1451
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ba76e415106f3c0800000000000000
+      internalID: -4326268943323387046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_58
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 1448
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34f2ab03a47ff15a0800000000000000
+      internalID: -6548243435156263101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_59
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 1382
+        width: 35
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2486006c88b716ac0800000000000000
+      internalID: -3863671177939490750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_60
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1441
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78d9350ca397ab830800000000000000
+      internalID: 4087712905033915783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_61
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 1381
+        width: 36
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4286a44247bec2e0800000000000000
+      internalID: -2103542480687955377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_62
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 1441
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc7978bd7c2aba2d0800000000000000
+      internalID: -3266338125461874740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_63
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 1427
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05acfcbdf7fc32bf0800000000000000
+      internalID: -350208197949142448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_64
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 1428
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a364ac11e03bff410800000000000000
+      internalID: 1513124872829158970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_65
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1412
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d452e429fee52650800000000000000
+      internalID: 6207630415233176789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_66
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 1401
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2832d3e3a2a6a96c0800000000000000
+      internalID: -4135876578121014398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_67
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 1384
+        width: 88
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 719b15236aeba33e0800000000000000
+      internalID: -2073135057432626921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_68
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 1360
+        width: 150
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08cb4ecd36b79c9a0800000000000000
+      internalID: -6212298542142931840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_69
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 1412
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ceeb683ba09ed7e0800000000000000
+      internalID: -1738793341058027835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_70
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 1402
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f87999bc8d067120800000000000000
+      internalID: 2411129548563904761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_71
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 1385
+        width: 88
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c6a0d8310bc7ef50800000000000000
+      internalID: 6910715359331919558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_72
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 1255
+        width: 344
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff15856c43f1c8a0800000000000000
+      internalID: -6286476095386214407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_73
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 1398
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 112628929af26d7e0800000000000000
+      internalID: -1741151802339728879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_74
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1369
+        width: 58
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a9a8c2fe9fe4f5c0800000000000000
+      internalID: -4182454687963240028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_75
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 1363
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5024185f3eb2802c0800000000000000
+      internalID: -4465270772461387259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_76
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 1381
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b356ccab5d0c5e610800000000000000
+      internalID: 1649936862695679291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_77
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 1381
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee687b2afdf8e8590800000000000000
+      internalID: -7670034924694960402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_78
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 917
+        width: 447
+        height: 442
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cd492c3624ad02c0800000000000000
+      internalID: -4463731171529241146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_79
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 1359
+        width: 40
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fee10408f992d560800000000000000
+      internalID: 7337096033438134009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_80
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 941
+        width: 420
+        height: 419
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56e376f0e27145bd0800000000000000
+      internalID: -2642461594765279643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_81
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 875
+        width: 102
+        height: 489
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f0c8aafb320646f0800000000000000
+      internalID: -700870235377843976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_82
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 1254
+        width: 46
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d19c014281f5c0140800000000000000
+      internalID: 4687225869474777373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_83
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 1322
+        width: 51
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5202b489de1d190800000000000000
+      internalID: -7939303429726263890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_84
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 875
+        width: 353
+        height: 447
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b5cefcf5e43f6770800000000000000
+      internalID: 8606155575325017529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_85
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 1322
+        width: 43
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17572ffcf324b8340800000000000000
+      internalID: 4867056664143099249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_86
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 475
+        width: 447
+        height: 442
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d5da0bcfc6f71470800000000000000
+      internalID: 8365426205189133776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_87
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 475
+        width: 372
+        height: 466
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b319a70142737260800000000000000
+      internalID: 7094139461665625011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_88
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 894
+        width: 41
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd969da52c9d6a310800000000000000
+      internalID: 1416058561625680348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_89
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 854
+        width: 397
+        height: 400
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da0aef2d8707afee0800000000000000
+      internalID: -1226544284266749779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_90
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 875
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f8babb530cb58f0800000000000000
+      internalID: -550635192408371432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_91
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 867
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c69daa1068aa93650800000000000000
+      internalID: 6213184653464623468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_92
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 851
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6076fabc05495c450800000000000000
+      internalID: 6108451544333510406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_93
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 809
+        width: 88
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45551bfe7caae1590800000000000000
+      internalID: -7701530537060379308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_94
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 797
+        width: 61
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 894a8bbec76960f90800000000000000
+      internalID: -6987732308543888232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_95
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 813
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d53ead89a166f70800000000000000
+      internalID: 9180054134251019557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_96
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 713
+        width: 146
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a57582985362fe920800000000000000
+      internalID: 3021675886365136730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_97
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 786
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f9162e969881530800000000000000
+      internalID: 3825958971313856392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_98
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 657
+        width: 48
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36655cd9c77b9b780800000000000000
+      internalID: -8666694262047025565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_99
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 795
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac25b67767a99220800000000000000
+      internalID: 2493207931541335201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_100
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 771
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a30074077ee36b40800000000000000
+      internalID: 5432447770481918888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_101
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 650
+        width: 23
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d871087dbbbb9b9d0800000000000000
+      internalID: -2757966881338943603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_102
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 694
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b1738c1b3481b150800000000000000
+      internalID: 5886631577366262196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_103
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 666
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0304259cf76321cf0800000000000000
+      internalID: -283103904104562640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_104
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 670
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 244adf6233b4129f0800000000000000
+      internalID: -495031800964471742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_105
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 622
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a333ac05b886980800000000000000
+      internalID: -8545427113829516758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_106
+      rect:
+        serializedVersion: 2
+        x: 1241
+        y: 471
+        width: 143
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d8bcba1b31b81fc0800000000000000
+      internalID: -3523871841007650599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_107
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 633
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d9db8f7c4a63dff0800000000000000
+      internalID: -12549497162049070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_108
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 491
+        width: 116
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e0151af39e3609e0800000000000000
+      internalID: -1655567007735279390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_109
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 580
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8717e928c21f4dee0800000000000000
+      internalID: -1237098824147766920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_110
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 562
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2494aed1667b037b0800000000000000
+      internalID: -5246491916670187198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_111
+      rect:
+        serializedVersion: 2
+        x: 1403
+        y: 525
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 573ee183083633570800000000000000
+      internalID: 8445203128598324085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_112
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 504
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ded2b8f750ac8670800000000000000
+      internalID: 8542378892910059222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_113
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 514
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 421d2e491ede012d0800000000000000
+      internalID: -3309884172995997404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_114
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 511
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89c47b0fd6cc0690800000000000000
+      internalID: -7634508607027623541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_115
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 431
+        width: 146
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed83806fc8976b70800000000000000
+      internalID: 8892244005711220197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_116
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 493
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd8c808485d8e590800000000000000
+      internalID: -7644625602392322607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_117
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 495
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd84400d1a5bc4520800000000000000
+      internalID: 2687722784217647327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_118
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 747
+        height: 474
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf0dfbe32f84917f0800000000000000
+      internalID: -641401266651541253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_119
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 449
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4082bc38e9b82460800000000000000
+      internalID: 7217222809963102283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_120
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 443
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e179a3b5729cf5fa0800000000000000
+      internalID: -5809703823413176546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_121
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 1
+        width: 447
+        height: 442
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664e4380db75c58a0800000000000000
+      internalID: -6315076108082158490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_122
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 410
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0251f586620b8abf0800000000000000
+      internalID: -312806495095941856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_123
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 424
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3fc36af889cb140800000000000000
+      internalID: 4736828650823676885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_124
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 395
+        width: 33
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b758cb74909c105d0800000000000000
+      internalID: -3097974026958764677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_125
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 408
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a64f66e527b3d210800000000000000
+      internalID: 1356629286176376481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_126
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 388
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f82b4e508239460800000000000000
+      internalID: 7247180231146114870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_127
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 393
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47e67905ad6b7dc80800000000000000
+      internalID: -8297962739635622284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_128
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 317
+        width: 56
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 489784c612454e3c0800000000000000
+      internalID: -4331244439096231548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_129
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 384
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b81384e9116d7bc90800000000000000
+      internalID: -7154014111896424053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_130
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 363
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e29ee0715eb90d9c0800000000000000
+      internalID: -3904449468693550802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_131
+      rect:
+        serializedVersion: 2
+        x: 1589
+        y: 348
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64f2432db576da80800000000000000
+      internalID: -8442430996258556819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_132
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 324
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494435e6e7dbe7bd0800000000000000
+      internalID: -2630456781623311212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_133
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 276
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45dc4d5610bf76320800000000000000
+      internalID: 2551283697350659412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_134
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 285
+        width: 14
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcac2cfdc0dd8e7f0800000000000000
+      internalID: -582973104381048115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_135
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 279
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f6a4f05fd65f0d0800000000000000
+      internalID: -3389682245235478644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_136
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 225
+        width: 53
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c12a4b3b14db452c0800000000000000
+      internalID: -4443718842422353380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_137
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 186
+        width: 26
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a5303ab90a5c380800000000000000
+      internalID: -8951572094013711829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_138
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 232
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d50f0f544379be80800000000000000
+      internalID: -8162366112142522922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_139
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 223
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b906ff98ddffc70800000000000000
+      internalID: 9007161364529060724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_140
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 184
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4070551c773a08ab0800000000000000
+      internalID: -5007823050895980796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_141
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 172
+        width: 43
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43932af61e94a960800000000000000
+      internalID: 7612383091686085452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_142
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 125
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b9240db4556365e0800000000000000
+      internalID: -1917577601706874448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_143
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 127
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be0bfbe035f3c9820800000000000000
+      internalID: 2926283483846258923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_144
+      rect:
+        serializedVersion: 2
+        x: 1588
+        y: 135
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5042e3cc881c88800800000000000000
+      internalID: 614954142422410245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_145
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 116
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad43822219af0c960800000000000000
+      internalID: 7620366070761141466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_146
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 122
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dacb7682fad8b4100800000000000000
+      internalID: 93324000727907501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_147
+      rect:
+        serializedVersion: 2
+        x: 1612
+        y: 80
+        width: 14
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5969ea1b3aa018890800000000000000
+      internalID: -7457667809771874667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_148
+      rect:
+        serializedVersion: 2
+        x: 1241
+        y: 97
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e800c6a6593d89f0800000000000000
+      internalID: -464652142221719327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_149
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 1
+        width: 67
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2d693d2173bf4b0800000000000000
+      internalID: -5405666373729332550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_150
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 73
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3415cc89218388d0800000000000000
+      internalID: -2845288524112653250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_151
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 35
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93fd2075fca3d41e0800000000000000
+      internalID: -2212047179776598215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_152
+      rect:
+        serializedVersion: 2
+        x: 1590
+        y: 66
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da9c419bf927ced10800000000000000
+      internalID: 2156224351934138797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_153
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 39
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba5c20a4e010c0d0800000000000000
+      internalID: -3404702744166245710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_154
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 43
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 734ce6b4d85a021c0800000000000000
+      internalID: -4530439198860196809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_155
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 25
+        width: 59
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a57d22b18c2f0e0800000000000000
+      internalID: -2237506045975504366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_156
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 1
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 610f7caee09e8ee60800000000000000
+      internalID: 7991893789046730774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_157
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 11
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57a6cabafad14b290800000000000000
+      internalID: -7875637208027469195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_158
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 27
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c0eefce49a75380800000000000000
+      internalID: -8982524775806137186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_159
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 9
+        width: 21
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91191715e2aeb6ef0800000000000000
+      internalID: -113739880912023271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_160
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 1
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f442a4f9e3014010800000000000000
+      internalID: 1171221681459578104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOESBALL_161
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 9
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3496e52bea240d9f0800000000000000
+      internalID: -445783045025404605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SHOESBALL_0: -7170711015385238318
+      SHOESBALL_1: 2846318978661892040
+      SHOESBALL_10: -4290535614661999621
+      SHOESBALL_100: 5432447770481918888
+      SHOESBALL_101: -2757966881338943603
+      SHOESBALL_102: 5886631577366262196
+      SHOESBALL_103: -283103904104562640
+      SHOESBALL_104: -495031800964471742
+      SHOESBALL_105: -8545427113829516758
+      SHOESBALL_106: -3523871841007650599
+      SHOESBALL_107: -12549497162049070
+      SHOESBALL_108: -1655567007735279390
+      SHOESBALL_109: -1237098824147766920
+      SHOESBALL_11: -2046779413598790580
+      SHOESBALL_110: -5246491916670187198
+      SHOESBALL_111: 8445203128598324085
+      SHOESBALL_112: 8542378892910059222
+      SHOESBALL_113: -3309884172995997404
+      SHOESBALL_114: -7634508607027623541
+      SHOESBALL_115: 8892244005711220197
+      SHOESBALL_116: -7644625602392322607
+      SHOESBALL_117: 2687722784217647327
+      SHOESBALL_118: -641401266651541253
+      SHOESBALL_119: 7217222809963102283
+      SHOESBALL_12: 467596510148540452
+      SHOESBALL_120: -5809703823413176546
+      SHOESBALL_121: -6315076108082158490
+      SHOESBALL_122: -312806495095941856
+      SHOESBALL_123: 4736828650823676885
+      SHOESBALL_124: -3097974026958764677
+      SHOESBALL_125: 1356629286176376481
+      SHOESBALL_126: 7247180231146114870
+      SHOESBALL_127: -8297962739635622284
+      SHOESBALL_128: -4331244439096231548
+      SHOESBALL_129: -7154014111896424053
+      SHOESBALL_13: -1656217179656365268
+      SHOESBALL_130: -3904449468693550802
+      SHOESBALL_131: -8442430996258556819
+      SHOESBALL_132: -2630456781623311212
+      SHOESBALL_133: 2551283697350659412
+      SHOESBALL_134: -582973104381048115
+      SHOESBALL_135: -3389682245235478644
+      SHOESBALL_136: -4443718842422353380
+      SHOESBALL_137: -8951572094013711829
+      SHOESBALL_138: -8162366112142522922
+      SHOESBALL_139: 9007161364529060724
+      SHOESBALL_14: -6669493561545721725
+      SHOESBALL_140: -5007823050895980796
+      SHOESBALL_141: 7612383091686085452
+      SHOESBALL_142: -1917577601706874448
+      SHOESBALL_143: 2926283483846258923
+      SHOESBALL_144: 614954142422410245
+      SHOESBALL_145: 7620366070761141466
+      SHOESBALL_146: 93324000727907501
+      SHOESBALL_147: -7457667809771874667
+      SHOESBALL_148: -464652142221719327
+      SHOESBALL_149: -5405666373729332550
+      SHOESBALL_15: -8370892223916935503
+      SHOESBALL_150: -2845288524112653250
+      SHOESBALL_151: -2212047179776598215
+      SHOESBALL_152: 2156224351934138797
+      SHOESBALL_153: -3404702744166245710
+      SHOESBALL_154: -4530439198860196809
+      SHOESBALL_155: -2237506045975504366
+      SHOESBALL_156: 7991893789046730774
+      SHOESBALL_157: -7875637208027469195
+      SHOESBALL_158: -8982524775806137186
+      SHOESBALL_159: -113739880912023271
+      SHOESBALL_16: 7215735189054138755
+      SHOESBALL_160: 1171221681459578104
+      SHOESBALL_161: -445783045025404605
+      SHOESBALL_17: -2440281892796626573
+      SHOESBALL_18: -934582094185049303
+      SHOESBALL_19: 3362608274024969752
+      SHOESBALL_2: 3160888771972361232
+      SHOESBALL_20: -8650951011590115902
+      SHOESBALL_21: 4602448879087000471
+      SHOESBALL_22: -8021190806394523788
+      SHOESBALL_23: -582541944348347362
+      SHOESBALL_24: -8851055885088674499
+      SHOESBALL_25: 2311595971597332132
+      SHOESBALL_26: -7808512806307318645
+      SHOESBALL_27: 2896580086963664870
+      SHOESBALL_28: -6559903431026065407
+      SHOESBALL_29: -4337749550032397789
+      SHOESBALL_3: -1597646417380178779
+      SHOESBALL_30: -5964404430467931158
+      SHOESBALL_31: -1827735134703776394
+      SHOESBALL_32: -3867923181036527499
+      SHOESBALL_33: -7189369208218361710
+      SHOESBALL_34: -5178530232946046895
+      SHOESBALL_35: 117372426551974800
+      SHOESBALL_36: 2471203767839069313
+      SHOESBALL_37: -1789656170334535670
+      SHOESBALL_38: -4535184505498815448
+      SHOESBALL_39: 4574512681929033134
+      SHOESBALL_4: -7564657703102837950
+      SHOESBALL_40: -7279725114423610813
+      SHOESBALL_41: -7477862179373403882
+      SHOESBALL_42: 4941297822354513111
+      SHOESBALL_43: -1548854658270176542
+      SHOESBALL_44: -7060575253714961654
+      SHOESBALL_45: 3344664660243149634
+      SHOESBALL_46: -7645154284353752024
+      SHOESBALL_47: -9198234722103042597
+      SHOESBALL_48: -4607112820099044869
+      SHOESBALL_49: 1779049137463122422
+      SHOESBALL_5: -7718135387331250912
+      SHOESBALL_50: 5796256114202225085
+      SHOESBALL_51: -867101793094650278
+      SHOESBALL_52: -5681615095887698473
+      SHOESBALL_53: -4170358153939317475
+      SHOESBALL_54: -1187095973637830100
+      SHOESBALL_55: -7270510102703987970
+      SHOESBALL_56: -3251927333486644645
+      SHOESBALL_57: -4326268943323387046
+      SHOESBALL_58: -6548243435156263101
+      SHOESBALL_59: -3863671177939490750
+      SHOESBALL_6: 3838617511281679289
+      SHOESBALL_60: 4087712905033915783
+      SHOESBALL_61: -2103542480687955377
+      SHOESBALL_62: -3266338125461874740
+      SHOESBALL_63: -350208197949142448
+      SHOESBALL_64: 1513124872829158970
+      SHOESBALL_65: 6207630415233176789
+      SHOESBALL_66: -4135876578121014398
+      SHOESBALL_67: -2073135057432626921
+      SHOESBALL_68: -6212298542142931840
+      SHOESBALL_69: -1738793341058027835
+      SHOESBALL_7: -7295866332690290788
+      SHOESBALL_70: 2411129548563904761
+      SHOESBALL_71: 6910715359331919558
+      SHOESBALL_72: -6286476095386214407
+      SHOESBALL_73: -1741151802339728879
+      SHOESBALL_74: -4182454687963240028
+      SHOESBALL_75: -4465270772461387259
+      SHOESBALL_76: 1649936862695679291
+      SHOESBALL_77: -7670034924694960402
+      SHOESBALL_78: -4463731171529241146
+      SHOESBALL_79: 7337096033438134009
+      SHOESBALL_8: -6750881368835445257
+      SHOESBALL_80: -2642461594765279643
+      SHOESBALL_81: -700870235377843976
+      SHOESBALL_82: 4687225869474777373
+      SHOESBALL_83: -7939303429726263890
+      SHOESBALL_84: 8606155575325017529
+      SHOESBALL_85: 4867056664143099249
+      SHOESBALL_86: 8365426205189133776
+      SHOESBALL_87: 7094139461665625011
+      SHOESBALL_88: 1416058561625680348
+      SHOESBALL_89: -1226544284266749779
+      SHOESBALL_9: 7075303849659132031
+      SHOESBALL_90: -550635192408371432
+      SHOESBALL_91: 6213184653464623468
+      SHOESBALL_92: 6108451544333510406
+      SHOESBALL_93: -7701530537060379308
+      SHOESBALL_94: -6987732308543888232
+      SHOESBALL_95: 9180054134251019557
+      SHOESBALL_96: 3021675886365136730
+      SHOESBALL_97: 3825958971313856392
+      SHOESBALL_98: -8666694262047025565
+      SHOESBALL_99: 2493207931541335201
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

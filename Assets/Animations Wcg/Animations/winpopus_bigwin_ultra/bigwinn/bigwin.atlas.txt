@@ -1,0 +1,9 @@
+bigwin.png
+size:1055,225
+filter:Linear,Linear
+pma:true
+Bigwin
+bounds:2,2,889,221
+offsets:2,2,894,226
+glow_yellow
+bounds:893,63,160,160

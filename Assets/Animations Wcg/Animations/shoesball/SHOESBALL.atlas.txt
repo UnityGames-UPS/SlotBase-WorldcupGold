@@ -1,0 +1,105 @@
+SHOESBALL.png
+size:1725,1796
+filter:Linear,Linear
+pma:true
+OUTER FRAME
+bounds:449,856,464,370
+offsets:1,1,466,372
+rotate:90
+Wild 1 hitting/0000_00020
+bounds:1275,30,110,113
+offsets:137,85,300,300
+Wild 1 hitting/0000_00021
+bounds:1590,254,110,113
+offsets:137,85,300,300
+Wild 1 hitting/0000_00022
+bounds:1427,97,110,113
+offsets:137,85,300,300
+rotate:90
+Wild 1 hitting/0000_00023
+bounds:1542,94,108,113
+offsets:137,85,300,300
+Wild 1 hitting/0000_00024
+bounds:1627,1681,65,113
+offsets:138,85,300,300
+Wild 1 hitting/0000_00025
+bounds:821,864,41,56
+offsets:151,140,300,300
+Wild 2 effect/0000_00032
+bounds:1627,1404,74,54
+offsets:113,118,300,300
+rotate:90
+Wild 2 effect/0000_00033
+bounds:1627,1480,90,51
+offsets:105,118,300,300
+rotate:90
+Wild 2 effect/0000_00034
+bounds:1670,434,107,44
+offsets:97,125,300,300
+rotate:90
+Wild 2 effect/0000_00035
+bounds:1627,1572,107,41
+offsets:97,126,300,300
+rotate:90
+Wild 2 effect/0000_00036
+bounds:869,440,107,33
+offsets:97,129,300,300
+Wild 2 effect/0000_00037
+bounds:1694,1688,106,29
+offsets:97,132,300,300
+rotate:90
+Wild 2 effect/0000_00038
+bounds:1275,2,26,26
+offsets:98,133,300,300
+ball
+bounds:1427,209,161,158
+bg
+bounds:869,475,445,351
+offsets:1,1,447,353
+rotate:90
+l_leg
+bounds:1275,145,150,222
+r_leg
+bounds:1324,369,172,344
+rotate:90
+text_shine
+bounds:1222,433,100,487
+wild_1100
+bounds:2,1322,745,472
+offsets:31,39,807,554
+wild_fx/0000_00005
+bounds:2,880,445,440
+offsets:2,30,500,500
+wild_fx/0000_00006
+bounds:749,1354,445,440
+offsets:2,30,500,500
+wild_fx/0000_00007
+bounds:2,438,445,440
+offsets:2,30,500,500
+wild_fx/0000_00008
+bounds:1324,543,398,395
+offsets:32,51,500,500
+rotate:90
+wild_fx/0000_00009
+bounds:860,22,413,409
+offsets:24,45,500,500
+wild_fx/0000_00010
+bounds:449,437,418,417
+offsets:21,41,500,500
+wild_fx/0000_00011
+bounds:1225,943,421,420
+offsets:20,40,500,500
+rotate:90
+wild_fx/0000_00012
+bounds:432,12,426,423
+offsets:18,39,500,500
+wild_fx/0000_00013
+bounds:2,10,428,426
+offsets:16,37,500,500
+wild_fx/0000_00014
+bounds:1196,1366,429,428
+offsets:15,37,500,500
+wild_fx/0000_00015
+bounds:821,922,430,402
+offsets:15,47,500,500
+rotate:90

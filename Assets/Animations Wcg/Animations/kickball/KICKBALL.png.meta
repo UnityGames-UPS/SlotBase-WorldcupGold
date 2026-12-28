@@ -1,0 +1,4056 @@
+fileFormatVersion: 2
+guid: f5111dafb89575e479287701367fcf1c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1441323368292921644
+    second: KICKBALL_0
+  - first:
+      213: -5344883368779203612
+    second: KICKBALL_1
+  - first:
+      213: -4229769845162927980
+    second: KICKBALL_2
+  - first:
+      213: -7051908298440716247
+    second: KICKBALL_3
+  - first:
+      213: 284734093293978680
+    second: KICKBALL_4
+  - first:
+      213: 6243529386181831426
+    second: KICKBALL_5
+  - first:
+      213: -2366290479941224894
+    second: KICKBALL_6
+  - first:
+      213: 6509861373273686499
+    second: KICKBALL_7
+  - first:
+      213: -6274649007033295523
+    second: KICKBALL_8
+  - first:
+      213: 1641061190841623831
+    second: KICKBALL_9
+  - first:
+      213: 4455475100526635745
+    second: KICKBALL_10
+  - first:
+      213: -2526726671973156327
+    second: KICKBALL_11
+  - first:
+      213: -2020722839548032482
+    second: KICKBALL_12
+  - first:
+      213: -9007058733063179941
+    second: KICKBALL_13
+  - first:
+      213: -2502680861296559089
+    second: KICKBALL_14
+  - first:
+      213: 5911073847879308329
+    second: KICKBALL_15
+  - first:
+      213: 7998897304152724410
+    second: KICKBALL_16
+  - first:
+      213: 8013972842537720900
+    second: KICKBALL_17
+  - first:
+      213: 1478615752322992999
+    second: KICKBALL_18
+  - first:
+      213: -8130307773226133180
+    second: KICKBALL_19
+  - first:
+      213: -6382896767029390954
+    second: KICKBALL_20
+  - first:
+      213: 3943904070161448374
+    second: KICKBALL_21
+  - first:
+      213: 3764576182101263598
+    second: KICKBALL_22
+  - first:
+      213: -1303750903017114761
+    second: KICKBALL_23
+  - first:
+      213: 324433157125513825
+    second: KICKBALL_24
+  - first:
+      213: 8939878932775504227
+    second: KICKBALL_25
+  - first:
+      213: -1912133913621067942
+    second: KICKBALL_26
+  - first:
+      213: -4255486379272674213
+    second: KICKBALL_27
+  - first:
+      213: -5687780966416151382
+    second: KICKBALL_28
+  - first:
+      213: 8169471390050288649
+    second: KICKBALL_29
+  - first:
+      213: -6655472679950724262
+    second: KICKBALL_30
+  - first:
+      213: 3977999675948194133
+    second: KICKBALL_31
+  - first:
+      213: 6001488246099320075
+    second: KICKBALL_32
+  - first:
+      213: -883733289537112368
+    second: KICKBALL_33
+  - first:
+      213: 1247161670781025174
+    second: KICKBALL_34
+  - first:
+      213: -4227535945433854503
+    second: KICKBALL_35
+  - first:
+      213: -1789555756894428004
+    second: KICKBALL_36
+  - first:
+      213: 4420631473206121869
+    second: KICKBALL_37
+  - first:
+      213: -3209188884940932913
+    second: KICKBALL_38
+  - first:
+      213: 6397546848660443270
+    second: KICKBALL_39
+  - first:
+      213: -5177764668053242130
+    second: KICKBALL_40
+  - first:
+      213: -1396975349759679696
+    second: KICKBALL_41
+  - first:
+      213: 1043160014135930181
+    second: KICKBALL_42
+  - first:
+      213: -3737407116739905006
+    second: KICKBALL_43
+  - first:
+      213: -8555844773657151994
+    second: KICKBALL_44
+  - first:
+      213: 7366831875096308972
+    second: KICKBALL_45
+  - first:
+      213: 7015265497054024116
+    second: KICKBALL_46
+  - first:
+      213: 6866796565367974469
+    second: KICKBALL_47
+  - first:
+      213: 1397519088989655010
+    second: KICKBALL_48
+  - first:
+      213: 7164315260404845632
+    second: KICKBALL_49
+  - first:
+      213: 7696738067093722079
+    second: KICKBALL_50
+  - first:
+      213: 8352430801366821153
+    second: KICKBALL_51
+  - first:
+      213: -2802225901389154675
+    second: KICKBALL_52
+  - first:
+      213: 6166257070187185551
+    second: KICKBALL_53
+  - first:
+      213: 4279486075686673576
+    second: KICKBALL_54
+  - first:
+      213: -7464280493693516090
+    second: KICKBALL_55
+  - first:
+      213: -7357865347141394559
+    second: KICKBALL_56
+  - first:
+      213: 816790415463843519
+    second: KICKBALL_57
+  - first:
+      213: 543914128869491507
+    second: KICKBALL_58
+  - first:
+      213: 4754200184396819786
+    second: KICKBALL_59
+  - first:
+      213: 8425543761925923273
+    second: KICKBALL_60
+  - first:
+      213: 5138121809007750750
+    second: KICKBALL_61
+  - first:
+      213: 6353390872564915860
+    second: KICKBALL_62
+  - first:
+      213: 4031264143040823642
+    second: KICKBALL_63
+  - first:
+      213: 8826651096646852683
+    second: KICKBALL_64
+  - first:
+      213: 1639463481181544943
+    second: KICKBALL_65
+  - first:
+      213: -6870326152640927549
+    second: KICKBALL_66
+  - first:
+      213: -1302128431490588777
+    second: KICKBALL_67
+  - first:
+      213: 37594475956317136
+    second: KICKBALL_68
+  - first:
+      213: 7155282883619357113
+    second: KICKBALL_69
+  - first:
+      213: 3504192617194908340
+    second: KICKBALL_70
+  - first:
+      213: -6427679269151538300
+    second: KICKBALL_71
+  - first:
+      213: 4556410701317883134
+    second: KICKBALL_72
+  - first:
+      213: 6087522531909813902
+    second: KICKBALL_73
+  - first:
+      213: -5435427857551654641
+    second: KICKBALL_74
+  - first:
+      213: 9026632911562716068
+    second: KICKBALL_75
+  - first:
+      213: -7375103539578386092
+    second: KICKBALL_76
+  - first:
+      213: 5002732611159155065
+    second: KICKBALL_77
+  - first:
+      213: 3949730155330364520
+    second: KICKBALL_78
+  - first:
+      213: 3722052961821718789
+    second: KICKBALL_79
+  - first:
+      213: -3486076044235323448
+    second: KICKBALL_80
+  - first:
+      213: 8257849616463183225
+    second: KICKBALL_81
+  - first:
+      213: -4019488993951301409
+    second: KICKBALL_82
+  - first:
+      213: 4678898491997794687
+    second: KICKBALL_83
+  - first:
+      213: -5836090148698903852
+    second: KICKBALL_84
+  - first:
+      213: 1688630605888445158
+    second: KICKBALL_85
+  - first:
+      213: 6369830987065550557
+    second: KICKBALL_86
+  - first:
+      213: -1482456567792431938
+    second: KICKBALL_87
+  - first:
+      213: -9119559404828951203
+    second: KICKBALL_88
+  - first:
+      213: 7473568726019284577
+    second: KICKBALL_89
+  - first:
+      213: -1319763749362405527
+    second: KICKBALL_90
+  - first:
+      213: -2092945192459400514
+    second: KICKBALL_91
+  - first:
+      213: -4115553451738625020
+    second: KICKBALL_92
+  - first:
+      213: -387478500862720295
+    second: KICKBALL_93
+  - first:
+      213: -3151855211784436119
+    second: KICKBALL_94
+  - first:
+      213: 2673162898857926354
+    second: KICKBALL_95
+  - first:
+      213: -6411076013234997183
+    second: KICKBALL_96
+  - first:
+      213: -2041272227969440740
+    second: KICKBALL_97
+  - first:
+      213: 3779934173836775782
+    second: KICKBALL_98
+  - first:
+      213: -6688215824545208854
+    second: KICKBALL_99
+  - first:
+      213: 2546382024117437048
+    second: KICKBALL_100
+  - first:
+      213: 6739896352722532247
+    second: KICKBALL_101
+  - first:
+      213: -4505594412412234536
+    second: KICKBALL_102
+  - first:
+      213: 6360439654087311873
+    second: KICKBALL_103
+  - first:
+      213: -3039792773353758606
+    second: KICKBALL_104
+  - first:
+      213: -5775147519437646286
+    second: KICKBALL_105
+  - first:
+      213: -8558346480016635604
+    second: KICKBALL_106
+  - first:
+      213: 79767049886210716
+    second: KICKBALL_107
+  - first:
+      213: 3960025951852217232
+    second: KICKBALL_108
+  - first:
+      213: -3152165440152643963
+    second: KICKBALL_109
+  - first:
+      213: 8979971846295729357
+    second: KICKBALL_110
+  - first:
+      213: 5538568976337528889
+    second: KICKBALL_111
+  - first:
+      213: -4725328177158967573
+    second: KICKBALL_112
+  - first:
+      213: 4158429260625422183
+    second: KICKBALL_113
+  - first:
+      213: 7772438481590151584
+    second: KICKBALL_114
+  - first:
+      213: 4626979718151033494
+    second: KICKBALL_115
+  - first:
+      213: 5264053475146962685
+    second: KICKBALL_116
+  - first:
+      213: -3239613899118315606
+    second: KICKBALL_117
+  - first:
+      213: -72635212928925565
+    second: KICKBALL_118
+  - first:
+      213: -5893109974402617517
+    second: KICKBALL_119
+  - first:
+      213: -5955293438921025076
+    second: KICKBALL_120
+  - first:
+      213: -7240882322214382743
+    second: KICKBALL_121
+  - first:
+      213: -1890545474988825859
+    second: KICKBALL_122
+  - first:
+      213: -8806276323176401104
+    second: KICKBALL_123
+  - first:
+      213: -6252037133402850081
+    second: KICKBALL_124
+  - first:
+      213: -2691680356878908925
+    second: KICKBALL_125
+  - first:
+      213: 1461428182340682042
+    second: KICKBALL_126
+  - first:
+      213: 6063244981155932109
+    second: KICKBALL_127
+  - first:
+      213: 8461270020292567012
+    second: KICKBALL_128
+  - first:
+      213: -2622632106363951454
+    second: KICKBALL_129
+  - first:
+      213: 8609361273122708889
+    second: KICKBALL_130
+  - first:
+      213: 5361214096260482132
+    second: KICKBALL_131
+  - first:
+      213: 1382336997137380937
+    second: KICKBALL_132
+  - first:
+      213: -7710371258001506851
+    second: KICKBALL_133
+  - first:
+      213: -7994538566886375146
+    second: KICKBALL_134
+  - first:
+      213: -4967887289037173807
+    second: KICKBALL_135
+  - first:
+      213: -9091559592308503032
+    second: KICKBALL_136
+  - first:
+      213: -3855798937974446699
+    second: KICKBALL_137
+  - first:
+      213: 6916073166011409873
+    second: KICKBALL_138
+  - first:
+      213: 999804131032330194
+    second: KICKBALL_139
+  - first:
+      213: -3914583767736180149
+    second: KICKBALL_140
+  - first:
+      213: 3541046111388966218
+    second: KICKBALL_141
+  - first:
+      213: -3011178969608627689
+    second: KICKBALL_142
+  - first:
+      213: -1556351503151167534
+    second: KICKBALL_143
+  - first:
+      213: 8369909377466025136
+    second: KICKBALL_144
+  - first:
+      213: -7583120316463329477
+    second: KICKBALL_145
+  - first:
+      213: 7284900087792687618
+    second: KICKBALL_146
+  - first:
+      213: 8478395163641036942
+    second: KICKBALL_147
+  - first:
+      213: 6973478758364654125
+    second: KICKBALL_148
+  - first:
+      213: -7471902459870650612
+    second: KICKBALL_149
+  - first:
+      213: -401612967002818847
+    second: KICKBALL_150
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: KICKBALL_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1360
+        width: 320
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21b19d87fb900410800000000000000
+      internalID: 1441323368292921644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_1
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 1359
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ebb50ef4e823d5b0800000000000000
+      internalID: -5344883368779203612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_2
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 1337
+        width: 187
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49897617cb6dc45c0800000000000000
+      internalID: -4229769845162927980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_3
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 1337
+        width: 177
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 920dfc2e3c6922e90800000000000000
+      internalID: -7051908298440716247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_4
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 1296
+        width: 173
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8340b36362493f300800000000000000
+      internalID: 284734093293978680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_5
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 1296
+        width: 129
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ba418a5e875a650800000000000000
+      internalID: 6243529386181831426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_6
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 1267
+        width: 424
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 246f6bb785f392fd0800000000000000
+      internalID: -2366290479941224894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_7
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 1262
+        width: 202
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1c303ad6ca75a50800000000000000
+      internalID: 6509861373273686499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_8
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 917
+        width: 447
+        height: 442
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5dd58df8f7fbe8a0800000000000000
+      internalID: -6274649007033295523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_9
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1289
+        width: 45
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7156bc6557836c610800000000000000
+      internalID: 1641061190841623831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_10
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 1308
+        width: 83
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eaec707ff605dd30800000000000000
+      internalID: 4455475100526635745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_11
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 1302
+        width: 33
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91af880aa734fecd0800000000000000
+      internalID: -2526726671973156327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_12
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 1303
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a883f9843f4f3e0800000000000000
+      internalID: -2020722839548032482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_13
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 1281
+        width: 105
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5170b0cdcf700380800000000000000
+      internalID: -9007058733063179941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_14
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 1280
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0cff343401b44dd0800000000000000
+      internalID: -2502680861296559089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_15
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 1257
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92492ffa85a580250800000000000000
+      internalID: 5911073847879308329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_16
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 1201
+        width: 38
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab35ad8d7bac10f60800000000000000
+      internalID: 7998897304152724410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_17
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 1251
+        width: 88
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c961727d9573f60800000000000000
+      internalID: 8013972842537720900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_18
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 1155
+        width: 146
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76b42845139158410800000000000000
+      internalID: 1478615752322992999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_19
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 1232
+        width: 31
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 449524e08285b2f80800000000000000
+      internalID: -8130307773226133180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_20
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 1257
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691593b55356b67a0800000000000000
+      internalID: -6382896767029390954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_21
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 1264
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bdb03a2bdf8bb630800000000000000
+      internalID: 3943904070161448374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_22
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 1239
+        width: 61
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4ca0097167e3430800000000000000
+      internalID: 3764576182101263598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_23
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 1255
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773f116167528ede0800000000000000
+      internalID: -1303750903017114761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_24
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 848
+        width: 420
+        height: 419
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16223dbcc3e908400800000000000000
+      internalID: 324433157125513825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_25
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 1099
+        width: 48
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369051b1684d01c70800000000000000
+      internalID: 8939878932775504227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_26
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 1237
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5783a3265cb675e0800000000000000
+      internalID: -1912133913621067942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_27
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 1060
+        width: 209
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5460f04fa971f4c0800000000000000
+      internalID: -4255486379272674213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_28
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1139
+        width: 28
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac8980a851f011b0800000000000000
+      internalID: -5687780966416151382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_29
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 1213
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9040aae02facf5170800000000000000
+      internalID: 8169471390050288649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_30
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 1177
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a53583b1cd203a3a0800000000000000
+      internalID: -6655472679950724262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_31
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 1135
+        width: 12
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 559d28101a1b43730800000000000000
+      internalID: 3977999675948194133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_32
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 1004
+        width: 60
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0d9e6833c1994350800000000000000
+      internalID: 6001488246099320075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_33
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 1154
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d6f3f061495cb3f0800000000000000
+      internalID: -883733289537112368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_34
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 1092
+        width: 23
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69bb26c8eeece4110800000000000000
+      internalID: 1247161670781025174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_35
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 1136
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd4831c476c455c0800000000000000
+      internalID: -4227535945433854503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_36
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 1113
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c946d8445883a27e0800000000000000
+      internalID: -1789555756894428004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_37
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 1091
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85dc5347ec395d30800000000000000
+      internalID: 4420631473206121869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_38
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 1108
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc8b6ff46bba673d0800000000000000
+      internalID: -3209188884940932913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_39
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 1112
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 680535496f6a8c850800000000000000
+      internalID: 6397546848660443270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_40
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 1103
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee3e16a772e428b0800000000000000
+      internalID: -5177764668053242130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_41
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 1089
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 033e8952252fc9ce0800000000000000
+      internalID: -1396975349759679696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_42
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 933
+        width: 116
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54da676818c0a7e00800000000000000
+      internalID: 1043160014135930181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_43
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 1010
+        width: 39
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a73b96700122cc0800000000000000
+      internalID: -3737407116739905006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_44
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 913
+        width: 143
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60678c85288834980800000000000000
+      internalID: -8555844773657151994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_45
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 1075
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cece32b2f8e3c3660800000000000000
+      internalID: 7366831875096308972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_46
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 1055
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b195f41dca3b5160800000000000000
+      internalID: 7015265497054024116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_47
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 848
+        width: 202
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54a61a72813cb4f50800000000000000
+      internalID: 6866796565367974469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_48
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 991
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef4e02053cf46310800000000000000
+      internalID: 1397519088989655010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_49
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 982
+        width: 43
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04c475b65c2cc6360800000000000000
+      internalID: 7164315260404845632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_50
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 1002
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd319523e7e40da60800000000000000
+      internalID: 7696738067093722079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_51
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 969
+        width: 67
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 129208e8f8bc9e370800000000000000
+      internalID: 8352430801366821153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_52
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1004
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d86fc47b36e7c19d0800000000000000
+      internalID: -2802225901389154675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_53
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 952
+        width: 49
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f858f369222f29550800000000000000
+      internalID: 6166257070187185551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_54
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 982
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8acd88289e9c36b30800000000000000
+      internalID: 4279486075686673576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_55
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 972
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c6458d307c896890800000000000000
+      internalID: -7464280493693516090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_56
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 967
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18f1b7e437c93e990800000000000000
+      internalID: -7357865347141394559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_57
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 948
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb68aa92e82d55b00800000000000000
+      internalID: 816790415463843519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_58
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 970
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3330597b40f5c8700800000000000000
+      internalID: 543914128869491507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_59
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 973
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4da11ef0ef4af140800000000000000
+      internalID: 4754200184396819786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_60
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 909
+        width: 147
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c16a19396b8de470800000000000000
+      internalID: 8425543761925923273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_61
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 935
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e2896ff864e4740800000000000000
+      internalID: 5138121809007750750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_62
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 937
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ed07e3657cb2850800000000000000
+      internalID: 6353390872564915860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_63
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 946
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a51c7b9216de1f730800000000000000
+      internalID: 4031264143040823642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_64
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 475
+        width: 447
+        height: 442
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b40a2f328609e7a70800000000000000
+      internalID: 8826651096646852683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_65
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 475
+        width: 345
+        height: 434
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe12d02995b80c610800000000000000
+      internalID: 1639463481181544943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_66
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 858
+        width: 29
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8e2c4c3c2b7a0a0800000000000000
+      internalID: -6870326152640927549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_67
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 873
+        width: 146
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79f111d2719edede0800000000000000
+      internalID: -1302128431490588777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_68
+      rect:
+        serializedVersion: 2
+        x: 1917
+        y: 848
+        width: 50
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dba4e80aff858000800000000000000
+      internalID: 37594475956317136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_69
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 828
+        width: 40
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b180915fdbac4360800000000000000
+      internalID: 7155282883619357113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_70
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 841
+        width: 25
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bae27c8e9461a030800000000000000
+      internalID: 3504192617194908340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_71
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 846
+        width: 32
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 483841092cb4cc6a0800000000000000
+      internalID: -6427679269151538300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_72
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 842
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef447d6546f9b3f30800000000000000
+      internalID: 4556410701317883134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_73
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 828
+        width: 105
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e86cbac5d793b7450800000000000000
+      internalID: 6087522531909813902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_74
+      rect:
+        serializedVersion: 2
+        x: 1621
+        y: 433
+        width: 411
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f010f54692b7194b0800000000000000
+      internalID: -5435427857551654641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_75
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 820
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a3bb83deca054d70800000000000000
+      internalID: 9026632911562716068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_76
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 817
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45944bdd76e56a990800000000000000
+      internalID: -7375103539578386092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_77
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 739
+        width: 37
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9716762edc64d6540800000000000000
+      internalID: 5002732611159155065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_78
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 431
+        width: 400
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8646d1356a240d630800000000000000
+      internalID: 3949730155330364520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_79
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 774
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 509f290d27367a330800000000000000
+      internalID: 3722052961821718789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_80
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 797
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7ca5bce48fe9fc0800000000000000
+      internalID: -3486076044235323448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_81
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 802
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d32e56976c99270800000000000000
+      internalID: 8257849616463183225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_82
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 716
+        width: 8
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd0c0f06e08e738c0800000000000000
+      internalID: -4019488993951301409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_83
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 715
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f71b3ab7369cee040800000000000000
+      internalID: 4678898491997794687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_84
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 675
+        width: 22
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4da25a14eea020fa0800000000000000
+      internalID: -5836090148698903852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_85
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 675
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea55dcd6983f6710800000000000000
+      internalID: 1688630605888445158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_86
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 692
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd6615fa88f266850800000000000000
+      internalID: 6369830987065550557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_87
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 651
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc89c12b914d6be0800000000000000
+      internalID: -1482456567792431938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_88
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 630
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5df81fe901d07180800000000000000
+      internalID: -9119559404828951203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_89
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 648
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e19ded82377b760800000000000000
+      internalID: 7473568726019284577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_90
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 585
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96fe0d3ccd14fade0800000000000000
+      internalID: -1319763749362405527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_91
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 627
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba8815bf6d54f2e0800000000000000
+      internalID: -2092945192459400514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_92
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 601
+        width: 14
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40c8cf6d0fd92e6c0800000000000000
+      internalID: -4115553451738625020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_93
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 591
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d60afd3b566f9af0800000000000000
+      internalID: -387478500862720295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_94
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 582
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9660026526c5244d0800000000000000
+      internalID: -3151855211784436119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_95
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 540
+        width: 27
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2de1e255e7bf81520800000000000000
+      internalID: 2673162898857926354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_96
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 546
+        width: 29
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148b91355584707a0800000000000000
+      internalID: -6411076013234997183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_97
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 527
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14e20a49b1fba3e0800000000000000
+      internalID: -2041272227969440740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_98
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 516
+        width: 39
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66196e9aa16057430800000000000000
+      internalID: 3779934173836775782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_99
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 517
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae526dca42fae23a0800000000000000
+      internalID: -6688215824545208854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_100
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 504
+        width: 65
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 872c5f9a5f0965320800000000000000
+      internalID: 2546382024117437048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_101
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 487
+        width: 51
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7973af6f50ce88d50800000000000000
+      internalID: 6739896352722532247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_102
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 505
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d41f2ae0c9e871c0800000000000000
+      internalID: -4505594412412234536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_103
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 508
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102ce259a22d44850800000000000000
+      internalID: 6360439654087311873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_104
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 506
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2702371049c70d5d0800000000000000
+      internalID: -3039792773353758606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_105
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 482
+        width: 34
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 236d07added8adfa0800000000000000
+      internalID: -5775147519437646286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_106
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 443
+        width: 150
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c29c4e17835aa3980800000000000000
+      internalID: -8558346480016635604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_107
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 747
+        height: 474
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a9f3195b36b1100800000000000000
+      internalID: 79767049886210716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_108
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 1
+        width: 447
+        height: 442
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 093ca714f96d4f630800000000000000
+      internalID: 3960025951852217232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_109
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 410
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586507aab324144d0800000000000000
+      internalID: -3152165440152643963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_110
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 424
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc43777f0d44f9c70800000000000000
+      internalID: 8979971846295729357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_111
+      rect:
+        serializedVersion: 2
+        x: 1933
+        y: 425
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 938e89ea323fcdc40800000000000000
+      internalID: 5538568976337528889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_112
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 395
+        width: 33
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beeab490f034c6eb0800000000000000
+      internalID: -4725328177158967573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_113
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 408
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7672b275165b5b930800000000000000
+      internalID: 4158429260625422183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_114
+      rect:
+        serializedVersion: 2
+        x: 1877
+        y: 409
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a9e1cd6e9f3ddb60800000000000000
+      internalID: 7772438481590151584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_115
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 388
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6925453f985563040800000000000000
+      internalID: 4626979718151033494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_116
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 393
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df69bc8debcad0940800000000000000
+      internalID: 5264053475146962685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_117
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 384
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa772ada2549a03d0800000000000000
+      internalID: -3239613899118315606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_118
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 363
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380cf2f98a2fdfef0800000000000000
+      internalID: -72635212928925565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_119
+      rect:
+        serializedVersion: 2
+        x: 1589
+        y: 348
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35fab6983b7773ea0800000000000000
+      internalID: -5893109974402617517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_120
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 324
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc9d5e77b2c8a5da0800000000000000
+      internalID: -5955293438921025076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_121
+      rect:
+        serializedVersion: 2
+        x: 2006
+        y: 344
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963910c44e7338b90800000000000000
+      internalID: -7240882322214382743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_122
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 276
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df2a19338ee63c5e0800000000000000
+      internalID: -1890545474988825859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_123
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 285
+        width: 14
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 037332b7752d9c580800000000000000
+      internalID: -8806276323176401104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_124
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 279
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdcb8f41a5d4c39a0800000000000000
+      internalID: -6252037133402850081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_125
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 186
+        width: 26
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 302065ff9fa35aad0800000000000000
+      internalID: -2691680356878908925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_126
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 232
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3149295039084410800000000000000
+      internalID: 1461428182340682042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_127
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 223
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc728f79f29f42450800000000000000
+      internalID: 6063244981155932109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_128
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 184
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ef5334f0487c6570800000000000000
+      internalID: 8461270020292567012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_129
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 180
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a664ab9ef98a9bd0800000000000000
+      internalID: -2622632106363951454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_130
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 125
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ddb7ba6789a7770800000000000000
+      internalID: 8609361273122708889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_131
+      rect:
+        serializedVersion: 2
+        x: 1588
+        y: 135
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4544c6cc0dbd66a40800000000000000
+      internalID: 5361214096260482132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_132
+      rect:
+        serializedVersion: 2
+        x: 2021
+        y: 138
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 946f04acc2c0f2310800000000000000
+      internalID: 1382336997137380937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_133
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 127
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddd307031324ff490800000000000000
+      internalID: -7710371258001506851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_134
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 122
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 611c391c781bd0190800000000000000
+      internalID: -7994538566886375146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_135
+      rect:
+        serializedVersion: 2
+        x: 1241
+        y: 97
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dbc2c4e4d48e0bb0800000000000000
+      internalID: -4967887289037173807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_136
+      rect:
+        serializedVersion: 2
+        x: 1612
+        y: 80
+        width: 14
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e082e48ba44d180800000000000000
+      internalID: -9091559592308503032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_137
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 35
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59564b87b437d7ac0800000000000000
+      internalID: -3855798937974446699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_138
+      rect:
+        serializedVersion: 2
+        x: 1590
+        y: 66
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5a8bcc6e3daff50800000000000000
+      internalID: 6916073166011409873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_139
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 72
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2df662b5f8400ed00800000000000000
+      internalID: 999804131032330194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_140
+      rect:
+        serializedVersion: 2
+        x: 1981
+        y: 69
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b422398bdca9ca9c0800000000000000
+      internalID: -3914583767736180149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_141
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 39
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4d1e925da2542130800000000000000
+      internalID: 3541046111388966218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_142
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 43
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ad9595ea42636d0800000000000000
+      internalID: -3011178969608627689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_143
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 25
+        width: 59
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d78705cd8ab66ae0800000000000000
+      internalID: -1556351503151167534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_144
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 11
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b4c21eab34e72470800000000000000
+      internalID: 8369909377466025136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_145
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 27
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3fc720df3853c690800000000000000
+      internalID: -7583120316463329477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_146
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 9
+        width: 21
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a5815680a291560800000000000000
+      internalID: 7284900087792687618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_147
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 1
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e80c63a1b7f49a570800000000000000
+      internalID: 8478395163641036942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_148
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 9
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2aae01dbf5c6c060800000000000000
+      internalID: 6973478758364654125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_149
+      rect:
+        serializedVersion: 2
+        x: 1805
+        y: 7
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0fda03fc487e4890800000000000000
+      internalID: -7471902459870650612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KICKBALL_150
+      rect:
+        serializedVersion: 2
+        x: 1887
+        y: 1
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e63b94622f2d6af0800000000000000
+      internalID: -401612967002818847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      KICKBALL_0: 1441323368292921644
+      KICKBALL_1: -5344883368779203612
+      KICKBALL_10: 4455475100526635745
+      KICKBALL_100: 2546382024117437048
+      KICKBALL_101: 6739896352722532247
+      KICKBALL_102: -4505594412412234536
+      KICKBALL_103: 6360439654087311873
+      KICKBALL_104: -3039792773353758606
+      KICKBALL_105: -5775147519437646286
+      KICKBALL_106: -8558346480016635604
+      KICKBALL_107: 79767049886210716
+      KICKBALL_108: 3960025951852217232
+      KICKBALL_109: -3152165440152643963
+      KICKBALL_11: -2526726671973156327
+      KICKBALL_110: 8979971846295729357
+      KICKBALL_111: 5538568976337528889
+      KICKBALL_112: -4725328177158967573
+      KICKBALL_113: 4158429260625422183
+      KICKBALL_114: 7772438481590151584
+      KICKBALL_115: 4626979718151033494
+      KICKBALL_116: 5264053475146962685
+      KICKBALL_117: -3239613899118315606
+      KICKBALL_118: -72635212928925565
+      KICKBALL_119: -5893109974402617517
+      KICKBALL_12: -2020722839548032482
+      KICKBALL_120: -5955293438921025076
+      KICKBALL_121: -7240882322214382743
+      KICKBALL_122: -1890545474988825859
+      KICKBALL_123: -8806276323176401104
+      KICKBALL_124: -6252037133402850081
+      KICKBALL_125: -2691680356878908925
+      KICKBALL_126: 1461428182340682042
+      KICKBALL_127: 6063244981155932109
+      KICKBALL_128: 8461270020292567012
+      KICKBALL_129: -2622632106363951454
+      KICKBALL_13: -9007058733063179941
+      KICKBALL_130: 8609361273122708889
+      KICKBALL_131: 5361214096260482132
+      KICKBALL_132: 1382336997137380937
+      KICKBALL_133: -7710371258001506851
+      KICKBALL_134: -7994538566886375146
+      KICKBALL_135: -4967887289037173807
+      KICKBALL_136: -9091559592308503032
+      KICKBALL_137: -3855798937974446699
+      KICKBALL_138: 6916073166011409873
+      KICKBALL_139: 999804131032330194
+      KICKBALL_14: -2502680861296559089
+      KICKBALL_140: -3914583767736180149
+      KICKBALL_141: 3541046111388966218
+      KICKBALL_142: -3011178969608627689
+      KICKBALL_143: -1556351503151167534
+      KICKBALL_144: 8369909377466025136
+      KICKBALL_145: -7583120316463329477
+      KICKBALL_146: 7284900087792687618
+      KICKBALL_147: 8478395163641036942
+      KICKBALL_148: 6973478758364654125
+      KICKBALL_149: -7471902459870650612
+      KICKBALL_15: 5911073847879308329
+      KICKBALL_150: -401612967002818847
+      KICKBALL_16: 7998897304152724410
+      KICKBALL_17: 8013972842537720900
+      KICKBALL_18: 1478615752322992999
+      KICKBALL_19: -8130307773226133180
+      KICKBALL_2: -4229769845162927980
+      KICKBALL_20: -6382896767029390954
+      KICKBALL_21: 3943904070161448374
+      KICKBALL_22: 3764576182101263598
+      KICKBALL_23: -1303750903017114761
+      KICKBALL_24: 324433157125513825
+      KICKBALL_25: 8939878932775504227
+      KICKBALL_26: -1912133913621067942
+      KICKBALL_27: -4255486379272674213
+      KICKBALL_28: -5687780966416151382
+      KICKBALL_29: 8169471390050288649
+      KICKBALL_3: -7051908298440716247
+      KICKBALL_30: -6655472679950724262
+      KICKBALL_31: 3977999675948194133
+      KICKBALL_32: 6001488246099320075
+      KICKBALL_33: -883733289537112368
+      KICKBALL_34: 1247161670781025174
+      KICKBALL_35: -4227535945433854503
+      KICKBALL_36: -1789555756894428004
+      KICKBALL_37: 4420631473206121869
+      KICKBALL_38: -3209188884940932913
+      KICKBALL_39: 6397546848660443270
+      KICKBALL_4: 284734093293978680
+      KICKBALL_40: -5177764668053242130
+      KICKBALL_41: -1396975349759679696
+      KICKBALL_42: 1043160014135930181
+      KICKBALL_43: -3737407116739905006
+      KICKBALL_44: -8555844773657151994
+      KICKBALL_45: 7366831875096308972
+      KICKBALL_46: 7015265497054024116
+      KICKBALL_47: 6866796565367974469
+      KICKBALL_48: 1397519088989655010
+      KICKBALL_49: 7164315260404845632
+      KICKBALL_5: 6243529386181831426
+      KICKBALL_50: 7696738067093722079
+      KICKBALL_51: 8352430801366821153
+      KICKBALL_52: -2802225901389154675
+      KICKBALL_53: 6166257070187185551
+      KICKBALL_54: 4279486075686673576
+      KICKBALL_55: -7464280493693516090
+      KICKBALL_56: -7357865347141394559
+      KICKBALL_57: 816790415463843519
+      KICKBALL_58: 543914128869491507
+      KICKBALL_59: 4754200184396819786
+      KICKBALL_6: -2366290479941224894
+      KICKBALL_60: 8425543761925923273
+      KICKBALL_61: 5138121809007750750
+      KICKBALL_62: 6353390872564915860
+      KICKBALL_63: 4031264143040823642
+      KICKBALL_64: 8826651096646852683
+      KICKBALL_65: 1639463481181544943
+      KICKBALL_66: -6870326152640927549
+      KICKBALL_67: -1302128431490588777
+      KICKBALL_68: 37594475956317136
+      KICKBALL_69: 7155282883619357113
+      KICKBALL_7: 6509861373273686499
+      KICKBALL_70: 3504192617194908340
+      KICKBALL_71: -6427679269151538300
+      KICKBALL_72: 4556410701317883134
+      KICKBALL_73: 6087522531909813902
+      KICKBALL_74: -5435427857551654641
+      KICKBALL_75: 9026632911562716068
+      KICKBALL_76: -7375103539578386092
+      KICKBALL_77: 5002732611159155065
+      KICKBALL_78: 3949730155330364520
+      KICKBALL_79: 3722052961821718789
+      KICKBALL_8: -6274649007033295523
+      KICKBALL_80: -3486076044235323448
+      KICKBALL_81: 8257849616463183225
+      KICKBALL_82: -4019488993951301409
+      KICKBALL_83: 4678898491997794687
+      KICKBALL_84: -5836090148698903852
+      KICKBALL_85: 1688630605888445158
+      KICKBALL_86: 6369830987065550557
+      KICKBALL_87: -1482456567792431938
+      KICKBALL_88: -9119559404828951203
+      KICKBALL_89: 7473568726019284577
+      KICKBALL_9: 1641061190841623831
+      KICKBALL_90: -1319763749362405527
+      KICKBALL_91: -2092945192459400514
+      KICKBALL_92: -4115553451738625020
+      KICKBALL_93: -387478500862720295
+      KICKBALL_94: -3151855211784436119
+      KICKBALL_95: 2673162898857926354
+      KICKBALL_96: -6411076013234997183
+      KICKBALL_97: -2041272227969440740
+      KICKBALL_98: 3779934173836775782
+      KICKBALL_99: -6688215824545208854
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

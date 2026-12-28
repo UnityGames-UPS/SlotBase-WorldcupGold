@@ -1,0 +1,120 @@
+SHIRT.png
+size:2013,504
+filter:Linear,Linear
+pma:true
+blue/blue/Comp 1/sparkle_fx_0
+bounds:1093,3,47,47
+offsets:126,125,300,300
+blue/blue/Comp 1/sparkle_fx_1
+bounds:1093,3,47,47
+offsets:126,125,300,300
+blue/blue/Comp 1/sparkle_fx_10
+bounds:1371,297,205,179
+offsets:61,66,300,300
+rotate:90
+blue/blue/Comp 1/sparkle_fx_11
+bounds:1182,289,213,187
+offsets:57,61,300,300
+rotate:90
+blue/blue/Comp 1/sparkle_fx_12
+bounds:969,52,219,193
+offsets:54,57,300,300
+rotate:90
+blue/blue/Comp 1/sparkle_fx_13
+bounds:769,47,224,198
+offsets:52,55,300,300
+rotate:90
+blue/blue/Comp 1/sparkle_fx_14
+bounds:767,273,229,202
+offsets:50,52,300,300
+rotate:90
+blue/blue/Comp 1/sparkle_fx_15
+bounds:560,271,231,205
+offsets:50,51,300,300
+rotate:90
+blue/blue/Comp 1/sparkle_fx_16
+bounds:560,39,230,207
+offsets:51,50,300,300
+rotate:90
+blue/blue/Comp 1/sparkle_fx_17
+bounds:971,287,215,209
+offsets:66,49,300,300
+rotate:90
+blue/blue/Comp 1/sparkle_fx_18
+bounds:1164,71,214,209
+offsets:67,49,300,300
+rotate:90
+blue/blue/Comp 1/sparkle_fx_19
+bounds:1375,90,205,177
+offsets:77,50,300,300
+rotate:90
+blue/blue/Comp 1/sparkle_fx_2
+bounds:1164,5,72,64
+offsets:113,116,300,300
+blue/blue/Comp 1/sparkle_fx_20
+bounds:1552,299,203,151
+offsets:79,74,300,300
+rotate:90
+blue/blue/Comp 1/sparkle_fx_21
+bounds:1858,20,179,145
+offsets:103,75,300,300
+rotate:90
+blue/blue/Comp 1/sparkle_fx_22
+bounds:1375,3,143,85
+offsets:138,134,300,300
+blue/blue/Comp 1/sparkle_fx_23
+bounds:969,2,122,48
+offsets:159,136,300,300
+blue/blue/Comp 1/sparkle_fx_24
+bounds:2,12,1,1
+blue/blue/Comp 1/sparkle_fx_25
+bounds:2,12,1,1
+blue/blue/Comp 1/sparkle_fx_26
+bounds:2,12,1,1
+blue/blue/Comp 1/sparkle_fx_27
+bounds:2,12,1,1
+blue/blue/Comp 1/sparkle_fx_28
+bounds:2,12,1,1
+blue/blue/Comp 1/sparkle_fx_29
+bounds:2,12,1,1
+blue/blue/Comp 1/sparkle_fx_30
+bounds:2,12,1,1
+blue/blue/Comp 1/sparkle_fx_31
+bounds:2,12,1,1
+blue/blue/Comp 1/sparkle_fx_32
+bounds:2,12,1,1
+blue/blue/Comp 1/sparkle_fx_33
+bounds:2,12,1,1
+blue/blue/Comp 1/sparkle_fx_34
+bounds:2,12,1,1
+blue/blue/Comp 1/sparkle_fx_35
+bounds:2,12,1,1
+blue/blue/Comp 1/sparkle_fx_3
+bounds:1520,9,99,79
+offsets:101,108,300,300
+blue/blue/Comp 1/sparkle_fx_4
+bounds:1725,41,123,99
+offsets:92,100,300,300
+blue/blue/Comp 1/sparkle_fx_5
+bounds:1865,385,146,117
+offsets:83,94,300,300
+blue/blue/Comp 1/sparkle_fx_6
+bounds:1725,142,167,131
+offsets:76,90,300,300
+rotate:90
+blue/blue/Comp 1/sparkle_fx_7
+bounds:1865,201,182,145
+offsets:71,85,300,300
+rotate:90
+blue/blue/Comp 1/sparkle_fx_8
+bounds:1705,311,191,158
+offsets:68,79,300,300
+rotate:90
+blue/blue/Comp 1/sparkle_fx_9
+bounds:1554,98,199,169
+offsets:64,72,300,300
+rotate:90
+shirt
+bounds:104,29,454,473
+text_shine
+bounds:2,15,100,487

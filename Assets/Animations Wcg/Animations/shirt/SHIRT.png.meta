@@ -1,0 +1,2314 @@
+fileFormatVersion: 2
+guid: 499913ce6f99491419b2ffecf08e7d8a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9012149309557271478
+    second: SHIRT_0
+  - first:
+      213: -602623904380190282
+    second: SHIRT_1
+  - first:
+      213: 1638749354913426898
+    second: SHIRT_2
+  - first:
+      213: 5814870461161003214
+    second: SHIRT_3
+  - first:
+      213: -3219640050451551337
+    second: SHIRT_4
+  - first:
+      213: 4905768095571980015
+    second: SHIRT_5
+  - first:
+      213: -5715328548973686599
+    second: SHIRT_6
+  - first:
+      213: -7822568472679139052
+    second: SHIRT_7
+  - first:
+      213: -6174506783901572261
+    second: SHIRT_8
+  - first:
+      213: -2731056768109581673
+    second: SHIRT_9
+  - first:
+      213: -4650625280034255392
+    second: SHIRT_10
+  - first:
+      213: 416106557870095173
+    second: SHIRT_11
+  - first:
+      213: 871976918871070805
+    second: SHIRT_12
+  - first:
+      213: 7768995481263824385
+    second: SHIRT_13
+  - first:
+      213: -1928105420932631425
+    second: SHIRT_14
+  - first:
+      213: 6290196486986465304
+    second: SHIRT_15
+  - first:
+      213: 2567358208847046225
+    second: SHIRT_16
+  - first:
+      213: 2832426200349720299
+    second: SHIRT_17
+  - first:
+      213: 5853338070611119163
+    second: SHIRT_18
+  - first:
+      213: 7946982958439159222
+    second: SHIRT_19
+  - first:
+      213: 5269752529946846577
+    second: SHIRT_20
+  - first:
+      213: -8662008809463666818
+    second: SHIRT_21
+  - first:
+      213: -2085673596927139215
+    second: SHIRT_22
+  - first:
+      213: -2878353853603327135
+    second: SHIRT_23
+  - first:
+      213: 3126167994420440094
+    second: SHIRT_24
+  - first:
+      213: -4815406884268446449
+    second: SHIRT_25
+  - first:
+      213: 8211660536517895002
+    second: SHIRT_26
+  - first:
+      213: 7992944310273406963
+    second: SHIRT_27
+  - first:
+      213: 8150232735703943768
+    second: SHIRT_28
+  - first:
+      213: -4283574519101501251
+    second: SHIRT_29
+  - first:
+      213: 2674115956689001716
+    second: SHIRT_30
+  - first:
+      213: -2502915789871893990
+    second: SHIRT_31
+  - first:
+      213: 1908171990700252022
+    second: SHIRT_32
+  - first:
+      213: 4727018893591520512
+    second: SHIRT_33
+  - first:
+      213: -4150935982531671114
+    second: SHIRT_34
+  - first:
+      213: -2805713094045316071
+    second: SHIRT_35
+  - first:
+      213: -4015479293555065135
+    second: SHIRT_36
+  - first:
+      213: -1166157853626165467
+    second: SHIRT_37
+  - first:
+      213: -7977461795287631007
+    second: SHIRT_38
+  - first:
+      213: 8117981692204327216
+    second: SHIRT_39
+  - first:
+      213: -8181644753137274885
+    second: SHIRT_40
+  - first:
+      213: -4666409294548104067
+    second: SHIRT_41
+  - first:
+      213: -2027011520260919122
+    second: SHIRT_42
+  - first:
+      213: 4919257763352235780
+    second: SHIRT_43
+  - first:
+      213: -6510789164634574684
+    second: SHIRT_44
+  - first:
+      213: -3374929905709628015
+    second: SHIRT_45
+  - first:
+      213: 7436479184105373082
+    second: SHIRT_46
+  - first:
+      213: 7022759649988349677
+    second: SHIRT_47
+  - first:
+      213: -7521404535073064013
+    second: SHIRT_48
+  - first:
+      213: 5444124314766489032
+    second: SHIRT_49
+  - first:
+      213: 7947992504586676009
+    second: SHIRT_50
+  - first:
+      213: -6816468212562995802
+    second: SHIRT_51
+  - first:
+      213: 8653075052588220741
+    second: SHIRT_52
+  - first:
+      213: 139342146957641840
+    second: SHIRT_53
+  - first:
+      213: -4690623133229790064
+    second: SHIRT_54
+  - first:
+      213: -1330990999912230792
+    second: SHIRT_55
+  - first:
+      213: -5172296426611673179
+    second: SHIRT_56
+  - first:
+      213: -144002105616081719
+    second: SHIRT_57
+  - first:
+      213: 8739127828096004558
+    second: SHIRT_58
+  - first:
+      213: -4411135794853639485
+    second: SHIRT_59
+  - first:
+      213: 7052942967699804183
+    second: SHIRT_60
+  - first:
+      213: 8207981051572437733
+    second: SHIRT_61
+  - first:
+      213: -4339109865133230680
+    second: SHIRT_62
+  - first:
+      213: -1903435240921768176
+    second: SHIRT_63
+  - first:
+      213: -7223232805679914778
+    second: SHIRT_64
+  - first:
+      213: -4501212204217441734
+    second: SHIRT_65
+  - first:
+      213: 6417816019598545529
+    second: SHIRT_66
+  - first:
+      213: -6519325450944250391
+    second: SHIRT_67
+  - first:
+      213: 7944530461308858414
+    second: SHIRT_68
+  - first:
+      213: 359830600822735479
+    second: SHIRT_69
+  - first:
+      213: -4717383180141421147
+    second: SHIRT_70
+  - first:
+      213: 4430234318005737169
+    second: SHIRT_71
+  - first:
+      213: 6515368888595109314
+    second: SHIRT_72
+  - first:
+      213: -5467127710827572815
+    second: SHIRT_73
+  - first:
+      213: -8564396287948014547
+    second: SHIRT_74
+  - first:
+      213: -7044978859561412915
+    second: SHIRT_75
+  - first:
+      213: 5842488464372911727
+    second: SHIRT_76
+  - first:
+      213: 6839342158750458957
+    second: SHIRT_77
+  - first:
+      213: 8433662859392236006
+    second: SHIRT_78
+  - first:
+      213: 5371474496907875963
+    second: SHIRT_79
+  - first:
+      213: 4677010737095515227
+    second: SHIRT_80
+  - first:
+      213: -4007725228894450979
+    second: SHIRT_81
+  - first:
+      213: -3424276258699792832
+    second: SHIRT_82
+  - first:
+      213: 7284850399100262613
+    second: SHIRT_83
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SHIRT_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 102
+        height: 489
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb61f27c06911d70800000000000000
+      internalID: 9012149309557271478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_1
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 2
+        width: 454
+        height: 473
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b1824670cc03a7f0800000000000000
+      internalID: -602623904380190282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_2
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 474
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dde3871bd10eb610800000000000000
+      internalID: 1638749354913426898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_3
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 453
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec8d96c30e192b050800000000000000
+      internalID: 5814870461161003214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_4
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 453
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79be638be6a8153d0800000000000000
+      internalID: -3219640050451551337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_5
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 434
+        width: 74
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fee230f471ac41440800000000000000
+      internalID: 4905768095571980015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_6
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 471
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b056cf37f21fa0b0800000000000000
+      internalID: -5715328548973686599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_7
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 415
+        width: 101
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4193aca7b67a07390800000000000000
+      internalID: -7822568472679139052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_8
+      rect:
+        serializedVersion: 2
+        x: 1910
+        y: 454
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b53ae424bcebf4aa0800000000000000
+      internalID: -6174506783901572261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_9
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 430
+        width: 39
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79ae663d656591ad0800000000000000
+      internalID: -2731056768109581673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_10
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 408
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed4b18a2f8a57fb0800000000000000
+      internalID: -4650625280034255392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_11
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 247
+        width: 200
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54bbe82b5be46c500800000000000000
+      internalID: 416106557870095173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_12
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 247
+        width: 195
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55856a54362e91c00800000000000000
+      internalID: 871976918871070805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_13
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 437
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10e58527a3401db60800000000000000
+      internalID: 7768995481263824385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_14
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 415
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f743ecfc55efd35e0800000000000000
+      internalID: -1928105420932631425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_15
+      rect:
+        serializedVersion: 2
+        x: 1724
+        y: 363
+        width: 125
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8100d36c0644b4750800000000000000
+      internalID: 6290196486986465304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_16
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 324
+        width: 141
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156e28140b611a320800000000000000
+      internalID: 2567358208847046225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_17
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 400
+        width: 39
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beeba545f9cce4720800000000000000
+      internalID: 2832426200349720299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_18
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 381
+        width: 39
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ccb0186fb3b3150800000000000000
+      internalID: 5853338070611119163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_19
+      rect:
+        serializedVersion: 2
+        x: 1553
+        y: 206
+        width: 171
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b559d155ea594e60800000000000000
+      internalID: 7946982958439159222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_20
+      rect:
+        serializedVersion: 2
+        x: 1889
+        y: 356
+        width: 35
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 175a2b1710ce12940800000000000000
+      internalID: 5269752529946846577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_21
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 374
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e772d9e81ec5ac780800000000000000
+      internalID: -8662008809463666818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_22
+      rect:
+        serializedVersion: 2
+        x: 1241
+        y: 365
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1722fb9f9e23e03e0800000000000000
+      internalID: -2085673596927139215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_23
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 310
+        width: 58
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 163d81a9b680e08d0800000000000000
+      internalID: -2878353853603327135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_24
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 348
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1c20af4a31626b20800000000000000
+      internalID: 3126167994420440094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_25
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 336
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d653ea3fc3c2db0800000000000000
+      internalID: -4815406884268446449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_26
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 307
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a532e3f20cda5f170800000000000000
+      internalID: 8211660536517895002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_27
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 299
+        width: 37
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f773537084acee60800000000000000
+      internalID: 7992944310273406963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_28
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 247
+        width: 98
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ac468cd717b1170800000000000000
+      internalID: 8150232735703943768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_29
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 268
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db05a049bafad84c0800000000000000
+      internalID: -4283574519101501251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_30
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 293
+        width: 50
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fcd6a66b4e5c1520800000000000000
+      internalID: 2674115956689001716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_31
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 321
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1238f1a95bd34dd0800000000000000
+      internalID: -2502915789871893990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_32
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 273
+        width: 49
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67bd90cc0503b7a10800000000000000
+      internalID: 1908171990700252022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_33
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 302
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005251f83aeb99140800000000000000
+      internalID: 4727018893591520512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_34
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 317
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb00db67b9e466c0800000000000000
+      internalID: -4150935982531671114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_35
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 291
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91c44c76eca1019d0800000000000000
+      internalID: -2805713094045316071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_36
+      rect:
+        serializedVersion: 2
+        x: 1724
+        y: 194
+        width: 133
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1deb6b08bd62648c0800000000000000
+      internalID: -4015479293555065135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_37
+      rect:
+        serializedVersion: 2
+        x: 1949
+        y: 304
+        width: 55
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52794965c99f0dfe0800000000000000
+      internalID: -1166157853626165467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_38
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 252
+        width: 53
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b71aa73cc5a4190800000000000000
+      internalID: -7977461795287631007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_39
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 275
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 031a6f0965dd8a070800000000000000
+      internalID: 8117981692204327216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_40
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 248
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff60daf175f47e80800000000000000
+      internalID: -8181644753137274885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_41
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 247
+        width: 60
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c01e568759d3fb0800000000000000
+      internalID: -4666409294548104067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_42
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 265
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea0393b03cb9ed3e0800000000000000
+      internalID: -2027011520260919122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_43
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 230
+        width: 60
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f41375fd6b44440800000000000000
+      internalID: 4919257763352235780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_44
+      rect:
+        serializedVersion: 2
+        x: 1864
+        y: 120
+        width: 147
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a07e7a10c705a5a0800000000000000
+      internalID: -6510789164634574684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_45
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 196
+        width: 39
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195c554c127d921d0800000000000000
+      internalID: -3374929905709628015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_46
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 234
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9dff24fa6ea33760800000000000000
+      internalID: 7436479184105373082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_47
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 232
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee808881bad57160800000000000000
+      internalID: 7022759649988349677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_48
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 232
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb35faec6a9e9790800000000000000
+      internalID: -7521404535073064013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_49
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 227
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c539b6583a6d8b40800000000000000
+      internalID: 5444124314766489032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_50
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 218
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9272b599211fc4e60800000000000000
+      internalID: 7947992504586676009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_51
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 208
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5d07f964a0761a0800000000000000
+      internalID: -6816468212562995802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_52
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 228
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 541c0541ae5e51870800000000000000
+      internalID: 8653075052588220741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_53
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 92
+        width: 140
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07886a3c1fa0fe100800000000000000
+      internalID: 139342146957641840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_54
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 173
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ccb90cc1f87eeb0800000000000000
+      internalID: -4690623133229790064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_55
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 17
+        width: 175
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8705dfaccbe578de0800000000000000
+      internalID: -1330990999912230792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_56
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 194
+        width: 40
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a7f9c2ddcf4838b0800000000000000
+      internalID: -5172296426611673179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_57
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 170
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc58df09d6600ef0800000000000000
+      internalID: -144002105616081719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_58
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 183
+        width: 39
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec1b460357e974970800000000000000
+      internalID: 8739127828096004558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_59
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 16
+        width: 189
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca0db3ad5f78c2c0800000000000000
+      internalID: -4411135794853639485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_60
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 1
+        width: 181
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71016d2d24611e160800000000000000
+      internalID: 7052942967699804183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_61
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 173
+        width: 38
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e2cc16574b98e170800000000000000
+      internalID: 8207981051572437733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_62
+      rect:
+        serializedVersion: 2
+        x: 1704
+        y: 1
+        width: 160
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a53757319268c3c0800000000000000
+      internalID: -4339109865133230680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_63
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 76
+        width: 142
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01fd5e3bbb3a595e0800000000000000
+      internalID: -1903435240921768176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_64
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 148
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e02087980ce1cb90800000000000000
+      internalID: -7223232805679914778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_65
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 76
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3267f4495b7881c0800000000000000
+      internalID: -4501212204217441734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_66
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 21
+        width: 54
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9729bf1baa9a01950800000000000000
+      internalID: 6417816019598545529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_67
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 16
+        width: 96
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9edfd411b04b685a0800000000000000
+      internalID: -6519325450944250391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_68
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 77
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e20b595dc54a04e60800000000000000
+      internalID: 7944530461308858414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_69
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 58
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772ca5566006ef400800000000000000
+      internalID: 359830600822735479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_70
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 51
+        width: 36
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad944ecdfc788eb0800000000000000
+      internalID: -4717383180141421147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_71
+      rect:
+        serializedVersion: 2
+        x: 1587
+        y: 65
+        width: 48
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d61a7cc3aa5b7d30800000000000000
+      internalID: 4430234318005737169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_72
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 93
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5d759fb7d3b6a50800000000000000
+      internalID: 6515368888595109314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_73
+      rect:
+        serializedVersion: 2
+        x: 1864
+        y: 1
+        width: 148
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b19d66205cd024b0800000000000000
+      internalID: -5467127710827572815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_74
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 1
+        width: 59
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c3f25c3f6252980800000000000000
+      internalID: -8564396287948014547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_75
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 30
+        width: 60
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc694b99d053b3e90800000000000000
+      internalID: -7044978859561412915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_76
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 56
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6ec343bd40b41150800000000000000
+      internalID: 5842488464372911727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_77
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 22
+        width: 57
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44acadf4793aee50800000000000000
+      internalID: 6839342158750458957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_78
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 1
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e9ba79efa36a0570800000000000000
+      internalID: 8433662859392236006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_79
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 1
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b76934c789f4b8a40800000000000000
+      internalID: 5371474496907875963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_80
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 6
+        width: 51
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5c144b4c7418e040800000000000000
+      internalID: 4677010737095515227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_81
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 1
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dda006e5323b168c0800000000000000
+      internalID: -4007725228894450979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_82
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 1
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e2563a2e68a70d0800000000000000
+      internalID: -3424276258699792832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHIRT_83
+      rect:
+        serializedVersion: 2
+        x: 1605
+        y: 20
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d8db3857dcf81560800000000000000
+      internalID: 7284850399100262613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SHIRT_0: 9012149309557271478
+      SHIRT_1: -602623904380190282
+      SHIRT_10: -4650625280034255392
+      SHIRT_11: 416106557870095173
+      SHIRT_12: 871976918871070805
+      SHIRT_13: 7768995481263824385
+      SHIRT_14: -1928105420932631425
+      SHIRT_15: 6290196486986465304
+      SHIRT_16: 2567358208847046225
+      SHIRT_17: 2832426200349720299
+      SHIRT_18: 5853338070611119163
+      SHIRT_19: 7946982958439159222
+      SHIRT_2: 1638749354913426898
+      SHIRT_20: 5269752529946846577
+      SHIRT_21: -8662008809463666818
+      SHIRT_22: -2085673596927139215
+      SHIRT_23: -2878353853603327135
+      SHIRT_24: 3126167994420440094
+      SHIRT_25: -4815406884268446449
+      SHIRT_26: 8211660536517895002
+      SHIRT_27: 7992944310273406963
+      SHIRT_28: 8150232735703943768
+      SHIRT_29: -4283574519101501251
+      SHIRT_3: 5814870461161003214
+      SHIRT_30: 2674115956689001716
+      SHIRT_31: -2502915789871893990
+      SHIRT_32: 1908171990700252022
+      SHIRT_33: 4727018893591520512
+      SHIRT_34: -4150935982531671114
+      SHIRT_35: -2805713094045316071
+      SHIRT_36: -4015479293555065135
+      SHIRT_37: -1166157853626165467
+      SHIRT_38: -7977461795287631007
+      SHIRT_39: 8117981692204327216
+      SHIRT_4: -3219640050451551337
+      SHIRT_40: -8181644753137274885
+      SHIRT_41: -4666409294548104067
+      SHIRT_42: -2027011520260919122
+      SHIRT_43: 4919257763352235780
+      SHIRT_44: -6510789164634574684
+      SHIRT_45: -3374929905709628015
+      SHIRT_46: 7436479184105373082
+      SHIRT_47: 7022759649988349677
+      SHIRT_48: -7521404535073064013
+      SHIRT_49: 5444124314766489032
+      SHIRT_5: 4905768095571980015
+      SHIRT_50: 7947992504586676009
+      SHIRT_51: -6816468212562995802
+      SHIRT_52: 8653075052588220741
+      SHIRT_53: 139342146957641840
+      SHIRT_54: -4690623133229790064
+      SHIRT_55: -1330990999912230792
+      SHIRT_56: -5172296426611673179
+      SHIRT_57: -144002105616081719
+      SHIRT_58: 8739127828096004558
+      SHIRT_59: -4411135794853639485
+      SHIRT_6: -5715328548973686599
+      SHIRT_60: 7052942967699804183
+      SHIRT_61: 8207981051572437733
+      SHIRT_62: -4339109865133230680
+      SHIRT_63: -1903435240921768176
+      SHIRT_64: -7223232805679914778
+      SHIRT_65: -4501212204217441734
+      SHIRT_66: 6417816019598545529
+      SHIRT_67: -6519325450944250391
+      SHIRT_68: 7944530461308858414
+      SHIRT_69: 359830600822735479
+      SHIRT_7: -7822568472679139052
+      SHIRT_70: -4717383180141421147
+      SHIRT_71: 4430234318005737169
+      SHIRT_72: 6515368888595109314
+      SHIRT_73: -5467127710827572815
+      SHIRT_74: -8564396287948014547
+      SHIRT_75: -7044978859561412915
+      SHIRT_76: 5842488464372911727
+      SHIRT_77: 6839342158750458957
+      SHIRT_78: 8433662859392236006
+      SHIRT_79: 5371474496907875963
+      SHIRT_8: -6174506783901572261
+      SHIRT_80: 4677010737095515227
+      SHIRT_81: -4007725228894450979
+      SHIRT_82: -3424276258699792832
+      SHIRT_83: 7284850399100262613
+      SHIRT_9: -2731056768109581673
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

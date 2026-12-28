@@ -1,0 +1,117 @@
+Ballwing.png
+size:1845,838
+filter:Linear,Linear
+pma:true
+BALL
+bounds:1095,208,244,238
+offsets:1,1,246,240
+rotate:90
+BG
+bounds:2,5,357,370
+offsets:1,1,359,372
+rotate:90
+Comp 1/Comp 1_00000
+bounds:286,370,75,68
+offsets:200,98,480,270
+Comp 1/Comp 1_00001
+bounds:374,2,142,203
+offsets:170,34,480,270
+rotate:90
+Comp 1/Comp 1_00002
+bounds:945,454,127,237
+offsets:177,16,480,270
+rotate:90
+Comp 1/Comp 1_00003
+bounds:1360,371,236,224
+offsets:125,22,480,270
+Comp 1/Comp 1_00004
+bounds:651,178,260,214
+offsets:115,26,480,270
+rotate:90
+Comp 1/Comp 1_00005
+bounds:681,579,257,217
+offsets:117,25,480,270
+rotate:90
+Comp 1/Comp 1_00006
+bounds:900,583,253,222
+offsets:119,23,480,270
+rotate:90
+Comp 1/Comp 1_00007
+bounds:867,187,252,226
+offsets:118,20,480,270
+rotate:90
+Comp 1/Comp 1_00008
+bounds:1124,589,247,234
+offsets:120,15,480,270
+rotate:90
+Comp 1/Comp 1_00009
+bounds:1360,597,241,239
+offsets:124,12,480,270
+Comp 1/Comp 1_00010
+bounds:1603,600,236,240
+offsets:126,13,480,270
+rotate:90
+Comp 1/Comp 1_00011
+bounds:1603,369,229,239
+offsets:130,14,480,270
+rotate:90
+Comp 1/Comp 1_00012
+bounds:1335,158,211,234
+offsets:142,17,480,270
+rotate:90
+Comp 1/Comp 1_00013
+bounds:1104,15,191,229
+offsets:150,19,480,270
+rotate:90
+Comp 1/Comp 1_00014
+bounds:1571,200,167,214
+offsets:159,27,480,270
+rotate:90
+Comp 1/Comp 1_00015
+bounds:733,7,169,203
+offsets:158,31,480,270
+rotate:90
+Comp 1/Comp 1_00016
+bounds:938,17,168,164
+offsets:159,52,480,270
+rotate:90
+Comp 1/Comp 1_00017
+bounds:1659,32,166,159
+offsets:161,53,480,270
+rotate:90
+Comp 1/Comp 1_00018
+bounds:1335,2,162,154
+offsets:164,54,480,270
+Comp 1/Comp 1_00019
+bounds:1499,5,158,151
+offsets:166,55,480,270
+Comp 1/Comp 1_00020
+bounds:579,4,152,140
+offsets:170,58,480,270
+Comp 1/Comp 1_00021
+bounds:797,441,146,136
+offsets:172,62,480,270
+Comp 1/Comp 1_00022
+bounds:681,440,137,114
+offsets:175,78,480,270
+rotate:90
+Comp 1/Comp 1_00023
+bounds:1184,474,113,100
+offsets:182,84,480,270
+rotate:90
+Comp 1/Comp 1_00024
+bounds:2,2,1,1
+NET
+bounds:374,146,292,275
+rotate:90
+RIBBON
+bounds:158,372,464,126
+offsets:1,1,466,128
+rotate:90
+RING
+bounds:286,440,393,396
+offsets:1,1,395,398
+WINGS
+bounds:2,364,472,154
+offsets:1,1,474,156
+rotate:90

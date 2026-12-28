@@ -1,0 +1,2418 @@
+fileFormatVersion: 2
+guid: 394815e9a0bac66459c99bc061ab2b9a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1882824637069654069
+    second: BG_Partical_0
+  - first:
+      213: 3022916952469432430
+    second: BG_Partical_1
+  - first:
+      213: 4366263522762077358
+    second: BG_Partical_2
+  - first:
+      213: 72116443697167911
+    second: BG_Partical_3
+  - first:
+      213: -4788708739245415129
+    second: BG_Partical_4
+  - first:
+      213: -7738773347135324727
+    second: BG_Partical_5
+  - first:
+      213: 6196806258556971572
+    second: BG_Partical_6
+  - first:
+      213: 5081199049978565916
+    second: BG_Partical_7
+  - first:
+      213: 2519686175742144205
+    second: BG_Partical_8
+  - first:
+      213: -2550345343886641629
+    second: BG_Partical_9
+  - first:
+      213: 7701361925852349214
+    second: BG_Partical_10
+  - first:
+      213: -7767067180633841903
+    second: BG_Partical_11
+  - first:
+      213: -4867608990683143035
+    second: BG_Partical_12
+  - first:
+      213: 1136083432874391568
+    second: BG_Partical_13
+  - first:
+      213: -8519433126505308638
+    second: BG_Partical_14
+  - first:
+      213: -3373675978729329070
+    second: BG_Partical_15
+  - first:
+      213: -4881424555822666285
+    second: BG_Partical_16
+  - first:
+      213: -2707856888098474115
+    second: BG_Partical_17
+  - first:
+      213: 6593077690291091911
+    second: BG_Partical_18
+  - first:
+      213: -6155344576590762253
+    second: BG_Partical_19
+  - first:
+      213: 2004894226510422688
+    second: BG_Partical_20
+  - first:
+      213: 3795591473582024849
+    second: BG_Partical_21
+  - first:
+      213: -229212091629663650
+    second: BG_Partical_22
+  - first:
+      213: 7965402185894184801
+    second: BG_Partical_23
+  - first:
+      213: 1559206165154768373
+    second: BG_Partical_24
+  - first:
+      213: -8538339866014033265
+    second: BG_Partical_25
+  - first:
+      213: 5584023428281585303
+    second: BG_Partical_26
+  - first:
+      213: 5209622920574902112
+    second: BG_Partical_27
+  - first:
+      213: -9141345405411655227
+    second: BG_Partical_28
+  - first:
+      213: -3091464480982006603
+    second: BG_Partical_29
+  - first:
+      213: 6932104885547844360
+    second: BG_Partical_30
+  - first:
+      213: 1661949181650788767
+    second: BG_Partical_31
+  - first:
+      213: -6018797943959566474
+    second: BG_Partical_32
+  - first:
+      213: 121133416663744344
+    second: BG_Partical_33
+  - first:
+      213: -4359068129994142443
+    second: BG_Partical_34
+  - first:
+      213: 157189019245778794
+    second: BG_Partical_35
+  - first:
+      213: -2787546054020721450
+    second: BG_Partical_36
+  - first:
+      213: 5699370140340257664
+    second: BG_Partical_37
+  - first:
+      213: -4103323869612381122
+    second: BG_Partical_38
+  - first:
+      213: 8573795741439078817
+    second: BG_Partical_39
+  - first:
+      213: 8392338369680234844
+    second: BG_Partical_40
+  - first:
+      213: -5687476046625699283
+    second: BG_Partical_41
+  - first:
+      213: 587033287518328341
+    second: BG_Partical_42
+  - first:
+      213: 7243955985352185097
+    second: BG_Partical_43
+  - first:
+      213: 3197172498190290313
+    second: BG_Partical_44
+  - first:
+      213: -746839040426342446
+    second: BG_Partical_45
+  - first:
+      213: 4386984718649616863
+    second: BG_Partical_46
+  - first:
+      213: -7581860398499184148
+    second: BG_Partical_47
+  - first:
+      213: 3040996860679344899
+    second: BG_Partical_48
+  - first:
+      213: 1139994661820865472
+    second: BG_Partical_49
+  - first:
+      213: -3246063930333589814
+    second: BG_Partical_50
+  - first:
+      213: -6295875443739092353
+    second: BG_Partical_51
+  - first:
+      213: 911306224932417436
+    second: BG_Partical_52
+  - first:
+      213: -6888713043362348566
+    second: BG_Partical_53
+  - first:
+      213: -845566568875000767
+    second: BG_Partical_54
+  - first:
+      213: 5941402626980615715
+    second: BG_Partical_55
+  - first:
+      213: 3230642867250766409
+    second: BG_Partical_56
+  - first:
+      213: 4433975934724551375
+    second: BG_Partical_57
+  - first:
+      213: -3822540998745465742
+    second: BG_Partical_58
+  - first:
+      213: -7456513291782853897
+    second: BG_Partical_59
+  - first:
+      213: 1363557137954362501
+    second: BG_Partical_60
+  - first:
+      213: 3133756136661260730
+    second: BG_Partical_61
+  - first:
+      213: -385690221319257600
+    second: BG_Partical_62
+  - first:
+      213: -2707695604677325339
+    second: BG_Partical_63
+  - first:
+      213: 4166002829943311908
+    second: BG_Partical_64
+  - first:
+      213: 3138090722586883255
+    second: BG_Partical_65
+  - first:
+      213: -9074653828867933727
+    second: BG_Partical_66
+  - first:
+      213: 140832806340639669
+    second: BG_Partical_67
+  - first:
+      213: -5073402347753016411
+    second: BG_Partical_68
+  - first:
+      213: 8417059496784101419
+    second: BG_Partical_69
+  - first:
+      213: -7859904774405096249
+    second: BG_Partical_70
+  - first:
+      213: 1574281323747741450
+    second: BG_Partical_71
+  - first:
+      213: 505881135590747590
+    second: BG_Partical_72
+  - first:
+      213: -1247283550608757028
+    second: BG_Partical_73
+  - first:
+      213: 1267188894557917250
+    second: BG_Partical_74
+  - first:
+      213: -7174485824672797863
+    second: BG_Partical_75
+  - first:
+      213: -2513462805471647928
+    second: BG_Partical_76
+  - first:
+      213: 2516684384620658914
+    second: BG_Partical_77
+  - first:
+      213: -6608408166272387307
+    second: BG_Partical_78
+  - first:
+      213: -5107953330311440395
+    second: BG_Partical_79
+  - first:
+      213: -7764077963134912930
+    second: BG_Partical_80
+  - first:
+      213: 5665621221977813647
+    second: BG_Partical_81
+  - first:
+      213: 5398687902464802319
+    second: BG_Partical_82
+  - first:
+      213: -1025233495469267302
+    second: BG_Partical_83
+  - first:
+      213: 1125709143737498711
+    second: BG_Partical_84
+  - first:
+      213: 305617356601510288
+    second: BG_Partical_85
+  - first:
+      213: -2060030006038165910
+    second: BG_Partical_86
+  - first:
+      213: -8835633808414434413
+    second: BG_Partical_87
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BG_Partical_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1371
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 538f3e22803212a10800000000000000
+      internalID: 1882824637069654069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_1
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1234
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e686271c3fe83f920800000000000000
+      internalID: 3022916952469432430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_2
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 1371
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea4bafd5a85189c30800000000000000
+      internalID: 4366263522762077358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_3
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 1234
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72eb8010685300100800000000000000
+      internalID: 72116443697167911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_4
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 1371
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725e778f5c61b8db0800000000000000
+      internalID: -4788708739245415129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_5
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 1234
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cdfcbe74aa5a9490800000000000000
+      internalID: -7738773347135324727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_6
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 1371
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43aa437c57a7ff550800000000000000
+      internalID: 6196806258556971572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_7
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 1234
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1556075d9b048640800000000000000
+      internalID: 5081199049978565916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_8
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 1371
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcea29a1a39b7f220800000000000000
+      internalID: 2519686175742144205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_9
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 1234
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 326b01b0c6a5b9cd0800000000000000
+      internalID: -2550345343886641629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_10
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 1371
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13c5253edbb0ea60800000000000000
+      internalID: 7701361925852349214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_11
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 1234
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f99b70d85d53490800000000000000
+      internalID: -7767067180633841903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_12
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 1371
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58465d4a967c27cb0800000000000000
+      internalID: -4867608990683143035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_13
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 1234
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0183fabecdd24cf00800000000000000
+      internalID: 1136083432874391568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_14
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 1371
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e94f695b4e4c980800000000000000
+      internalID: -8519433126505308638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_15
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 1234
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25ee194629b4e21d0800000000000000
+      internalID: -3373675978729329070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_16
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1097
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd2258ba32b14cb0800000000000000
+      internalID: -4881424555822666285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_17
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 960
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d77bb42d182cb6ad0800000000000000
+      internalID: -2707856888098474115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_18
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 1097
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c97a5a4a315f7b50800000000000000
+      internalID: 6593077690291091911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_19
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 960
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fe2e2258b2d39aa0800000000000000
+      internalID: -6155344576590762253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_20
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 1097
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a2a2673da0d2db10800000000000000
+      internalID: 2004894226510422688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_21
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 960
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 198ab57d556aca430800000000000000
+      internalID: 3795591473582024849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_22
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 1097
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a803c21dca1dcf0800000000000000
+      internalID: -229212091629663650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_23
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 960
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 167c757e51bca8e60800000000000000
+      internalID: 7965402185894184801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_24
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 1097
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f526a50fb963a510800000000000000
+      internalID: 1559206165154768373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_25
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 960
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8a5da24129b18980800000000000000
+      internalID: -8538339866014033265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_26
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 1097
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79ece2cf8bf6e7d40800000000000000
+      internalID: 5584023428281585303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_27
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 960
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f999ac17c4c4840800000000000000
+      internalID: 5209622920574902112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_28
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 1097
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c10a4569ca632180800000000000000
+      internalID: -9141345405411655227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_29
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 960
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4845f0f69e815d0800000000000000
+      internalID: -3091464480982006603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_30
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 1097
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80344d06aa8c33060800000000000000
+      internalID: 6932104885547844360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_31
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 960
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f91eb0fa9fd601710800000000000000
+      internalID: 1661949181650788767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_32
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 823
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677407fa82fe87ca0800000000000000
+      internalID: -6018797943959566474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_33
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 686
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ffbae533a5ea100800000000000000
+      internalID: 121133416663744344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_34
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 823
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d09ff81aa7183c0800000000000000
+      internalID: -4359068129994142443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_35
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 686
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a679cb684927e2200800000000000000
+      internalID: 157189019245778794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_36
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 823
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d49d0702a5a059d0800000000000000
+      internalID: -2787546054020721450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_37
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 686
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 083037232fa381f40800000000000000
+      internalID: 5699370140340257664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_38
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 823
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3c6f515ea01e07c0800000000000000
+      internalID: -4103323869612381122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_39
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 686
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a1bb390dcd3cf670800000000000000
+      internalID: 8573795741439078817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_40
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 823
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59dbaf5843977470800000000000000
+      internalID: 8392338369680234844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_41
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 686
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a055c4ba60211b0800000000000000
+      internalID: -5687476046625699283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_42
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 823
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5161cdd2aaf852800800000000000000
+      internalID: 587033287518328341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_43
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 686
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9055b7ba693b78460800000000000000
+      internalID: 7243955985352185097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_44
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 823
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98dc740a273ae5c20800000000000000
+      internalID: 3197172498190290313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_45
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 686
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d78ef289d1b2a5f0800000000000000
+      internalID: -746839040426342446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_46
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 823
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd96d2ebb53b1ec30800000000000000
+      internalID: 4386984718649616863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_47
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 686
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1cad25322d7c690800000000000000
+      internalID: -7581860398499184148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_48
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 549
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 303dedb688ac33a20800000000000000
+      internalID: 3040996860679344899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_49
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 412
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb9cafda1312df00800000000000000
+      internalID: 1139994661820865472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_50
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 549
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace0242cd0aa3f2d0800000000000000
+      internalID: -3246063930333589814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_51
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 412
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a93d114ae80a8a0800000000000000
+      internalID: -6295875443739092353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_52
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 549
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9fe2baee2c95ac00800000000000000
+      internalID: 911306224932417436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_53
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 412
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae189ca2cff5660a0800000000000000
+      internalID: -6888713043362348566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_54
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 549
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c72448fa1f344f0800000000000000
+      internalID: -845566568875000767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_55
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 412
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32690c8d53a147250800000000000000
+      internalID: 5941402626980615715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_56
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 549
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 942a1a2329c85dc20800000000000000
+      internalID: 3230642867250766409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_57
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 412
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc233e3de95a88d30800000000000000
+      internalID: 4433975934724551375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_58
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 549
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27cd86ed63b93fac0800000000000000
+      internalID: -3822540998745465742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_59
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 412
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7faed4cdaa4258890800000000000000
+      internalID: -7456513291782853897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_60
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 549
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584d7b61ef35ce210800000000000000
+      internalID: 1363557137954362501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_61
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 412
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab9156a5a965d7b20800000000000000
+      internalID: 3133756136661260730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_62
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 549
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0028ce489c0c5aaf0800000000000000
+      internalID: -385690221319257600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_63
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 412
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed425b81355c6ad0800000000000000
+      internalID: -2707695604677325339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_64
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 275
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e0b0c508d90d930800000000000000
+      internalID: 4166002829943311908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_65
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 138
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b47db8c2ecbc8b20800000000000000
+      internalID: 3138090722586883255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_66
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 275
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e930b61c6a501280800000000000000
+      internalID: -9074653828867933727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_67
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 138
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbb7a2f0b654f100800000000000000
+      internalID: 140832806340639669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_68
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 275
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a37c8bd177a799b0800000000000000
+      internalID: -5073402347753016411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_69
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 138
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20052f44076fc470800000000000000
+      internalID: 8417059496784101419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_70
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 275
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ccff2150420ce290800000000000000
+      internalID: -7859904774405096249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_71
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 138
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f0486e588f8d510800000000000000
+      internalID: 1574281323747741450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_72
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 275
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cd25796630450700800000000000000
+      internalID: 505881135590747590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_73
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 138
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdee6c71832c0bee0800000000000000
+      internalID: -1247283550608757028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_74
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 275
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 240d173f595f59110800000000000000
+      internalID: 1267188894557917250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_75
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 138
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b6d4e872b1f6c90800000000000000
+      internalID: -7174485824672797863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_76
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 275
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847a4b335e26e1dd0800000000000000
+      internalID: -2513462805471647928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_77
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 138
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e046152d1f0de220800000000000000
+      internalID: 2516684384620658914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_78
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 275
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5173b8e19c73a44a0800000000000000
+      internalID: -6608408166272387307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_79
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 138
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f753895287ec19b0800000000000000
+      internalID: -5107953330311440395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_80
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56b7e67a34704490800000000000000
+      internalID: -7764077963134912930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_81
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 1
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f82f6efcb7450ae40800000000000000
+      internalID: 5665621221977813647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_82
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 1
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0efc973b0efbea40800000000000000
+      internalID: 5398687902464802319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_83
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 1
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96e8ba5193a5c1f0800000000000000
+      internalID: -1025233495469267302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_84
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 1
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75cf1e080825f9f00800000000000000
+      internalID: 1125709143737498711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_85
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 1
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0994d69dd55cd3400800000000000000
+      internalID: 305617356601510288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_86
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 1
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a66037fbf9d4963e0800000000000000
+      internalID: -2060030006038165910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_Partical_87
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 1
+        width: 242
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b960c4dd5816580800000000000000
+      internalID: -8835633808414434413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BG_Partical_0: 1882824637069654069
+      BG_Partical_1: 3022916952469432430
+      BG_Partical_10: 7701361925852349214
+      BG_Partical_11: -7767067180633841903
+      BG_Partical_12: -4867608990683143035
+      BG_Partical_13: 1136083432874391568
+      BG_Partical_14: -8519433126505308638
+      BG_Partical_15: -3373675978729329070
+      BG_Partical_16: -4881424555822666285
+      BG_Partical_17: -2707856888098474115
+      BG_Partical_18: 6593077690291091911
+      BG_Partical_19: -6155344576590762253
+      BG_Partical_2: 4366263522762077358
+      BG_Partical_20: 2004894226510422688
+      BG_Partical_21: 3795591473582024849
+      BG_Partical_22: -229212091629663650
+      BG_Partical_23: 7965402185894184801
+      BG_Partical_24: 1559206165154768373
+      BG_Partical_25: -8538339866014033265
+      BG_Partical_26: 5584023428281585303
+      BG_Partical_27: 5209622920574902112
+      BG_Partical_28: -9141345405411655227
+      BG_Partical_29: -3091464480982006603
+      BG_Partical_3: 72116443697167911
+      BG_Partical_30: 6932104885547844360
+      BG_Partical_31: 1661949181650788767
+      BG_Partical_32: -6018797943959566474
+      BG_Partical_33: 121133416663744344
+      BG_Partical_34: -4359068129994142443
+      BG_Partical_35: 157189019245778794
+      BG_Partical_36: -2787546054020721450
+      BG_Partical_37: 5699370140340257664
+      BG_Partical_38: -4103323869612381122
+      BG_Partical_39: 8573795741439078817
+      BG_Partical_4: -4788708739245415129
+      BG_Partical_40: 8392338369680234844
+      BG_Partical_41: -5687476046625699283
+      BG_Partical_42: 587033287518328341
+      BG_Partical_43: 7243955985352185097
+      BG_Partical_44: 3197172498190290313
+      BG_Partical_45: -746839040426342446
+      BG_Partical_46: 4386984718649616863
+      BG_Partical_47: -7581860398499184148
+      BG_Partical_48: 3040996860679344899
+      BG_Partical_49: 1139994661820865472
+      BG_Partical_5: -7738773347135324727
+      BG_Partical_50: -3246063930333589814
+      BG_Partical_51: -6295875443739092353
+      BG_Partical_52: 911306224932417436
+      BG_Partical_53: -6888713043362348566
+      BG_Partical_54: -845566568875000767
+      BG_Partical_55: 5941402626980615715
+      BG_Partical_56: 3230642867250766409
+      BG_Partical_57: 4433975934724551375
+      BG_Partical_58: -3822540998745465742
+      BG_Partical_59: -7456513291782853897
+      BG_Partical_6: 6196806258556971572
+      BG_Partical_60: 1363557137954362501
+      BG_Partical_61: 3133756136661260730
+      BG_Partical_62: -385690221319257600
+      BG_Partical_63: -2707695604677325339
+      BG_Partical_64: 4166002829943311908
+      BG_Partical_65: 3138090722586883255
+      BG_Partical_66: -9074653828867933727
+      BG_Partical_67: 140832806340639669
+      BG_Partical_68: -5073402347753016411
+      BG_Partical_69: 8417059496784101419
+      BG_Partical_7: 5081199049978565916
+      BG_Partical_70: -7859904774405096249
+      BG_Partical_71: 1574281323747741450
+      BG_Partical_72: 505881135590747590
+      BG_Partical_73: -1247283550608757028
+      BG_Partical_74: 1267188894557917250
+      BG_Partical_75: -7174485824672797863
+      BG_Partical_76: -2513462805471647928
+      BG_Partical_77: 2516684384620658914
+      BG_Partical_78: -6608408166272387307
+      BG_Partical_79: -5107953330311440395
+      BG_Partical_8: 2519686175742144205
+      BG_Partical_80: -7764077963134912930
+      BG_Partical_81: 5665621221977813647
+      BG_Partical_82: 5398687902464802319
+      BG_Partical_83: -1025233495469267302
+      BG_Partical_84: 1125709143737498711
+      BG_Partical_85: 305617356601510288
+      BG_Partical_86: -2060030006038165910
+      BG_Partical_87: -8835633808414434413
+      BG_Partical_9: -2550345343886641629
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,57 @@
+10.png
+size:1867,933
+filter:Linear,Linear
+pma:true
+10
+bounds:2,609,477,322
+spark_fx_1
+bounds:2,307,300,300
+spark_fx_10
+bounds:481,631,300,300
+spark_fx_11
+bounds:2,5,300,300
+spark_fx_12
+bounds:783,631,300,300
+spark_fx_13
+bounds:1085,631,300,300
+spark_fx_14
+bounds:1387,631,300,300
+spark_fx_15
+bounds:304,307,300,300
+spark_fx_16
+bounds:304,5,300,300
+spark_fx_2
+bounds:606,329,300,300
+spark_fx_3
+bounds:606,27,300,300
+spark_fx_4
+bounds:908,329,300,300
+spark_fx_5
+bounds:908,27,300,300
+spark_fx_6
+bounds:1210,329,300,300
+spark_fx_7
+bounds:1210,27,300,300
+spark_fx_8
+bounds:1512,329,300,300
+spark_fx_9
+bounds:1512,27,300,300
+ten _shine_0
+bounds:2,2,1,1
+ten _shine_5
+bounds:2,2,1,1
+ten _shine_1
+bounds:1757,644,43,46
+offsets:63,78,239,161
+ten _shine_2
+bounds:1689,692,89,87
+offsets:56,37,239,161
+ten _shine_3
+bounds:1780,692,85,87
+offsets:92,37,239,161
+ten _shine_4
+bounds:1689,637,53,66
+offsets:130,37,239,161
+rotate:90
+ten_glow
+bounds:1689,781,150,150

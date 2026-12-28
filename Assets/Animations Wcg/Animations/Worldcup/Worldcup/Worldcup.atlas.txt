@@ -1,0 +1,22 @@
+Worldcup.png
+size:568,1043
+filter:Linear,Linear
+pma:true
+Effect
+bounds:2,154,300,294
+offsets:0,6,300,300
+FRAME
+bounds:329,385,656,223
+offsets:1,1,658,225
+rotate:90
+Swipe
+bounds:304,166,40,72
+TEXT
+bounds:2,2,564,150
+offsets:1,1,566,152
+TROPHY TEXT
+bounds:2,450,325,591
+offsets:1,1,327,593
+star
+bounds:304,240,142,143
+offsets:9,8,159,159

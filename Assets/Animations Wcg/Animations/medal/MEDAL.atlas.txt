@@ -1,0 +1,19 @@
+MEDAL.png
+size:740,253
+filter:Linear,Linear
+pma:true
+gold ball
+bounds:603,29,112,120
+offsets:1,1,114,122
+ribbon 1
+bounds:251,2,183,147
+offsets:1,1,185,149
+ribbon2
+bounds:436,27,165,122
+offsets:1,1,167,124
+shild
+bounds:2,2,247,249
+offsets:1,1,249,251
+text_shine
+bounds:251,151,100,487
+rotate:90

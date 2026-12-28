@@ -1,0 +1,1274 @@
+fileFormatVersion: 2
+guid: 43a31ce079e628540b3a9f553ce79ebc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4713559536650544452
+    second: Wild_Panel_0
+  - first:
+      213: -6442401957228148136
+    second: Wild_Panel_1
+  - first:
+      213: 2872154214930668299
+    second: Wild_Panel_2
+  - first:
+      213: -2198726274139968454
+    second: Wild_Panel_3
+  - first:
+      213: -5672219754159327856
+    second: Wild_Panel_4
+  - first:
+      213: -8468201668730638763
+    second: Wild_Panel_5
+  - first:
+      213: 9082877654719310642
+    second: Wild_Panel_6
+  - first:
+      213: -2408864195600551708
+    second: Wild_Panel_7
+  - first:
+      213: -2184895660314190358
+    second: Wild_Panel_8
+  - first:
+      213: 8045054417088542048
+    second: Wild_Panel_9
+  - first:
+      213: -1696992966550841073
+    second: Wild_Panel_10
+  - first:
+      213: 2755022067605716701
+    second: Wild_Panel_11
+  - first:
+      213: 7461372438856692555
+    second: Wild_Panel_12
+  - first:
+      213: 4015634125911704791
+    second: Wild_Panel_13
+  - first:
+      213: -5855246640233529969
+    second: Wild_Panel_14
+  - first:
+      213: 2953283790065270708
+    second: Wild_Panel_15
+  - first:
+      213: -7418083189326200337
+    second: Wild_Panel_16
+  - first:
+      213: -40431846531595542
+    second: Wild_Panel_17
+  - first:
+      213: 6630514962304361939
+    second: Wild_Panel_18
+  - first:
+      213: 897787267139385662
+    second: Wild_Panel_19
+  - first:
+      213: 4944276295705735484
+    second: Wild_Panel_20
+  - first:
+      213: -7383870087365565439
+    second: Wild_Panel_21
+  - first:
+      213: -2335360012116087080
+    second: Wild_Panel_22
+  - first:
+      213: 53305829609647478
+    second: Wild_Panel_23
+  - first:
+      213: 5358969230728603103
+    second: Wild_Panel_24
+  - first:
+      213: 6455895297890688754
+    second: Wild_Panel_25
+  - first:
+      213: -2076487471592540182
+    second: Wild_Panel_26
+  - first:
+      213: -5825150269259698706
+    second: Wild_Panel_27
+  - first:
+      213: -2700700563241232461
+    second: Wild_Panel_28
+  - first:
+      213: -7545715868414545745
+    second: Wild_Panel_29
+  - first:
+      213: 2233248384312560980
+    second: Wild_Panel_30
+  - first:
+      213: -3171903241004131896
+    second: Wild_Panel_31
+  - first:
+      213: -7934548547402303362
+    second: Wild_Panel_32
+  - first:
+      213: 9027379059657002534
+    second: Wild_Panel_33
+  - first:
+      213: 6580038320180991413
+    second: Wild_Panel_34
+  - first:
+      213: 2138711755631035907
+    second: Wild_Panel_35
+  - first:
+      213: -1519935887652276299
+    second: Wild_Panel_36
+  - first:
+      213: -6881046126445278724
+    second: Wild_Panel_37
+  - first:
+      213: 2479267684393191420
+    second: Wild_Panel_38
+  - first:
+      213: -1623893171194264187
+    second: Wild_Panel_39
+  - first:
+      213: -597435734381570277
+    second: Wild_Panel_40
+  - first:
+      213: 1811374889549232587
+    second: Wild_Panel_41
+  - first:
+      213: 9036471230599991874
+    second: Wild_Panel_42
+  - first:
+      213: -6584207001386825980
+    second: Wild_Panel_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wild_Panel_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 319
+        height: 1452
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba1a4e2392169eb0800000000000000
+      internalID: -4713559536650544452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_1
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1
+        width: 311
+        height: 1439
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85a822f9d8df796a0800000000000000
+      internalID: -6442401957228148136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_2
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 1
+        width: 310
+        height: 1438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0b55198a01fbd720800000000000000
+      internalID: 2872154214930668299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_3
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 1
+        width: 304
+        height: 1432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ca19f5a1e8c71e0800000000000000
+      internalID: -2198726274139968454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_4
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 1193
+        width: 226
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0953161bf2a3841b0800000000000000
+      internalID: -5672219754159327856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_5
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 1357
+        width: 212
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ea0f0e277ea7a80800000000000000
+      internalID: -8468201668730638763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_6
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 1155
+        width: 126
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23ba0e39a1ddc0e70800000000000000
+      internalID: 9082877654719310642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_7
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 1354
+        width: 202
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e0721dd6cef19ed0800000000000000
+      internalID: -2408864195600551708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_8
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 880
+        width: 174
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed1ea719f0bda1e0800000000000000
+      internalID: -2184895660314190358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_9
+      rect:
+        serializedVersion: 2
+        x: 1597
+        y: 1158
+        width: 129
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 065ff392e56c5af60800000000000000
+      internalID: 8045054417088542048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_10
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 946
+        width: 120
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09966253e11378e0800000000000000
+      internalID: -1696992966550841073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_11
+      rect:
+        serializedVersion: 2
+        x: 1726
+        y: 1158
+        width: 129
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dde300849fdcb3620800000000000000
+      internalID: 2755022067605716701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_12
+      rect:
+        serializedVersion: 2
+        x: 1855
+        y: 1147
+        width: 127
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4371fa73be1c8760800000000000000
+      internalID: 7461372438856692555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_13
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 1032
+        width: 216
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d447e636f56ab730800000000000000
+      internalID: 4015634125911704791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_14
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 818
+        width: 125
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8db490043cfdbea0800000000000000
+      internalID: -5855246640233529969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_15
+      rect:
+        serializedVersion: 2
+        x: 1758
+        y: 1019
+        width: 188
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf72cbb5fb2cf820800000000000000
+      internalID: 2953283790065270708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_16
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 822
+        width: 212
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe14ae954acad0990800000000000000
+      internalID: -7418083189326200337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_17
+      rect:
+        serializedVersion: 2
+        x: 1759
+        y: 897
+        width: 211
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae20fd5237b507ff0800000000000000
+      internalID: -40431846531595542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_18
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 698
+        width: 130
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d5601e6a32540c50800000000000000
+      internalID: 6630514962304361939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_19
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 758
+        width: 177
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3936b543c4957c00800000000000000
+      internalID: 897787267139385662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_20
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 686
+        width: 203
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c31bce458199d9440800000000000000
+      internalID: 4944276295705735484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_21
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 617
+        width: 131
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10461f6e649378990800000000000000
+      internalID: -7383870087365565439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_22
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 624
+        width: 173
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de2b273172279fd0800000000000000
+      internalID: -2335360012116087080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_23
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 488
+        width: 173
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d275e9e516db000800000000000000
+      internalID: 53305829609647478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_24
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 555
+        width: 207
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5a3df4f12ee5a40800000000000000
+      internalID: 5358969230728603103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_25
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 479
+        width: 123
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fe93e19192f79950800000000000000
+      internalID: 6455895297890688754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_26
+      rect:
+        serializedVersion: 2
+        x: 1891
+        y: 479
+        width: 86
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae77d2375a5de23e0800000000000000
+      internalID: -2076487471592540182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_27
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 379
+        width: 177
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eed218d61b8e82fa0800000000000000
+      internalID: -5825150269259698706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_28
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 425
+        width: 209
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b71f4b852f258ad0800000000000000
+      internalID: -2700700563241232461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_29
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 299
+        width: 219
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa07f17856b384790800000000000000
+      internalID: -7545715868414545745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_30
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 404
+        width: 127
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45d4a22c2971efe10800000000000000
+      internalID: 2233248384312560980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_31
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 353
+        width: 216
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c9d90acec22bf3d0800000000000000
+      internalID: -3171903241004131896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_32
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 1
+        width: 177
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e787efa9222d2e190800000000000000
+      internalID: -7934548547402303362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_33
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 249
+        width: 175
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ec7a7fc61b74d70800000000000000
+      internalID: 9027379059657002534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_34
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 171
+        width: 219
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b598da5dfdf05b50800000000000000
+      internalID: 6580038320180991413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_35
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 186
+        width: 127
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3060757a20b3ead10800000000000000
+      internalID: 2138711755631035907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_36
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 224
+        width: 211
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b73e17fc5a18eae0800000000000000
+      internalID: -1519935887652276299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_37
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 1
+        width: 191
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9c62e510d9180a0800000000000000
+      internalID: -6881046126445278724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_38
+      rect:
+        serializedVersion: 2
+        x: 1813
+        y: 179
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf78c5fb2d0286220800000000000000
+      internalID: 2479267684393191420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_39
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 1
+        width: 138
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58588c9b3c5c679e0800000000000000
+      internalID: -1623893171194264187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_40
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 1
+        width: 224
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17df0c6d5b75b7f0800000000000000
+      internalID: -597435734381570277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_41
+      rect:
+        serializedVersion: 2
+        x: 1646
+        y: 158
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc9f4ae6ddb432910800000000000000
+      internalID: 1811374889549232587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_42
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 1
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24213faf4bef76d70800000000000000
+      internalID: 9036471230599991874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wild_Panel_43
+      rect:
+        serializedVersion: 2
+        x: 1782
+        y: 6
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407c2baed9230a4a0800000000000000
+      internalID: -6584207001386825980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Wild_Panel_0: -4713559536650544452
+      Wild_Panel_1: -6442401957228148136
+      Wild_Panel_10: -1696992966550841073
+      Wild_Panel_11: 2755022067605716701
+      Wild_Panel_12: 7461372438856692555
+      Wild_Panel_13: 4015634125911704791
+      Wild_Panel_14: -5855246640233529969
+      Wild_Panel_15: 2953283790065270708
+      Wild_Panel_16: -7418083189326200337
+      Wild_Panel_17: -40431846531595542
+      Wild_Panel_18: 6630514962304361939
+      Wild_Panel_19: 897787267139385662
+      Wild_Panel_2: 2872154214930668299
+      Wild_Panel_20: 4944276295705735484
+      Wild_Panel_21: -7383870087365565439
+      Wild_Panel_22: -2335360012116087080
+      Wild_Panel_23: 53305829609647478
+      Wild_Panel_24: 5358969230728603103
+      Wild_Panel_25: 6455895297890688754
+      Wild_Panel_26: -2076487471592540182
+      Wild_Panel_27: -5825150269259698706
+      Wild_Panel_28: -2700700563241232461
+      Wild_Panel_29: -7545715868414545745
+      Wild_Panel_3: -2198726274139968454
+      Wild_Panel_30: 2233248384312560980
+      Wild_Panel_31: -3171903241004131896
+      Wild_Panel_32: -7934548547402303362
+      Wild_Panel_33: 9027379059657002534
+      Wild_Panel_34: 6580038320180991413
+      Wild_Panel_35: 2138711755631035907
+      Wild_Panel_36: -1519935887652276299
+      Wild_Panel_37: -6881046126445278724
+      Wild_Panel_38: 2479267684393191420
+      Wild_Panel_39: -1623893171194264187
+      Wild_Panel_4: -5672219754159327856
+      Wild_Panel_40: -597435734381570277
+      Wild_Panel_41: 1811374889549232587
+      Wild_Panel_42: 9036471230599991874
+      Wild_Panel_43: -6584207001386825980
+      Wild_Panel_5: -8468201668730638763
+      Wild_Panel_6: 9082877654719310642
+      Wild_Panel_7: -2408864195600551708
+      Wild_Panel_8: -2184895660314190358
+      Wild_Panel_9: 8045054417088542048
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1430 @@
+fileFormatVersion: 2
+guid: 431f2a0368439364090331b9e4390b33
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -493747040506215272
+    second: Ballwing_0
+  - first:
+      213: 6633383689870444953
+    second: Ballwing_1
+  - first:
+      213: -3925432811887428937
+    second: Ballwing_2
+  - first:
+      213: 4573943157861688012
+    second: Ballwing_3
+  - first:
+      213: 4979312010501513420
+    second: Ballwing_4
+  - first:
+      213: -6448660043996945000
+    second: Ballwing_5
+  - first:
+      213: 263604705157780775
+    second: Ballwing_6
+  - first:
+      213: 1815967662104547213
+    second: Ballwing_7
+  - first:
+      213: 5838730315254704817
+    second: Ballwing_8
+  - first:
+      213: 7275321262539653780
+    second: Ballwing_9
+  - first:
+      213: 5441454240150156733
+    second: Ballwing_10
+  - first:
+      213: -6621253418345131856
+    second: Ballwing_11
+  - first:
+      213: -5588154679597696034
+    second: Ballwing_12
+  - first:
+      213: 5973832464437303098
+    second: Ballwing_13
+  - first:
+      213: 8347285250195325093
+    second: Ballwing_14
+  - first:
+      213: -4788332525083256997
+    second: Ballwing_15
+  - first:
+      213: 7848393070257738445
+    second: Ballwing_16
+  - first:
+      213: 6347847143325959997
+    second: Ballwing_17
+  - first:
+      213: 5320074930026457327
+    second: Ballwing_18
+  - first:
+      213: -121159769443161708
+    second: Ballwing_19
+  - first:
+      213: -6088616868516883326
+    second: Ballwing_20
+  - first:
+      213: -634969622944361248
+    second: Ballwing_21
+  - first:
+      213: 545391116222849697
+    second: Ballwing_22
+  - first:
+      213: 8584300586342608357
+    second: Ballwing_23
+  - first:
+      213: 4952717801691537072
+    second: Ballwing_24
+  - first:
+      213: 1543484795441424550
+    second: Ballwing_25
+  - first:
+      213: 3717989953949980443
+    second: Ballwing_26
+  - first:
+      213: -5146051205440296633
+    second: Ballwing_27
+  - first:
+      213: 3755653037507037820
+    second: Ballwing_28
+  - first:
+      213: 2655984089650797837
+    second: Ballwing_29
+  - first:
+      213: 8206099710820975409
+    second: Ballwing_30
+  - first:
+      213: 5373905987702469233
+    second: Ballwing_31
+  - first:
+      213: -199791560586808620
+    second: Ballwing_32
+  - first:
+      213: -6199945175507606595
+    second: Ballwing_33
+  - first:
+      213: 5189072612481835503
+    second: Ballwing_34
+  - first:
+      213: -2184514534858933833
+    second: Ballwing_35
+  - first:
+      213: -5333034550465276721
+    second: Ballwing_36
+  - first:
+      213: 6416426257026315665
+    second: Ballwing_37
+  - first:
+      213: -486093599251893245
+    second: Ballwing_38
+  - first:
+      213: 7353097350351196543
+    second: Ballwing_39
+  - first:
+      213: -3654408195981913345
+    second: Ballwing_40
+  - first:
+      213: -4978249963015843139
+    second: Ballwing_41
+  - first:
+      213: -2612504644768618619
+    second: Ballwing_42
+  - first:
+      213: 1881545466213160332
+    second: Ballwing_43
+  - first:
+      213: 8302458504764169914
+    second: Ballwing_44
+  - first:
+      213: -784355508300700712
+    second: Ballwing_45
+  - first:
+      213: 2349312884164411742
+    second: Ballwing_46
+  - first:
+      213: 5340658601767500836
+    second: Ballwing_47
+  - first:
+      213: 6115800499939442268
+    second: Ballwing_48
+  - first:
+      213: 3165606565620540923
+    second: Ballwing_49
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ballwing_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 475
+        width: 372
+        height: 359
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8940ab1ceabd529f0800000000000000
+      internalID: -493747040506215272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_1
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 766
+        width: 54
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 999099d12538e0c50800000000000000
+      internalID: 6633383689870444953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_2
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 711
+        width: 101
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba79c9c7af0689c0800000000000000
+      internalID: -3925432811887428937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_3
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 715
+        width: 64
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc2ac2b7119e97f30800000000000000
+      internalID: 4573943157861688012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_4
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 693
+        width: 115
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc067cb54e11a1540800000000000000
+      internalID: 4979312010501513420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_5
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 778
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 895ae404bd1c186a0800000000000000
+      internalID: -6448660043996945000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_6
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 661
+        width: 179
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7251d0c251388a300800000000000000
+      internalID: 263604705157780775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_7
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 652
+        width: 166
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8f865f97fc933910800000000000000
+      internalID: 1815967662104547213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_8
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 631
+        width: 231
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1baaf0c6946570150800000000000000
+      internalID: 5838730315254704817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_9
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 681
+        width: 164
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492c588542227f460800000000000000
+      internalID: 7275321262539653780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_10
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 681
+        width: 160
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db571b52dcde38b40800000000000000
+      internalID: 5441454240150156733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_11
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 639
+        width: 161
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b092bfc8159c14a0800000000000000
+      internalID: -6621253418345131856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_12
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 693
+        width: 57
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb74ac1de2e272b0800000000000000
+      internalID: -5588154679597696034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_13
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 710
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a375b76c9f057e250800000000000000
+      internalID: 5973832464437303098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_14
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 400
+        width: 275
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a000c095b387d370800000000000000
+      internalID: 8347285250195325093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_15
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 468
+        width: 236
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5796f720fc6c8db0800000000000000
+      internalID: -4788332525083256997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_16
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 663
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc299523ae71bec60800000000000000
+      internalID: 7848393070257738445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_17
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 364
+        width: 156
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d370c623855181850800000000000000
+      internalID: 6347847143325959997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_18
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 399
+        width: 216
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe820be36f3b4d940800000000000000
+      internalID: 5320074930026457327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_19
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 398
+        width: 228
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499a545e4dd815ef0800000000000000
+      internalID: -121159769443161708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_20
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 385
+        width: 240
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 284999a8733e08ba0800000000000000
+      internalID: -6088616868516883326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_21
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 470
+        width: 216
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e4dc3dfd722037f0800000000000000
+      internalID: -634969622944361248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_22
+      rect:
+        serializedVersion: 2
+        x: 1602
+        y: 239
+        width: 241
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a2ed12a45e919700800000000000000
+      internalID: 545391116222849697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_23
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 1
+        width: 128
+        height: 466
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ede026d6ef812770800000000000000
+      internalID: 8584300586342608357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_24
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 399
+        width: 77
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bed39a99969bb440800000000000000
+      internalID: 4952717801691537072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_25
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 1
+        width: 395
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a8a0846e3f8b6510800000000000000
+      internalID: 1543484795441424550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_26
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 380
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17d8a31a24f89330800000000000000
+      internalID: 3717989953949980443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_27
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 317
+        width: 163
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 749a2cf81bd8598b0800000000000000
+      internalID: -5146051205440296633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_28
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 297
+        width: 126
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a49301a82ce1430800000000000000
+      internalID: 3755653037507037820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_29
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 354
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0d99b02573fbd420800000000000000
+      internalID: 2655984089650797837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_30
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 358
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1338bee853ce1e170800000000000000
+      internalID: 8206099710820975409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_31
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 278
+        width: 44
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172b95d0603f39a40800000000000000
+      internalID: 5373905987702469233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_32
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 321
+        width: 53
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d23a1a52a23a3df0800000000000000
+      internalID: -199791560586808620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_33
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 256
+        width: 67
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db3e8fa26be55f9a0800000000000000
+      internalID: -6199945175507606595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_34
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 258
+        width: 114
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe120b45c0a430840800000000000000
+      internalID: 5189072612481835503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_35
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 256
+        width: 70
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b93e07ca9b0fa1e0800000000000000
+      internalID: -2184514534858933833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_36
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 341
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4d1acf4514df5b0800000000000000
+      internalID: -5333034550465276721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_37
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 344
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195fa816fa9bb0950800000000000000
+      internalID: 6416426257026315665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_38
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 242
+        width: 168
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 304fff8627c0149f0800000000000000
+      internalID: -486093599251893245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_39
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 260
+        width: 73
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f719c8ee4137b0660800000000000000
+      internalID: 7353097350351196543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_40
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 271
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2d83e8b1fe84dc0800000000000000
+      internalID: -3654408195981913345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_41
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 260
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db2d657d804b9eab0800000000000000
+      internalID: -4978249963015843139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_42
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 265
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58722820ed48ebbd0800000000000000
+      internalID: -2612504644768618619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_43
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 1
+        width: 219
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85d166f1a79c1a10800000000000000
+      internalID: 1881545466213160332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_44
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 1
+        width: 224
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe93e29502483370800000000000000
+      internalID: 8302458504764169914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_45
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 1
+        width: 236
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d3ad1622d86d15f0800000000000000
+      internalID: -784355508300700712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_46
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 250
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e514ed6fe9f6a9020800000000000000
+      internalID: 2349312884164411742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_47
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 156
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42c7cf8c3b4dd1a40800000000000000
+      internalID: 5340658601767500836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_48
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 1
+        width: 243
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5efb0cd620bfd450800000000000000
+      internalID: 6115800499939442268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballwing_49
+      rect:
+        serializedVersion: 2
+        x: 1602
+        y: 1
+        width: 242
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf5e47a366e7eeb20800000000000000
+      internalID: 3165606565620540923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ballwing_0: -493747040506215272
+      Ballwing_1: 6633383689870444953
+      Ballwing_10: 5441454240150156733
+      Ballwing_11: -6621253418345131856
+      Ballwing_12: -5588154679597696034
+      Ballwing_13: 5973832464437303098
+      Ballwing_14: 8347285250195325093
+      Ballwing_15: -4788332525083256997
+      Ballwing_16: 7848393070257738445
+      Ballwing_17: 6347847143325959997
+      Ballwing_18: 5320074930026457327
+      Ballwing_19: -121159769443161708
+      Ballwing_2: -3925432811887428937
+      Ballwing_20: -6088616868516883326
+      Ballwing_21: -634969622944361248
+      Ballwing_22: 545391116222849697
+      Ballwing_23: 8584300586342608357
+      Ballwing_24: 4952717801691537072
+      Ballwing_25: 1543484795441424550
+      Ballwing_26: 3717989953949980443
+      Ballwing_27: -5146051205440296633
+      Ballwing_28: 3755653037507037820
+      Ballwing_29: 2655984089650797837
+      Ballwing_3: 4573943157861688012
+      Ballwing_30: 8206099710820975409
+      Ballwing_31: 5373905987702469233
+      Ballwing_32: -199791560586808620
+      Ballwing_33: -6199945175507606595
+      Ballwing_34: 5189072612481835503
+      Ballwing_35: -2184514534858933833
+      Ballwing_36: -5333034550465276721
+      Ballwing_37: 6416426257026315665
+      Ballwing_38: -486093599251893245
+      Ballwing_39: 7353097350351196543
+      Ballwing_4: 4979312010501513420
+      Ballwing_40: -3654408195981913345
+      Ballwing_41: -4978249963015843139
+      Ballwing_42: -2612504644768618619
+      Ballwing_43: 1881545466213160332
+      Ballwing_44: 8302458504764169914
+      Ballwing_45: -784355508300700712
+      Ballwing_46: 2349312884164411742
+      Ballwing_47: 5340658601767500836
+      Ballwing_48: 6115800499939442268
+      Ballwing_49: 3165606565620540923
+      Ballwing_5: -6448660043996945000
+      Ballwing_6: 263604705157780775
+      Ballwing_7: 1815967662104547213
+      Ballwing_8: 5838730315254704817
+      Ballwing_9: 7275321262539653780
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -895,8 +895,11 @@ namespace Spine.Unity.Editor {
 			if (Event.current.type == EventType.Repaint) {
 				if (requiresRefresh) {
 					previewRenderUtility.BeginPreview(r, background);
-					DoRenderPreview(true);
-					previewTexture = previewRenderUtility.EndPreview();
+					try {
+						DoRenderPreview(true);
+					} finally {
+						previewTexture = previewRenderUtility.EndPreview();
+					}
 					requiresRefresh = false;
 				}
 				if (previewTexture != null)
@@ -919,8 +922,12 @@ namespace Spine.Unity.Editor {
 			c.orthographicSize = cameraOrthoGoal / 2;
 			c.transform.position = cameraPositionGoal;
 			previewRenderUtility.BeginStaticPreview(new Rect(0, 0, width, height));
-			DoRenderPreview(false);
-			Texture2D tex = previewRenderUtility.EndStaticPreview();
+			Texture2D tex;
+			try {
+				DoRenderPreview(false);
+			} finally {
+				tex = previewRenderUtility.EndStaticPreview();
+			}
 
 			return tex;
 		}
