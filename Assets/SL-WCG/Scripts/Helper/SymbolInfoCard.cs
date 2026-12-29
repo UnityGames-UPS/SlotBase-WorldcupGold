@@ -147,7 +147,7 @@ public class SymbolInfoCard : MonoBehaviour
         if (isWild || isScatter)
         {
             infoText.alignment = TextAlignmentOptions.Center;
-            infoText.enableWordWrapping = true;
+            infoText.textWrappingMode = TextWrappingModes.NoWrap;
 
             if (isScatter)
             {
@@ -162,7 +162,7 @@ public class SymbolInfoCard : MonoBehaviour
         {
             // NORMAL SYMBOL: Text alignment FLUSH
             infoText.alignment = TextAlignmentOptions.Flush;
-            infoText.enableWordWrapping = false;
+            infoText.textWrappingMode = TextWrappingModes.NoWrap;
 
             double betFactor = 1.0;
             if (gameManager != null)

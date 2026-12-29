@@ -225,7 +225,7 @@ public class OCController : MonoBehaviour
         // 6. Update Info Page Scroll Object Height (1080 for Landscape, 1920 for Mobile Portrait)
         if (infoPageScrollObject != null)
         {
-            float targetHeight = isMobilePortrait ? 1920f : 1080f;
+            float targetHeight = /*isMobilePortrait ? 840f : 0f;*/0f; // Set to 0 for both orientations as per the requirement
             Vector2 targetScrollSize = new Vector2(infoPageScrollObject.sizeDelta.x, targetHeight);
             if (transitionDuration > 0)
             {
