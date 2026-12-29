@@ -165,6 +165,36 @@ public class ServerScatterInfo
     public int spinsAwarded;
 }
 
+[Serializable]
+public class ServerPomPomCell
+{
+    public int row;
+    public int col;
+}
+
+[Serializable]
+public class ServerPomPomMultiplier
+{
+    public ServerPomPomCell position;
+    public int multiplier;
+}
+
+[Serializable]
+public class ServerPomPomInfo
+{
+    public bool active;
+    public List<ServerPomPomCell> pomPomPositions;
+    public List<ServerPomPomMultiplier> individualMultipliers;
+    public double totalMultiplier;
+}
+[Serializable]
+public class ServerTouchdownInfo
+{
+    public bool triggered;
+    public ServerPomPomCell quarterbackPosition;
+    public ServerPomPomCell runningBackPosition;
+    public List<ServerPomPomCell> extraWildPositions;
+}
 public class ServerPayload
 {
     public List<List<string>> matrix;
@@ -186,7 +216,11 @@ public class ServerPayload
     public ServerScatterInfo scatter;
     [JsonProperty("isFreeSpin")]
     public bool isFreeSpin;
+    public ServerPomPomInfo pomPom;
+    public ServerTouchdownInfo touchdown;
+
 }
+
 
 [Serializable]
 public class ServerFreeGamesState
@@ -358,6 +392,8 @@ public class SpinResult
     public int activeLines;
     public double scatterWin;
     public double globalMultiplier = 1;
+    public ServerPomPomInfo pomPom;
+    public ServerTouchdownInfo touchdown;
 }
 
 [Serializable]
@@ -579,6 +615,8 @@ public static class InitDataConverter
 
         var result = new SpinResult
         {
+            pomPom = serverResponse.payload.pomPom,
+            touchdown = serverResponse.payload.touchdown,
             resultMatrix = resultMatrix,
             winAmount = winAmount,
             winLines = winLines,

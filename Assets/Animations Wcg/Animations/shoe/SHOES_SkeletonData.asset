@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: SHOES_SkeletonData
   m_EditorClassIdentifier: spine-unity::Spine.Unity.SkeletonDataAsset
   atlasAssets:
-  - {fileID: 11400000, guid: a00ac6d32c133d24c90be8e2f96dbac0, type: 2}
+  - {fileID: 11400000, guid: 42a5e331102dffa499f30a30d54c76db, type: 2}
   scale: 0.01
-  skeletonJSON: {fileID: 4900000, guid: 31f79b1bdf266b0438ed0058da899699, type: 3}
+  skeletonJSON: {fileID: 4900000, guid: 37b4a2a27626416468f1c4bec7a28f38, type: 3}
   isUpgradingBlendModeMaterials: 0
   blendModeMaterials:
     requiresBlendModeMaterials: 0

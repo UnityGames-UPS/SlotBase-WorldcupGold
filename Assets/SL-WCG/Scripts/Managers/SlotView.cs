@@ -635,6 +635,26 @@ internal void PlayScatterFlip()
             ? symbolIdleAnimationNames[symbolId]
             : null;
     }
+    [Header("Pom Pom Badge (ID 15)")]
+    [Tooltip("Clip name by multiplier. Index = multiplier. The server uses 2, 3 and 5.")]
+    [SerializeField] private string[] pomPomClipNames = { "", "", "X2", "X3", "", "X5" };
+    private readonly Dictionary<int, int> pomPomMultipliers = new Dictionary<int, int>();   // flat index (row * 5 + col) -> multiplier
+
+        internal void SetPomPomMultipliers(Dictionary<int, int> values)
+        {
+            pomPomMultipliers.Clear();
+            if (values == null) return;
+            foreach (KeyValuePair<int, int> entry in values)
+                pomPomMultipliers[entry.Key] = entry.Value;
+        }
+
+    private string GetPomPomClip(int column, int row)
+    {
+            if (!pomPomMultipliers.TryGetValue(row * 5 + column, out int multiplier)) return null;
+            return pomPomClipNames != null && multiplier > 0 && multiplier < pomPomClipNames.Length
+                ? pomPomClipNames[multiplier]
+                : null;
+    }
 
     private void PlayIdleAnimations()
     {
@@ -662,6 +682,8 @@ internal void PlayScatterFlip()
 
         int symbolId = currentDisplayMatrix[column][row];
         string animationName = GetSymbolIdleAnimationName(symbolId);
+        if (symbolId == FuturePlaceholderSymbolId)
+            animationName = GetPomPomClip(column, row) ?? animationName;
         SkeletonDataAsset asset = GetSymbolSpineAsset(symbolId);
         if (asset == null || string.IsNullOrWhiteSpace(animationName))
             return false;
@@ -750,6 +772,16 @@ internal void PlayScatterFlip()
     return true;
 }
 
+    private readonly List<int> serverTouchdownRows = new List<int>();
+    private bool hasServerTouchdown;
+
+      internal void SetTouchdownData(ServerTouchdownInfo info)
+      {
+        serverTouchdownRows.Clear();
+        hasServerTouchdown = info != null;
+        if (info != null && info.triggered && info.quarterbackPosition != null)
+        serverTouchdownRows.Add(info.quarterbackPosition.row);
+      }
     private bool HasValidWinBoxes(bool logErrors)
     {
         if (winBoxImages == null || winBoxImages.Count != 5)
@@ -1351,13 +1383,21 @@ internal void PlayScatterFlip()
             return;
 
         List<int> matchingRows = new List<int>();
-        for (int row = 0; row < VisibleRowCount; row++)
+        if (hasServerTouchdown)
         {
-            if (row < resultMatrix[0].Count && row < resultMatrix[2].Count &&
-                resultMatrix[0][row] == ShoesBallSymbolId &&
-                resultMatrix[2][row] == KickBallSymbolId)
+            foreach (int row in serverTouchdownRows)
+                if (row >= 0 && row < VisibleRowCount) matchingRows.Add(row);
+        }
+        else
+        {
+            for (int row = 0; row < VisibleRowCount; row++)
             {
-                matchingRows.Add(row);
+                if (row < resultMatrix[0].Count && row < resultMatrix[2].Count &&
+                    resultMatrix[0][row] == ShoesBallSymbolId &&
+                    resultMatrix[2][row] == KickBallSymbolId)
+                {
+                    matchingRows.Add(row);
+                }
             }
         }
 

@@ -38314,7 +38314,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f521a04de7f494272a617b2719edd271, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SocketIOManager
-  testToken: 89b82b267aea48a5833a3b201a5a7d59
+  testToken: cd639ad0fbc149b69f0e67e36b1595cc
   gameManager: {fileID: 1206269883}
   uiManager: {fileID: 885496184}
   popupManager: {fileID: 1363796882}
@@ -45187,7 +45187,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 9e618c6920046624fb9d15d17024ed9e, type: 2}
   - {fileID: 11400000, guid: 65daf5e3f312f63429c13cbb82323c31, type: 2}
   - {fileID: 11400000, guid: be49c1ae4023bad4d9244ae9e16d2758, type: 2}
-  - {fileID: 11400000, guid: 367d3ad79185d1541972c8e27a5733f9, type: 2}
+  - {fileID: 11400000, guid: 6ae19e51dab5f3c46889b6e57d59fe61, type: 2}
   - {fileID: 11400000, guid: 6ba6d8c64ae6ab94a932d27ed329e5cf, type: 2}
   - {fileID: 11400000, guid: 57ca709371879f1439dabf80578d9a1c, type: 2}
   - {fileID: 11400000, guid: 4f611bc823b364a40abd2c9a9c2ef18c, type: 2}
@@ -45196,6 +45196,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: c14f5f344c9eadc4fbae63b77882defa, type: 2}
   - {fileID: 11400000, guid: 9d8ab3d3d2b8638478fda512678c79cb, type: 2}
   - {fileID: 11400000, guid: c281e2d42632be149b71e19ada3e89a8, type: 2}
+  - {fileID: 11400000, guid: f13adbbd6a9eb894782bf8ca9ef2b5a8, type: 2}
   symbolWinAnimationNames:
   - Trigger
   - Trigger
@@ -45212,7 +45213,7 @@ MonoBehaviour:
   - win2
   - idle2
   - Scatter
-  - 
+  - X_2
   symbolIdleAnimationNames:
   - Loop
   - Loop
@@ -45292,6 +45293,13 @@ MonoBehaviour:
   symbolInfoCard: {fileID: 2077860160}
   scatterFlipClipName: Flip
   scatterFlipDurationOverride: 1
+  pomPomClipNames:
+  - 
+  - 
+  - X_2
+  - X_3
+  - 
+  - X_5
 --- !u!4 &1483144623
 Transform:
   m_ObjectHideFlags: 0
@@ -50513,7 +50521,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -583, y: 783}
+  m_AnchoredPosition: {x: -572, y: 783}
   m_SizeDelta: {x: 250, y: 2356}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1633371421

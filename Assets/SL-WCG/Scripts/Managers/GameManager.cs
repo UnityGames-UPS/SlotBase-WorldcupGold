@@ -217,7 +217,7 @@ public class GameManager : MonoBehaviour
         {
             slotView.StartSpin();
         }
-
+        Debug.Log($"[Spin request] betIndex={currentBetIndex} isInFreeSpins={isInFreeSpins} remaining={freeSpinsRemaining}");
         socketManager.SendSpinRequest(currentBetIndex, isInFreeSpins);
 
         if (spinCoroutine != null)
@@ -233,6 +233,9 @@ public class GameManager : MonoBehaviour
         }
 
         currentState = GameState.Stopping;
+        slotView?.SetPomPomMultipliers(BuildPomPomMap(lastResult));
+        slotView?.SetPomPomMultipliers(BuildPomPomMap(lastResult));
+        slotView?.SetTouchdownData(lastResult.touchdown);
 
         if (slotView != null && lastResult.resultMatrix != null)
         {
@@ -379,6 +382,18 @@ public class GameManager : MonoBehaviour
         {
             ApplyFreeGamesState(result);
         }
+    }
+      
+    private static Dictionary<int, int> BuildPomPomMap(SpinResult result)
+    {
+    var map = new Dictionary<int, int>();
+      ServerPomPomInfo info = result?.pomPom;
+       if (info == null || !info.active || info.individualMultipliers == null) return map;
+
+        foreach (ServerPomPomMultiplier entry in info.individualMultipliers)
+        if (entry?.position != null)
+        map[entry.position.row * 5 + entry.position.col] = entry.multiplier;
+        return map;
     }
 
     private void ApplyFreeGamesState(SpinResult result)
