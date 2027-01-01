@@ -178,6 +178,7 @@ public class SpineAnimController : MonoBehaviour
 
         track.MixDuration = 0f;
         track.TimeScale = 0.5f;
+        graphic.timeScale = 1f;   // a cell saved with Time Scale 0 would stay frozen
         isPlaying = true;
         graphic.freeze = false;
         graphic.Update(0f);

@@ -350,9 +350,10 @@ public class SocketIOManager : MonoBehaviour
   {
     Debug.Log($"[SocketIO] Result received: {jsonData}");
 
+    ServerSpinResponse serverResponse = null;
     try
     {
-      var serverResponse = JsonConvert.DeserializeObject<ServerSpinResponse>(jsonData);
+      serverResponse = JsonConvert.DeserializeObject<ServerSpinResponse>(jsonData);
 
       if (serverResponse == null || !string.Equals(serverResponse.id, "ResultData", StringComparison.OrdinalIgnoreCase))
       {
@@ -363,6 +364,7 @@ public class SocketIOManager : MonoBehaviour
       if (!serverResponse.success)
       {
         Debug.LogError("[SocketIO] Spin failed");
+        gameManager.OnSpinFailed(serverResponse.player?.balance);
         return;
       }
 
@@ -382,6 +384,7 @@ public class SocketIOManager : MonoBehaviour
     catch (Exception e)
     {
       Debug.LogError($"[SocketIO] Result parse failed: {e.Message}");
+      gameManager.OnSpinFailed(serverResponse?.player?.balance);
     }
   }
 
@@ -508,7 +511,7 @@ public class SocketIOManager : MonoBehaviour
     pingCoroutine = StartCoroutine(PingRoutine());
   }
 
-  private void StopPingRoutine()
+  internal void StopPingRoutine()
   {
     if (pingCoroutine != null)
     {

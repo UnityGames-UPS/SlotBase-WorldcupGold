@@ -21,6 +21,7 @@ public class SlotView : MonoBehaviour
     private const float KickBallGlowHeightScale = 1.74f;
     private const int KickBallSymbolId = 13;
     private const int ShoesBallSymbolId = 12;
+    private const int BallWildSymbolId = 0;
     private const int FuturePlaceholderSymbolId = 15;
 
     [Header("References")]
@@ -393,63 +394,63 @@ private IEnumerator PlayWildTriggerClips()
 }
 
     [Header("Scatter Flip")]
-[SerializeField] private string scatterFlipClipName = "Flip";
-[SerializeField, Min(0f)] private float scatterFlipDurationOverride = 0f;   // 0 = clip's own length
+    [SerializeField] private string scatterFlipClipName = "Flip";
+    [SerializeField, Min(0f)] private float scatterFlipDurationOverride = 0f;   // 0 = clip's own length
 
-internal void PlayScatterFlip()
-{
-    int scatterId = gameManager?.gameConfig != null ? gameManager.gameConfig.scatterSymbolId : -1;
-    if (isSpinning || scatterId < 0 || currentDisplayMatrix == null) return;
-
-    SkeletonDataAsset asset = GetSymbolSpineAsset(scatterId);
-    if (asset == null || string.IsNullOrWhiteSpace(scatterFlipClipName)) return;
-
-    Spine.Animation clip = asset.GetSkeletonData(false)?.FindAnimation(scatterFlipClipName);
-    if (clip == null || clip.Duration <= 0f)
+    internal void PlayScatterFlip()
     {
-        Debug.LogError($"[SlotView] The scatter Spine asset has no '{scatterFlipClipName}' clip.", this);
-        return;
-    }
+        int scatterId = gameManager?.gameConfig != null ? gameManager.gameConfig.scatterSymbolId : -1;
+        if (isSpinning || scatterId < 0 || currentDisplayMatrix == null) return;
 
-    float duration = scatterFlipDurationOverride > 0f ? scatterFlipDurationOverride : clip.Duration;
-    Canvas.ForceUpdateCanvases();
+        SkeletonDataAsset asset = GetSymbolSpineAsset(scatterId);
+        if (asset == null || string.IsNullOrWhiteSpace(scatterFlipClipName)) return;
 
-    for (int col = 0; col < Mathf.Min(5, currentDisplayMatrix.Count); col++)
-    {
-        if (currentDisplayMatrix[col] == null) continue;
-        int rows = Mathf.Min(VisibleRowCount, currentDisplayMatrix[col].Count);
-        for (int row = 0; row < rows; row++)
+        Spine.Animation clip = asset.GetSkeletonData(false)?.FindAnimation(scatterFlipClipName);
+        if (clip == null || clip.Duration <= 0f)
         {
-            if (currentDisplayMatrix[col][row] != scatterId) continue;
+            Debug.LogError($"[SlotView] The scatter Spine asset has no '{scatterFlipClipName}' clip.", this);
+            return;
+        }
 
-            SpineAnimController controller = GetSpineController(col, row);
-            if (controller == null) continue;
+        float duration = scatterFlipDurationOverride > 0f ? scatterFlipDurationOverride : clip.Duration;
+        Canvas.ForceUpdateCanvases();
 
-            AlignAnimationCell(col, row);
-            controller.gameObject.SetActive(true);
-            if (!controller.BeginSynchronizedPlayback(asset, scatterFlipClipName))
+        for (int col = 0; col < Mathf.Min(5, currentDisplayMatrix.Count); col++)
+        {
+            if (currentDisplayMatrix[col] == null) continue;
+            int rows = Mathf.Min(VisibleRowCount, currentDisplayMatrix[col].Count);
+            for (int row = 0; row < rows; row++)
             {
-                controller.Stop();
-                controller.gameObject.SetActive(false);
-                continue;
-            }
+                if (currentDisplayMatrix[col][row] != scatterId) continue;
 
-            SetNormalResultVisible(col, row, false);
+                SpineAnimController controller = GetSpineController(col, row);
+                if (controller == null) continue;
 
-            int c = col, r = row;
-            float elapsed = 0f;
-            float holdTime = duration * 0.999f;   // stop just before the end so a looping clip doesn't wrap to frame 0
-            Tween flip = DOTween.To(() => elapsed, v =>
-                    {
-                        elapsed = v;
-                        controller.SetSynchronizedTime(Mathf.Min(v, holdTime), duration);
-                    }, duration, duration)
-                .SetEase(Ease.Linear);
-            winTweens.Add(flip);
-            winTweens.Add(flip);
-        } 
+                AlignAnimationCell(col, row);
+                controller.gameObject.SetActive(true);
+                if (!controller.BeginSynchronizedPlayback(asset, scatterFlipClipName))
+                {
+                    controller.Stop();
+                    controller.gameObject.SetActive(false);
+                    continue;
+                }
+
+                SetNormalResultVisible(col, row, false);
+
+                int c = col, r = row;
+                float elapsed = 0f;
+                float holdTime = duration * 0.999f;   // stop just before the end so a looping clip doesn't wrap to frame 0
+                Tween flip = DOTween.To(() => elapsed, v =>
+                        {
+                            elapsed = v;
+                            controller.SetSynchronizedTime(Mathf.Min(v, holdTime), duration);
+                        }, duration, duration)
+                    .SetEase(Ease.Linear);
+                winTweens.Add(flip);
+                winTweens.Add(flip);
+            } 
+        }
     }
-}
 
     private void BindResultAndAnimationLayer()
     {
@@ -639,6 +640,15 @@ internal void PlayScatterFlip()
     [Tooltip("Clip name by multiplier. Index = multiplier. The server uses 2, 3 and 5.")]
     [SerializeField] private string[] pomPomClipNames = { "", "", "X2", "X3", "", "X5" };
     private readonly Dictionary<int, int> pomPomMultipliers = new Dictionary<int, int>();   // flat index (row * 5 + col) -> multiplier
+    [Tooltip("Clip in the scatter Spine asset that animates the WILD badge before its number is revealed.")]
+    [SerializeField] private string pomPomWildClipName = "Wild";
+    [Tooltip("Seconds for one symbol loop during a pom pom win.")]
+    [SerializeField, Min(0.1f)] private float pomPomWinLoopDuration = 1f;
+    [Tooltip("Loops shown with the WILD badge, before the number is revealed.")]
+    [SerializeField, Min(1)] private int pomPomWildLoopCount = 2;
+    [Tooltip("Loops shown with the number, before the celebration starts.")]
+    [SerializeField, Min(1)] private int pomPomNumberLoopCount = 2;
+    private bool isPomPomWinHeld;   // the win stays on screen behind the celebration
 
         internal void SetPomPomMultipliers(Dictionary<int, int> values)
         {
@@ -654,6 +664,17 @@ internal void PlayScatterFlip()
             return pomPomClipNames != null && multiplier > 0 && multiplier < pomPomClipNames.Length
                 ? pomPomClipNames[multiplier]
                 : null;
+    }
+
+    /// <summary>Win clip for a cell. A pom pom badge uses the clip for its own multiplier.</summary>
+    private string GetCellWinClipName(int symbolId, int column, int row)
+    {
+        if (symbolId == FuturePlaceholderSymbolId)
+        {
+            string badgeClip = GetPomPomClip(column, row);
+            if (!string.IsNullOrWhiteSpace(badgeClip)) return badgeClip;
+        }
+        return GetSymbolWinAnimationName(symbolId);
     }
 
     private void PlayIdleAnimations()
@@ -682,8 +703,8 @@ internal void PlayScatterFlip()
 
         int symbolId = currentDisplayMatrix[column][row];
         string animationName = GetSymbolIdleAnimationName(symbolId);
-        if (symbolId == FuturePlaceholderSymbolId)
-            animationName = GetPomPomClip(column, row) ?? animationName;
+        // The pom pom badge keeps its WILD picture here. Its number is only
+        // revealed during the win (see PlayPomPomWin).
         SkeletonDataAsset asset = GetSymbolSpineAsset(symbolId);
         if (asset == null || string.IsNullOrWhiteSpace(animationName))
             return false;
@@ -729,7 +750,7 @@ internal void PlayScatterFlip()
 
         int symbolId = currentDisplayMatrix[column][row];
         SkeletonDataAsset asset = GetSymbolSpineAsset(symbolId);
-        string animationName = GetSymbolWinAnimationName(symbolId);
+        string animationName = GetCellWinClipName(symbolId, column, row);
         if (asset == null || string.IsNullOrWhiteSpace(animationName)) return false;
 
         AlignAnimationCell(column, row);
@@ -756,7 +777,7 @@ internal void PlayScatterFlip()
 
     int symbolId = currentDisplayMatrix[column][row];
     SkeletonDataAsset asset = GetSymbolSpineAsset(symbolId);
-    string clipName = GetSymbolWinAnimationName(symbolId);
+    string clipName = GetCellWinClipName(symbolId, column, row);
     if (asset == null || string.IsNullOrWhiteSpace(clipName)) return false;
 
     AlignAnimationCell(column, row);
@@ -774,14 +795,108 @@ internal void PlayScatterFlip()
 
     private readonly List<int> serverTouchdownRows = new List<int>();
     private bool hasServerTouchdown;
+    [Header("Touchdown Extra Wild")]
+    [Tooltip("Seconds after the touchdown banner starts before it closes and the extra wild is revealed. The win plays after the reveal.")]
+    [SerializeField, Min(0f)] private float touchdownWildRevealTime = 4f;
+    [Tooltip("Seconds the banner takes to fade out while the extra wild appears behind it.")]
+    [SerializeField, Min(0f)] private float touchdownBannerFadeDuration = 0.3f;
+    private Tween wildPanelFadeTween;
+    private readonly List<int> touchdownExtraWilds = new List<int>();   // flat index (row * 5 + col)
 
       internal void SetTouchdownData(ServerTouchdownInfo info)
       {
         serverTouchdownRows.Clear();
+        touchdownExtraWilds.Clear();
         hasServerTouchdown = info != null;
-        if (info != null && info.triggered && info.quarterbackPosition != null)
-        serverTouchdownRows.Add(info.quarterbackPosition.row);
+        if (info == null || !info.triggered) return;
+
+        if (info.quarterbackPosition != null)
+            serverTouchdownRows.Add(info.quarterbackPosition.row);
+        if (info.extraWildPositions == null) return;
+        foreach (ServerPomPomCell cell in info.extraWildPositions)
+        {
+            if (cell != null && cell.row >= 0 && cell.row < VisibleRowCount && cell.col >= 0 && cell.col < 5)
+                touchdownExtraWilds.Add(cell.row * 5 + cell.col);
+        }
       }
+
+    /// <summary>
+    /// Lands a normal symbol where the touchdown's extra wild belongs, so the wild
+    /// can be revealed during the banner. Returns the cells that were covered.
+    /// </summary>
+    private List<int> CoverTouchdownExtraWilds(List<List<int>> displayMatrix)
+    {
+        List<int> covered = new List<int>();
+        if (displayMatrix == null) return covered;
+
+        foreach (int position in touchdownExtraWilds)
+        {
+            int column = position % 5;
+            int row = position / 5;
+            if (column >= displayMatrix.Count || displayMatrix[column] == null ||
+                row >= displayMatrix[column].Count || displayMatrix[column][row] != BallWildSymbolId)
+                continue;
+
+            displayMatrix[column][row] = GetCoverSymbol(displayMatrix, column);
+            covered.Add(position);
+        }
+        return covered;
+    }
+
+    /// <summary>
+    /// A low symbol that is not on this reel or on reel 2, so the covered cell
+    /// never looks like part of a winning line.
+    /// </summary>
+    private static int GetCoverSymbol(List<List<int>> displayMatrix, int column)
+    {
+        const int lowestPaySymbolId = 11;   // IDs 11 down to 1 are the normal symbols
+        for (int symbolId = lowestPaySymbolId; symbolId > 1; symbolId--)
+        {
+            if (!displayMatrix[column].Contains(symbolId) &&
+                (displayMatrix[1] == null || !displayMatrix[1].Contains(symbolId)))
+                return symbolId;
+        }
+        return lowestPaySymbolId;
+    }
+
+    /// <summary>Waits for the reveal moment in the touchdown banner, then turns the covered cells into wilds.</summary>
+    private IEnumerator RevealTouchdownExtraWilds(List<int> covered, List<List<int>> displayMatrix)
+    {
+        // Reveal early if the banner is shorter than the reveal time, or never played.
+        for (float waited = 0f; waited < touchdownWildRevealTime && wildPanelPlaybackCoroutine != null; waited += Time.deltaTime)
+            yield return null;
+
+        // The banner covers reel 4, so close it or the wild would appear behind it.
+        if (wildPanelPlaybackCoroutine != null)
+            FadeOutWildPanel();
+
+        List<SpineAnimController> controllers = new List<SpineAnimController>();
+        foreach (int position in covered)
+        {
+            int column = position % 5;
+            int row = position / 5;
+            displayMatrix[column][row] = BallWildSymbolId;
+            ResetSymbolScale(column, row);
+            if (BeginWinClipOnCell(column, row, out SpineAnimController controller))
+                controllers.Add(controller);
+        }
+
+        if (controllers.Count == 0) yield break;
+
+        Spine.Animation clip = GetSymbolSpineAsset(BallWildSymbolId)?.GetSkeletonData(false)
+            ?.FindAnimation(GetSymbolWinAnimationName(BallWildSymbolId));
+        float duration = Mathf.Max(0.1f, clip?.Duration ?? 0f);
+        for (float elapsed = 0f; elapsed < duration; elapsed += Time.deltaTime)
+        {
+            foreach (SpineAnimController controller in controllers)
+                controller.SetSynchronizedTime(elapsed, duration);
+            yield return null;
+        }
+
+        foreach (int position in covered)
+            ResetSymbolScale(position % 5, position / 5);
+    }
+
     private bool HasValidWinBoxes(bool logErrors)
     {
         if (winBoxImages == null || winBoxImages.Count != 5)
@@ -1061,6 +1176,7 @@ internal void PlayScatterFlip()
         if (isSpinning || !HasValidResultCells(true)) return;
         if (symbolInfoCard != null) symbolInfoCard.HideCard();
 
+        EndPomPomWin();
         suppressIdlePlayback = false;
         KillAllTweens();
         pendingResultMatrix = null;
@@ -1308,12 +1424,43 @@ internal void PlayScatterFlip()
             stopSpinCoroutine = StartCoroutine(StopSpinSequence(resultMatrix, displayMatrix, onComplete, true));
     }
 
+    /// <summary>
+    /// The spin has no usable result: land every reel on the symbols that were
+    /// showing before it, without banners or anticipation effects.
+    /// </summary>
+    internal void StopFailedSpin(System.Action onComplete)
+    {
+        if (!isSpinning || stopSpinCoroutine != null)
+        {
+            onComplete?.Invoke();
+            return;
+        }
+
+        stopSpinCoroutine = StartCoroutine(StopFailedSpinSequence(onComplete));
+    }
+
+    private IEnumerator StopFailedSpinSequence(System.Action onComplete)
+    {
+        pendingResultMatrix = currentDisplayMatrix;
+        RequestManualStop();
+        for (int column = 0; column < 5; column++)
+            yield return StopSingleReel(column, currentDisplayMatrix[column]);
+
+        yield return new WaitUntil(() => System.Array.TrueForAll(reelHasStopped, stopped => stopped));
+        isSpinning = false;
+        stopSpinCoroutine = null;
+        AudioManager.Instance?.StopSpinningReel();
+        PlayIdleAnimations();
+        onComplete?.Invoke();
+    }
+
     private IEnumerator StopSpinSequence(
         List<List<int>> resultMatrix,
         List<List<int>> displayMatrix,
         System.Action onComplete,
         bool stopTogether)
     {
+        List<int> coveredWilds = CoverTouchdownExtraWilds(displayMatrix);
         currentDisplayMatrix = displayMatrix;
         pendingResultMatrix = displayMatrix;
         if (stopTogether) RequestManualStop();
@@ -1354,11 +1501,14 @@ internal void PlayScatterFlip()
         yield return new WaitUntil(() => System.Array.TrueForAll(reelHasStopped, stopped => stopped));
         PlayWildPanelEffects(resultMatrix);
         isSpinning = false;
-        stopSpinCoroutine = null;
         AudioManager.Instance?.StopSpinningReel();
         PlayIdleAnimations();
         PlayIdleAnimations();
         StartWildTriggerClips();
+        if (coveredWilds.Count > 0)
+            yield return RevealTouchdownExtraWilds(coveredWilds, displayMatrix);
+
+        stopSpinCoroutine = null;
         onComplete?.Invoke();
     }
 
@@ -1508,8 +1658,39 @@ internal void PlayScatterFlip()
         ClearWildPanelEffects();
     }
 
+    /// <summary>Fades the banner out while it keeps playing, then clears it.</summary>
+    private void FadeOutWildPanel()
+    {
+        wildPanelFadeTween?.Kill();
+        wildPanelFadeTween = DOVirtual
+            .Float(1f, 0f, touchdownBannerFadeDuration, SetWildPanelAlpha)
+            .OnComplete(() =>
+            {
+                wildPanelFadeTween = null;
+                if (wildPanelPlaybackCoroutine != null)
+                {
+                    StopCoroutine(wildPanelPlaybackCoroutine);
+                    wildPanelPlaybackCoroutine = null;
+                }
+                ClearWildPanelEffects();
+            });
+    }
+
+    private void SetWildPanelAlpha(float alpha)
+    {
+        foreach (SpineAnimController controller in wildPanelControllers)
+        {
+            if (controller != null && controller.SkeletonGraphic != null)
+                controller.SkeletonGraphic.color = new Color(1f, 1f, 1f, alpha);
+        }
+    }
+
     private void ClearWildPanelEffects()
     {
+        wildPanelFadeTween?.Kill();
+        wildPanelFadeTween = null;
+        SetWildPanelAlpha(1f);   // the next banner must start fully visible
+
         foreach (SpineAnimController controller in wildPanelControllers)
         {
             if (controller != null)
@@ -2072,6 +2253,7 @@ internal void PlayScatterFlip()
             return;
         }
 
+        isPomPomWinHeld = false;
         KillWinTweens();
         suppressIdlePlayback = true;
         StopAnimationOverlays();
@@ -2111,6 +2293,13 @@ internal void PlayScatterFlip()
 
         SetWinBackgroundMaskVisible(allWinPositions.Count > 0);
         Debug.Log($"[PlayTwoPhaseWinLines] Phase 1: Showing all {allWinPositions.Count} winning icons at once for {winLines.Count} win lines");
+
+        // A pom pom win has its own sequence: WILD badge, number, then the celebration.
+        if (pomPomMultipliers.Count > 0 && gameManager != null && gameManager.ShouldPlayPomPomCelebration())
+        {
+            yield return PlayPomPomWin(allWinPositions, onComplete);
+            yield break;
+        }
 
         // A free-spin trigger has another screen waiting after the win display.
         // Keep this animation finite, clean it up before invoking the callback,
@@ -2222,6 +2411,127 @@ yield return AnimateWinPositions(
 RestoreSymbolsAfterWin();
 onComplete?.Invoke();
     }
+
+    /// <summary>
+    /// Pom pom win: the winning symbols loop with the WILD badge, every badge then
+    /// shows its number, and onComplete starts the celebration. The symbols keep
+    /// looping behind it until EndPomPomWin or the next spin.
+    /// </summary>
+    private IEnumerator PlayPomPomWin(HashSet<int> winPositions, System.Action onComplete)
+    {
+        isPomPomWinHeld = true;
+        float loopDuration = Mathf.Max(0.1f, pomPomWinLoopDuration);
+        float revealTime = loopDuration * Mathf.Max(1, pomPomWildLoopCount);
+        float celebrationTime = revealTime + loopDuration * Mathf.Max(1, pomPomNumberLoopCount);
+        Dictionary<int, SpineAnimController> active = new Dictionary<int, SpineAnimController>();
+
+        Canvas.ForceUpdateCanvases();
+        foreach (int position in winPositions)
+        {
+            int column = position % 5;
+            int row = position / 5;
+            bool isBadge = pomPomMultipliers.ContainsKey(position);
+            SpineAnimController controller;
+            bool started = isBadge
+                ? TryPreparePomPomWild(column, row, out controller)
+                : TryPrepareWinSymbol(column, row, out controller);
+            if (!started) continue;
+
+            active[position] = controller;
+            SetWinBoxVisible(column, row, true, GetWinLineColor(0));
+        }
+
+        bool isRevealed = false;
+        bool hasStartedCelebration = false;
+        float elapsedTime = 0f;
+        while (isPomPomWinHeld)
+        {
+            if (!isRevealed && elapsedTime >= revealTime)
+            {
+                isRevealed = true;
+                // Badges outside the winning lines show their number too.
+                foreach (int position in pomPomMultipliers.Keys)
+                {
+                    if (TryPrepareWinSymbol(position % 5, position / 5, out SpineAnimController badge))
+                        active[position] = badge;
+                }
+            }
+
+            foreach (SpineAnimController controller in active.Values)
+                controller.SetSynchronizedTime(elapsedTime, loopDuration);
+
+            if (!hasStartedCelebration && elapsedTime >= celebrationTime)
+            {
+                hasStartedCelebration = true;
+                onComplete?.Invoke();
+            }
+
+            yield return null;
+            elapsedTime += Time.deltaTime;
+        }
+    }
+
+    /// <summary>Shows the animated WILD badge, which lives in the scatter Spine asset.</summary>
+    private bool TryPreparePomPomWild(int column, int row, out SpineAnimController controller)
+    {
+        controller = GetSpineController(column, row);
+        int scatterId = gameManager?.gameConfig != null ? gameManager.gameConfig.scatterSymbolId : -1;
+        SkeletonDataAsset asset = GetSymbolSpineAsset(scatterId);
+        if (controller == null || asset == null || animationCells[column, row] == null ||
+            string.IsNullOrWhiteSpace(pomPomWildClipName))
+            return false;
+
+        AlignAnimationCell(column, row);
+        controller.gameObject.SetActive(true);
+        if (!controller.BeginSynchronizedPlayback(asset, pomPomWildClipName))
+        {
+            controller.Stop();
+            controller.gameObject.SetActive(false);
+            SetNormalResultVisible(column, row, true);
+            Debug.LogError($"[SlotView] The scatter Spine asset has no '{pomPomWildClipName}' clip for the pom pom badge.", this);
+            return false;
+        }
+
+        SetNormalResultVisible(column, row, false);
+        return true;
+    }
+
+    /// <summary>
+    /// The pom pom badge only exists in free spins. When the normal game returns,
+    /// every badge left on the board becomes a scatter symbol.
+    /// </summary>
+    internal void ReplacePomPomBadgesWithScatter()
+    {
+        EndPomPomWin();
+        pomPomMultipliers.Clear();
+
+        int scatterId = gameManager?.gameConfig != null ? gameManager.gameConfig.scatterSymbolId : -1;
+        if (isSpinning || scatterId < 0 || currentDisplayMatrix == null) return;
+
+        for (int col = 0; col < Mathf.Min(5, currentDisplayMatrix.Count); col++)
+        {
+            List<int> symbols = currentDisplayMatrix[col];
+            if (symbols == null) continue;
+
+            for (int row = 0; row < Mathf.Min(VisibleRowCount, symbols.Count); row++)
+            {
+                if (symbols[row] != FuturePlaceholderSymbolId) continue;
+                symbols[row] = scatterId;
+                ResetSymbolScale(col, row);   // stops the badge and shows the scatter
+            }
+        }
+    }
+
+    /// <summary>Puts the board back to normal after a held pom pom win.</summary>
+    internal void EndPomPomWin()
+    {
+        if (!isPomPomWinHeld) return;
+
+        isPomPomWinHeld = false;
+        KillWinTweens();
+        RestoreSymbolsAfterWin();
+    }
+
     private void RestoreSymbolsAfterWin()
     {
         StopWinLineShoesBallIdle();

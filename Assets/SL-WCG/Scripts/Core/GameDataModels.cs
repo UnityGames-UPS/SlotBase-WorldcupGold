@@ -51,6 +51,7 @@ public class ServerFeatures
 {
     public USpinFeature uSpin;
     public MoneyBagFeature moneyBag;
+    public ScatterFeature scatter;
     public FreeGamesFeature freeGames;
     public int betMultiplier;
     public int maxWinMultiplier;
@@ -82,6 +83,14 @@ public class MoneyBagFeature
     public int minTrigger;
     public int symbolId;
     public int bagCount;
+}
+
+[Serializable]
+public class ScatterFeature
+{
+    public bool enabled;
+    public int minTriggerCount;
+    public int scatterSymbolId;
 }
 
 [Serializable]
@@ -126,6 +135,7 @@ public class ServerSymbolInfo
     public string name;
     public List<double> multiplier;
     public List<double> multipliers;
+    public Dictionary<int, double> payout;   // matches -> pay, e.g. "5": 600
     public string description;
 }
 
@@ -350,6 +360,7 @@ public class GameConfig
     public int wildSymbolId = 0;
     public int scatterSymbolId = 1;
     public int initialFreeSpins = 8;
+    public int scatterTriggerCount = 3;
     public FreeGamesFeature freeGames;
 }
 
@@ -388,6 +399,7 @@ public class SpinResult
     public ServerFreeGamesState freeGames;
     public int serverSpinsRemaining;
     public bool hasServerSpinsRemaining;
+    public bool isServerFreeSpin;   // the server's "isFreeSpin" value for this spin
     public bool isFreeSpinActive;
     public int activeLines;
     public double scatterWin;
@@ -531,6 +543,7 @@ public static class InitDataConverter
             availableBets = serverData.gameData.bets,
             symbols = new List<SymbolInfo>(),
             initialFreeSpins = serverData.features?.freeGames?.spinsCount ?? 8,
+            scatterTriggerCount = serverData.features?.scatter?.minTriggerCount ?? 3,
             freeGames = serverData.features?.freeGames
         };
 
@@ -546,6 +559,15 @@ public static class InitDataConverter
             var reversedMultipliers = sourceMultipliers != null
                 ? sourceMultipliers.AsEnumerable().Reverse().ToList()
                 : new List<double>();
+            int minMatch = reversedMultipliers.Count > 0 ? 6 - reversedMultipliers.Count : 0;
+
+            // This server sends the pays as "payout", keyed by the number of matches.
+            if (reversedMultipliers.Count == 0 && serverSymbol.payout != null && serverSymbol.payout.Count > 0)
+            {
+                minMatch = serverSymbol.payout.Keys.Min();
+                for (int matches = minMatch; matches <= serverSymbol.payout.Keys.Max(); matches++)
+                    reversedMultipliers.Add(serverSymbol.payout.TryGetValue(matches, out double pay) ? pay : 0);
+            }
 
             var symbolInfo = new SymbolInfo
             {
@@ -555,7 +577,7 @@ public static class InitDataConverter
                 multipliers = reversedMultipliers,
                 isWild = isWild,
                 isScatter = isScatter,
-                minMatch = reversedMultipliers.Count > 0 ? 6 - reversedMultipliers.Count : 0
+                minMatch = minMatch
             };
 
             config.symbols.Add(symbolInfo);
@@ -643,6 +665,7 @@ public static class InitDataConverter
                 ? 0
                 : Math.Max(0, serverSpinsRemaining ?? 0),
             hasServerSpinsRemaining = freeGamesCompleted || serverSpinsRemaining.HasValue,
+            isServerFreeSpin = serverResponse.payload.isFreeSpin,
             isFreeSpinActive = serverResponse.payload.freeGames != null
                 ? serverResponse.payload.freeGames.active && !serverResponse.payload.freeGames.isCompleted
                 : serverResponse.payload.isFreeSpinActive,

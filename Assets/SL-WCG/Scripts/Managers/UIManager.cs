@@ -5,7 +5,6 @@ using DG.Tweening;
 using System.Collections;
 using System.Collections.Generic;
 using System.Globalization;
-using System.Text.RegularExpressions;
 using UnityEngine.EventSystems;
 using Spine.Unity;
 
@@ -43,6 +42,19 @@ public class UIManager : MonoBehaviour
     [SerializeField] private TMP_Text winAmountTextPortrait;
     [SerializeField] private GameObject winTextObjectPortrait;
     [SerializeField] private GameObject goodLuckObjectPortrait;
+
+    [Header("Pom Pom Celebration (free spins)")]
+    [SerializeField] private GameObject pomPomCelebration;
+    [SerializeField] private SpineAnimController pomPomCelebrationController;
+    [SerializeField] private SkeletonDataAsset pomPomCelebrationAsset;
+    [Tooltip("Clip name by multiplier. Index = multiplier.")]
+    [SerializeField] private string[] pomPomCelebrationClips = { "", "X1", "X2", "X3", "X4", "X5" };
+    [Tooltip("Clip that holds the number on screen after the opening clip. Index = multiplier.")]
+    [SerializeField] private string[] pomPomCelebrationLoopClips = { "", "loop_x1", "loop_x2", "loop_x3", "loop_x4", "loop_x5" };
+    [SerializeField] private string pomPomCelebrationGenericClip = "";
+    [SerializeField] private TMP_Text pomPomCelebrationText;
+    [Tooltip("Total time on screen: the opening clip at normal speed, then the loop clip.")]
+    [SerializeField, Min(0.5f)] private float pomPomCelebrationDuration = 2.8f;
 
 
     [Header("Bonus Wheel")]
@@ -176,20 +188,28 @@ public class UIManager : MonoBehaviour
     [Header("Game Rules Dynamic Texts")]
     [SerializeField] private TMP_Text totalLineCountText;
     [SerializeField] private TMP_Text totalLineCountTextPortrait;
-    [SerializeField] private TMP_Text ruleSymbol0Text;
-    [SerializeField] private TMP_Text ruleSymbol1Text;
-    [SerializeField] private TMP_Text ruleSymbol2Text;
-    [SerializeField] private TMP_Text ruleSymbol3Text;
-    [SerializeField] private TMP_Text ruleSymbol4Text;
-    [SerializeField] private TMP_Text ruleSymbol5Text;
-    [SerializeField] private TMP_Text ruleSymbol6Text;
-    [SerializeField] private TMP_Text ruleSymbol7Text;
-    [SerializeField] private TMP_Text ruleSymbol8Text;
-    [SerializeField] private TMP_Text ruleSymbol9Text;
 
-    // BallWing; Medal; Shoes; K; J; WorldCup.
-    // Grouped symbols share a paytable, so each block uses its first symbol.
-    private static readonly int[] InfoPageMultiplierSymbolIds = { 2, 3, 6, 8, 10, 1 };
+    // Where each server-driven text sits inside the info page, and the symbol it shows.
+    private const string InfoPageContentPath = "InfoPage/InfoPage/Viewport/Content/";
+    private static readonly Dictionary<string, int> InfoPagePayoutTexts = new Dictionary<string, int>
+    {
+        { "WorldCup/Text (TMP) (1)", 1 },                       // World Cup
+        { "IconMultiPlayer/MIDDLE/Text (TMP) (2)", 2 },         // BallWing
+        { "IconMultiPlayer/MIDDLE/Text (TMP) (3)", 3 },         // Medal
+        { "IconMultiPlayer/MIDDLE/Text (TMP) (4)", 4 },         // Shirt
+        { "IconMultiPlayer/MIDDLE/Text (TMP) (5)", 5 },         // Whistle
+        { "IconMultiPlayer/MIDDLE/Text (TMP) (6)", 6 },         // Shoes
+        { "IconMultiPlayer/LowSymbol/Text (TMP) (7)", 7 },      // A
+        { "IconMultiPlayer/LowSymbol/Text (TMP) (8)", 8 },      // K
+        { "IconMultiPlayer/LowSymbol/Text (TMP) (9)", 9 },      // Q
+        { "IconMultiPlayer/LowSymbol/Text (TMP) (10)", 10 },    // J
+        { "IconMultiPlayer/LowSymbol/Text (TMP) (11)", 11 },    // 10
+    };
+    private const string InfoPageBallWildText = "IconMultiPlayer/BallWild/Text (TMP) (3)";
+    private const string InfoPageTouchdownText = "Bonus Games/Text (TMP) (1)";
+    private const string InfoPageScatterText = "Bonus Games/Text (TMP) (2)";
+    private const string InfoPageLinesTitle = "TextObject (4)/Text (TMP)";
+    private const string InfoPageLinesText = "TextObject (4)/Text (TMP) (1)";
 
     [Header("Free Games Feature Panel")]
     [SerializeField] private GameObject freeGamesFeaturePanel;
@@ -206,8 +226,6 @@ public class UIManager : MonoBehaviour
     [SerializeField] private Button freeGamesStartButtonPortrait;
     [SerializeField] private Button freeGamesTakeButtonLandscape;
     [SerializeField] private Button freeGamesTakeButtonPortrait;
-    [SerializeField] private Button freeGamesContinueButton;
-    [SerializeField] private Transform freeGamesEndTitle;
     [SerializeField] private TMP_Text freeGamesRemainingSpriteText;
     [SerializeField] private TMP_Text freeGamesGameWinSpriteText;
     [SerializeField] private TMP_Text freeGamesFeatureWinSpriteText;
@@ -216,6 +234,8 @@ public class UIManager : MonoBehaviour
     [SerializeField] private float freeGamesStartDisplayDuration = 5f;
     [SerializeField, Min(0f)] private float freeGamesPanelFadeDuration = 0.5f;
     [SerializeField, Min(0f)] private float freeGamesMidPanelFadeDuration = 1f;
+    [Tooltip("After TAKE: seconds to fade the free games out, and again to fade the normal game in.")]
+    [SerializeField, Min(0f)] private float freeGamesExitFadeDuration = 0.5f;
     private CanvasGroup freeGamesPanelCanvasGroup;
     private Tween freeGamesPanelFadeTween;
     private CanvasGroup freeGamesMidPanelCanvasGroup;
@@ -408,13 +428,6 @@ public class UIManager : MonoBehaviour
         if (freeGamesStartButtonPortrait) freeGamesStartButtonPortrait.gameObject.SetActive(showStart && isPortraitMode);
         SetButtonInteractable(freeGamesStartButtonLandscape, freeGamesStartButtonPortrait, showStart);
 
-        if (freeGamesContinueButton)
-        {
-            freeGamesContinueButton.gameObject.SetActive(showTake);
-            freeGamesContinueButton.interactable =
-                showTake && isFreeGamesAmountAnimationComplete;
-        }
-
         if (freeGamesTakeButtonLandscape) freeGamesTakeButtonLandscape.gameObject.SetActive(showTake && !isPortraitMode);
         if (freeGamesTakeButtonPortrait) freeGamesTakeButtonPortrait.gameObject.SetActive(showTake && isPortraitMode);
         SetButtonInteractable(
@@ -449,6 +462,7 @@ public class UIManager : MonoBehaviour
         SetButtonActive(wheelSpinButton2, wheelSpinButtonPortrait2, false);
         if (transitionBackFilm) transitionBackFilm.gameObject.SetActive(false);
         UpdatePingDisplay("-- ms");
+        HidePomPomCelebration();
     }
 
     private void StartPortraitJackpotIconAnimations()
@@ -635,7 +649,6 @@ public class UIManager : MonoBehaviour
         // Take button for universal win popup
         if (uwpTakeButton) uwpTakeButton.onClick.AddListener(OnUniversalWinTakeButtonClicked);
         if (uwpTakeButtonPortrait) uwpTakeButtonPortrait.onClick.AddListener(OnUniversalWinTakeButtonClicked);
-        if (freeGamesContinueButton) freeGamesContinueButton.onClick.AddListener(OnFreeGamesTakeButtonClicked);
 
         // These existing wheel Start buttons are also the orientation-specific
         // Start controls for the Free Games feature.
@@ -668,6 +681,75 @@ public class UIManager : MonoBehaviour
         if (autoPlay200ButtonPortrait)      autoPlay200ButtonPortrait.onClick.AddListener(() => { AudioManager.Instance?.PlayButton(); StartAutoplayWithRounds(200); });
         if (autoPlay500ButtonPortrait)      autoPlay500ButtonPortrait.onClick.AddListener(() => { AudioManager.Instance?.PlayButton(); StartAutoplayWithRounds(500); });
         if (autoPlayInfiniteButtonPortrait) autoPlayInfiniteButtonPortrait.onClick.AddListener(() => { AudioManager.Instance?.PlayButton(); StartAutoplayWithRounds(-1); });
+    }
+    internal IEnumerator PlayPomPomCelebration(int multiplier)
+    {
+        if (pomPomCelebration == null) yield break;
+
+        string clip = multiplier > 0 && multiplier < pomPomCelebrationClips.Length
+            ? pomPomCelebrationClips[multiplier] : null;
+        bool showText = string.IsNullOrWhiteSpace(clip);   // no art for this number
+        if (showText) clip = pomPomCelebrationGenericClip;
+
+        isSpecialWinActive = true;
+        pomPomCelebration.SetActive(true);
+        if (pomPomCelebrationText)
+        {
+            pomPomCelebrationText.gameObject.SetActive(showText);
+            pomPomCelebrationText.text = "X" + multiplier;
+        }
+
+        bool animated = pomPomCelebrationController != null &&
+            pomPomCelebrationAsset != null && !string.IsNullOrWhiteSpace(clip) &&
+            pomPomCelebrationController.BeginSynchronizedPlayback(pomPomCelebrationAsset, clip);
+
+        Debug.Log($"[PomPom] Celebration X{multiplier}: clip='{clip}' animated={animated} visible={pomPomCelebration.activeInHierarchy}");
+
+        AudioManager.Instance?.PlayPomPomAllWins();
+
+        string loopClip = !showText && pomPomCelebrationLoopClips != null && multiplier < pomPomCelebrationLoopClips.Length
+            ? pomPomCelebrationLoopClips[multiplier] : null;
+        float clipLength = animated ? GetPomPomClipLength(clip) : 0f;
+        float loopLength = GetPomPomClipLength(loopClip);
+        float duration = Mathf.Max(0.5f, pomPomCelebrationDuration, clipLength);
+        float clipStart = 0f;
+        bool isLooping = false;
+        float elapsed = 0f;
+        while (elapsed < duration)
+        {
+            if (animated && !isLooping && elapsed >= clipLength && loopLength > 0f &&
+                pomPomCelebrationController.BeginSynchronizedPlayback(pomPomCelebrationAsset, loopClip))
+            {
+                isLooping = true;
+                clipStart = clipLength;
+                clipLength = loopLength;
+            }
+
+            if (animated)
+            {
+                float clipTime = elapsed - clipStart;
+                // Without a loop clip, hold the last frame instead of opening again.
+                if (!isLooping) clipTime = Mathf.Min(clipTime, clipLength * 0.999f);
+                pomPomCelebrationController.SetSynchronizedTime(clipTime, clipLength);
+            }
+            elapsed += Time.deltaTime;
+            yield return null;
+        }
+
+        if (animated) pomPomCelebrationController.Stop();
+        HidePomPomCelebration();
+        isSpecialWinActive = false;
+    }
+
+    private float GetPomPomClipLength(string clipName)
+    {
+        if (pomPomCelebrationAsset == null || string.IsNullOrWhiteSpace(clipName)) return 0f;
+        return pomPomCelebrationAsset.GetSkeletonData(false)?.FindAnimation(clipName)?.Duration ?? 0f;
+    }
+
+    private void HidePomPomCelebration()
+    {
+        if (pomPomCelebration) pomPomCelebration.SetActive(false);
     }
 
     private void SetupSettingsPanel()
@@ -1721,7 +1803,16 @@ public class UIManager : MonoBehaviour
 
         if (freeGamesFeaturePanel) freeGamesFeaturePanel.SetActive(rootActive);
         if (fadeIn) FadeInFreeGamesFeaturePanel();
-        if (freeGamesStartPanel) freeGamesStartPanel.SetActive(startActive);
+        if (freeGamesStartPanel)
+        {
+            freeGamesStartPanel.SetActive(startActive);
+
+            // This picture is wider than a portrait screen at full size.
+            const float portraitTextScale = 0.85f;
+            Transform cheerLeaderText = freeGamesStartPanel.transform.Find("HalfTime_BG/CheerLeaderText");
+            if (cheerLeaderText)
+                cheerLeaderText.localScale = Vector3.one * (IsPortraitMode() ? portraitTextScale : 1f);
+        }
         if (freeGamesMidPanel) freeGamesMidPanel.SetActive(showMidPanel);
         if (fadeMidIn) FadeInFreeGamesMidPanel();
         UpdateFreeGamesMidPresentation(rootActive, midActive);
@@ -1819,6 +1910,15 @@ public class UIManager : MonoBehaviour
             midRect.anchoredPosition = isPortraitMode
                 ? new Vector2(810f, 340f)
                 : Vector2.zero;
+
+            // That offset is only for the spins-left banner. Undo it for the pom pom
+            // celebration, which sits in the same panel but belongs over the reels.
+            if (pomPomCelebration &&
+                pomPomCelebration.transform is RectTransform celebrationRect &&
+                celebrationRect.parent == midRect)
+            {
+                celebrationRect.anchoredPosition = -midRect.anchoredPosition;
+            }
         }
 
         /*if (gameLogo)
@@ -2088,7 +2188,6 @@ public class UIManager : MonoBehaviour
             freeGamesStartAnnouncementCoroutine = null;
         }
         SetFreeGamesPanelState(true, false, false, true);
-        AnimateFreeGamesEndTitle();
         Debug.Log("[FreeGames] Showing End with the existing BlackFilm and BrokenGlass.");
 
         SetButtonActive(spinButton, spinButtonPortrait, false);
@@ -2139,19 +2238,6 @@ public class UIManager : MonoBehaviour
         UpdateFreeGamesActionButtonsVisibility();
     }
 
-    private void AnimateFreeGamesEndTitle()
-    {
-        if (freeGamesEndTitle == null) return;
-
-        freeGamesEndTitle.DOKill();
-        freeGamesEndTitle.localScale = Vector3.zero;
-        freeGamesEndTitle
-            .DOScale(Vector3.one, 1f)
-            .SetEase(Ease.InOutSine)
-            .SetLoops(-1, LoopType.Yoyo)
-            .SetLink(freeGamesEndTitle.gameObject, LinkBehaviour.KillOnDisable);
-    }
-
     private void SetFreeGamesEndAmounts(double gameWin, double featureWin, double totalWin)
     {
         if (freeGamesGameWinSpriteText) freeGamesGameWinSpriteText.text = FormatSpriteAmount(gameWin);
@@ -2164,6 +2250,7 @@ public class UIManager : MonoBehaviour
         if (!isFreeGamesEndScreenActive || !isFreeGamesAmountAnimationComplete) return;
 
         AudioManager.Instance?.PlayTakeButton();
+        AudioManager.Instance?.PlayMainBg();   // the free spins music plays until TAKE
         if (freeGamesAmountTween != null)
         {
             freeGamesAmountTween.Kill();
@@ -2171,11 +2258,6 @@ public class UIManager : MonoBehaviour
         }
         SetButtonInteractable(freeGamesTakeButtonLandscape, freeGamesTakeButtonPortrait, false);
         SetButtonActive(freeGamesTakeButtonLandscape, freeGamesTakeButtonPortrait, false);
-        if (freeGamesContinueButton)
-        {
-            freeGamesContinueButton.interactable = false;
-            freeGamesContinueButton.gameObject.SetActive(false);
-        }
 
         isFreeGamesEndScreenActive = false;
         isFreeGamesFeatureActive = false;
@@ -2185,7 +2267,6 @@ public class UIManager : MonoBehaviour
         isFreeGamesAwaitingStartButton = false;
         freeGamesTriggerWin = 0;
         pendingFreeSpins = 0;
-        SetFreeGamesPanelState(false, false, false, false);
 
         // The server has already credited every free-game result. Reveal that
         // authoritative final balance now instead of adding the win a second time.
@@ -2194,14 +2275,62 @@ public class UIManager : MonoBehaviour
             AnimateBalanceUpdate(gameManager.playerData.balance, freeGamesHeldBalance);
         }
 
+        // Show the normal bottom bar. Spin stays greyed out until the fade is finished.
+        UpdateWinDisplay(0);
+        SetSpinStopButtonStates(isSpinningState: false, isInteractable: false);
+        StartCoroutine(ReturnToNormalGameSequence());
+    }
+
+    /// <summary>Fades the free games out, resets the reels while hidden, then fades the normal game in.</summary>
+    private IEnumerator ReturnToNormalGameSequence()
+    {
+        const float hiddenTime = 0.3f;
+        List<CanvasGroup> groups = new List<CanvasGroup>();
+        AddFadeGroup(groups, freeGamesFeaturePanel);          // parent holds the reels and the free games panel
+        AddFadeGroup(groups, freeGamesTakeButtonLandscape);   // parent is the bottom bar
+        AddFadeGroup(groups, freeGamesTakeButtonPortrait);
+
+        foreach (CanvasGroup group in groups) group.blocksRaycasts = false;
+        yield return FadeGroups(groups, 1f, 0f);
+
+        SetFreeGamesPanelState(false, false, false, false);
+        gameManager?.ShowNormalReels();
+        yield return new WaitForSeconds(hiddenTime);
+
+        yield return FadeGroups(groups, 0f, 1f);
+        foreach (CanvasGroup group in groups) group.blocksRaycasts = true;
+
         FinishFreeSpinsImmediately();
+    }
+
+    private static void AddFadeGroup(List<CanvasGroup> groups, Object child)
+    {
+        Transform childTransform = child is GameObject childObject ? childObject.transform : (child as Component)?.transform;
+        if (childTransform == null || childTransform.parent == null) return;
+
+        GameObject target = childTransform.parent.gameObject;
+        if (!target.TryGetComponent(out CanvasGroup group)) group = target.AddComponent<CanvasGroup>();
+        if (!groups.Contains(group)) groups.Add(group);
+    }
+
+    private IEnumerator FadeGroups(List<CanvasGroup> groups, float from, float to)
+    {
+        float elapsed = 0f;
+        while (elapsed < freeGamesExitFadeDuration)
+        {
+            float alpha = Mathf.Lerp(from, to, elapsed / freeGamesExitFadeDuration);
+            foreach (CanvasGroup group in groups) group.alpha = alpha;
+            elapsed += Time.deltaTime;
+            yield return null;
+        }
+        foreach (CanvasGroup group in groups) group.alpha = to;
     }
 
     private void FinishFreeSpinsImmediately()
     {
         gameManager?.CompleteFreeSpinPresentation();
 
-        // Take closes the feature directly. No black-film transition is needed.
+        // The reels have already faded in, so no black-film transition is needed.
         if (transitionBackFilm != null)
         {
             transitionBackFilm.DOKill();
@@ -2222,6 +2351,8 @@ public class UIManager : MonoBehaviour
 
     private IEnumerator EndFreeSpinsTransitionSequence()
     {
+        AudioManager.Instance?.PlayMainBg();
+
         // 1. Fade in back film
         if (transitionBackFilm != null)
         {
@@ -2235,6 +2366,7 @@ public class UIManager : MonoBehaviour
         // Reset win display for base game after free spins end
         UpdateWinDisplay(0);
 
+        gameManager?.ShowNormalReels();
         gameManager?.CompleteFreeSpinPresentation();
         SetSpinStopButtonStates(isSpinningState: false, isInteractable: true);
         SetButtonInteractable(settingsOpenButton, settingsOpenButtonPortrait, true);
@@ -2538,61 +2670,32 @@ public class UIManager : MonoBehaviour
             totalLineCountTextPortrait.text = gameManager.gameConfig.paylineCount.ToString();
         }
 
-        TMP_Text[] multiplierTexts = {
-            ruleSymbol0Text, ruleSymbol1Text, ruleSymbol2Text, ruleSymbol3Text,
-            ruleSymbol4Text, ruleSymbol5Text, ruleSymbol6Text, ruleSymbol7Text,
-            ruleSymbol8Text, ruleSymbol9Text
-        };
+        if (gameRulesPanel == null || gameManager.gameConfig.symbols == null) return;
 
-        if (gameManager.gameConfig.symbols == null) return;
+        GameConfig config = gameManager.gameConfig;
+        foreach (KeyValuePair<string, int> entry in InfoPagePayoutTexts)
+            SetInfoPageText(entry.Key, InfoPageText.Payouts(config, entry.Value));
 
-        int multiplierBlockCount = Mathf.Min(InfoPageMultiplierSymbolIds.Length, multiplierTexts.Length);
-        for (int i = 0; i < multiplierBlockCount; i++)
-        {
-            TMP_Text multiplierText = multiplierTexts[i];
-            if (multiplierText == null) continue;
-
-            SymbolInfo symbol = gameManager.gameConfig.symbols.Find(
-                candidate => candidate.id == InfoPageMultiplierSymbolIds[i]);
-
-            if (symbol == null || symbol.multipliers == null || symbol.multipliers.Count == 0)
-                continue;
-
-            multiplierText.text = ReplaceInfoPageMultiplierValues(
-                multiplierText.text,
-                symbol);
-        }
+        SetInfoPageText(InfoPageBallWildText, InfoPageText.Descriptions(config, 0));
+        SetInfoPageText(InfoPageTouchdownText, InfoPageText.Descriptions(config, 12, 13));
+        SetInfoPageText(InfoPageScatterText, InfoPageText.Descriptions(config, 14, 15));
+        SetInfoPageText(InfoPageLinesTitle, $"{config.paylineCount} LINES TO WIN\nWhat are line wins?", false);
+        SetInfoPageText(InfoPageLinesText, "Line wins awarded for\nleft to right adjacent\nsymbols on a win line", false);
     }
 
-    private static string ReplaceInfoPageMultiplierValues(
-        string formattedText, SymbolInfo symbol)
+    /// <summary>Shows the server's text. Keeps the typed one when the server sent nothing.</summary>
+    private void SetInfoPageText(string textPath, string value, bool wrap = true)
     {
-        if (string.IsNullOrEmpty(formattedText) ||
-            symbol?.multipliers == null ||
-            symbol.multipliers.Count == 0)
-            return formattedText;
+        if (string.IsNullOrWhiteSpace(value)) return;
 
-        return Regex.Replace(
-            formattedText,
-            @"(?m)^([ \t]*)([2-5])([xX][ \t]+)([-+]?(?:\d+(?:\.\d*)?|\.\d+))",
-            match =>
-            {
-                int matches = int.Parse(
-                    match.Groups[2].Value,
-                    CultureInfo.InvariantCulture);
-
-                int index = matches - symbol.minMatch;
-                if (index < 0 || index >= symbol.multipliers.Count)
-                    return match.Value;
-
-                string value = symbol.multipliers[index]
-                    .ToString("0.###", CultureInfo.InvariantCulture);
-
-                return match.Groups[1].Value +
-                       match.Groups[2].Value +
-                       match.Groups[3].Value +
-                       value;
-            });
+        Transform target = gameRulesPanel.transform.Find(InfoPageContentPath + textPath);
+        if (target != null && target.TryGetComponent(out TMP_Text text))
+        {
+            text.text = value;
+            if (!wrap) text.textWrappingMode = TextWrappingModes.NoWrap;   // has its own line breaks
+        }
+        else
+            Debug.LogWarning($"[InfoPage] Text '{textPath}' was not found. Was it renamed or moved?", this);
     }
 
     #endregion
@@ -2978,27 +3081,8 @@ public class UIManager : MonoBehaviour
             return value;
 
         uwpWinAmountText.richText = true;
-        string spriteAssetName = uwpWinAmountText.spriteAsset.name;
-        var builder = new System.Text.StringBuilder(value.Length * 32);
-        foreach (char character in value)
-        {
-            if (character >= '0' && character <= '9')
-            {
-                builder.Append("<sprite name=\"")
-                    .Append(spriteAssetName)
-                    .Append('_')
-                    .Append(character)
-                    .Append("\">");
-            }
-            else if (character == '.')
-            {
-                builder.Append("<sprite name=\"")
-                    .Append(spriteAssetName)
-                    .Append("_10\">");
-            }
-        }
-
-        return builder.ToString();
+        // Pick digits by position: the sprite names in this asset are one digit off.
+        return FormatSpriteCharacters(value);
     }
 
     private int GetDecimalPlaces(double amount)

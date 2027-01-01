@@ -51,6 +51,7 @@ public class AudioManager : MonoBehaviour
     [SerializeField] private AudioClip clipReelStop;
     [SerializeField] private AudioClip clipScatterInReel;
     [SerializeField] private AudioClip clipReelTension;
+    [SerializeField] private AudioClip clipPomPomAllWins;
 
     private bool _musicEnabled = true;
     private bool _sfxEnabled   = true;
@@ -269,6 +270,12 @@ public class AudioManager : MonoBehaviour
     internal void PlayScatterInReel()
     {
         PlayUISound(clipScatterInReel);
+    }
+
+    // 15. Pom Pom "All Wins" Celebration
+    internal void PlayPomPomAllWins()
+    {
+        PlayUISound(clipPomPomAllWins);
     }
 
     // 14. Scatter Anticipation / Reel Tension

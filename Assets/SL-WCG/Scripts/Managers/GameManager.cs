@@ -49,6 +49,11 @@ public class GameManager : MonoBehaviour
 
     private Coroutine spinCoroutine;
     private bool stopRequested;
+    private double balanceBeforeSpin;
+    private double balanceAfterBet;
+
+    // Longer than the ping check (about 12 seconds), so a lost connection is reported as one.
+    private const float SpinAnswerTimeout = 15f;
 
     #region Initialization
 
@@ -61,13 +66,7 @@ public class GameManager : MonoBehaviour
         initializationFailed = false;
     }
     #if UNITY_EDITOR
-    private void Update()
-    {
-        // F1: Start panel (halftime), then Mid with the START button
-        if (Input.GetKeyDown(KeyCode.F1)) uiManager.OnFreeSpinsStarted(6, 0.2, false);
-        // F2: End screen (TOUCHDOWN). Press F1 first and wait for Mid.
-        if (Input.GetKeyDown(KeyCode.F2)) uiManager.OnFreeSpinsEnded(0.72, 6);
-    }
+   
     #endif
 
     internal void OnInitDataReceived(GameConfig config, PlayerData player)
@@ -204,12 +203,14 @@ public class GameManager : MonoBehaviour
         currentState = GameState.Spinning;
         stopRequested = false;
 
+        balanceBeforeSpin = playerData.balance;
         // Deduct total pay from balance on spin start (except in free spins)
         if (!isInFreeSpins)
         {
             playerData.balance -= GetTotalPay();
             if (playerData.balance < 0) playerData.balance = 0;
         }
+        balanceAfterBet = playerData.balance;
 
         uiManager.OnSpinStarted();
 
@@ -227,13 +228,21 @@ public class GameManager : MonoBehaviour
 
     private IEnumerator SpinRoutine()
     {
+        float waited = 0f;
         while (lastResult == null)
         {
+            if (waited >= SpinAnswerTimeout)
+            {
+                spinCoroutine = null;
+                OnSpinAnswerMissing();
+                yield break;
+            }
+
             yield return null;
+            waited += Time.deltaTime;
         }
 
         currentState = GameState.Stopping;
-        slotView?.SetPomPomMultipliers(BuildPomPomMap(lastResult));
         slotView?.SetPomPomMultipliers(BuildPomPomMap(lastResult));
         slotView?.SetTouchdownData(lastResult.touchdown);
 
@@ -314,12 +323,39 @@ public class GameManager : MonoBehaviour
     if (slotView != null) slotView.PlayScatterFlip();
 }
 
+    private const float PomPomEndPause = 0.4f;      // after the celebration, before the next step
+    private const float NextFreeSpinDelay = 0.3f;
+
     private IEnumerator ProcessSpecialFeaturesAfterWin()
     {
         // Wait for an active feature presentation before continuing.
         while (uiManager.IsSpecialWinActive)
         {
             yield return null;
+        }
+        if (ShouldPlayPomPomCelebration())
+        {
+            yield return uiManager.PlayPomPomCelebration((int)lastResult.pomPom.totalMultiplier);
+
+            // The win stays on screen for this short pause. When another free spin
+            // follows, its own start delay is part of the pause and the spin clears the board.
+            bool isNextFreeSpinReady = freeSpinsRemaining > 0 && lastResult.freeSpinData?.isTriggered != true;
+            yield return new WaitForSeconds(isNextFreeSpinReady
+                ? Mathf.Max(0f, PomPomEndPause - NextFreeSpinDelay)
+                : PomPomEndPause);
+
+            if (isNextFreeSpinReady)
+            {
+                ProcessSpinResult();
+                yield break;
+            }
+
+            slotView?.EndPomPomWin();
+            if (lastResult.freeSpinData?.isTriggered != true)
+            {
+                ProcessSpinResult();
+                yield break;
+            }
         }
 
         if (lastResult != null && lastResult.freeSpinData != null && lastResult.freeSpinData.isTriggered)
@@ -368,8 +404,98 @@ public class GameManager : MonoBehaviour
         ProcessSpinResult();
     }
 
+    /// <summary>
+    /// The server rejected the spin or its result could not be read. Stops the
+    /// reels, corrects the balance and tells the player.
+    /// </summary>
+    /// <param name="serverBalance">The balance sent with the failed result, if there was one.</param>
+    internal void OnSpinFailed(double? serverBalance)
+    {
+        // Only the spin that is still waiting for its result can fail.
+        if (currentState != GameState.Spinning || lastResult != null) return;
+
+        if (spinCoroutine != null)
+        {
+            StopCoroutine(spinCoroutine);
+            spinCoroutine = null;
+        }
+
+        currentState = GameState.Stopping;
+        if (slotView != null)
+            slotView.StopFailedSpin(() => FinishFailedSpin(serverBalance));
+        else
+            FinishFailedSpin(serverBalance);
+    }
+
+    private void FinishFailedSpin(double? serverBalance)
+    {
+        if (currentState != GameState.Stopping) return;   // disconnected while the reels were stopping
+
+        // Without a server balance, undo the bet taken at spin start, unless a
+        // balance sync has already corrected it.
+        if (serverBalance.HasValue)
+            playerData.balance = serverBalance.Value;
+        else if (playerData.balance == balanceAfterBet)
+            playerData.balance = balanceBeforeSpin;
+
+        currentState = GameState.Idle;
+        if (isAutoPlaying) StopAutoPlay();
+        uiManager.OnSpinCompleted();
+
+        if (popupManager != null)
+            popupManager.ShowErrorPopup("Spin Failed", "Something went wrong with that spin. Please try again.", false);
+
+        // Free spins play by themselves, so try the same spin again after OKAY.
+        if (isInFreeSpins) StartCoroutine(RetryFreeSpinAfterError());
+    }
+
+    /// <summary>
+    /// The server is connected but never answered the spin. It may still have taken
+    /// the bet, so the balance is not guessed: the player has to restart the game.
+    /// </summary>
+    private void OnSpinAnswerMissing()
+    {
+        Debug.LogError($"[Spin] No answer from the server after {SpinAnswerTimeout} seconds.");
+
+        // Stays in Stopping, so no other spin can start before the restart.
+        currentState = GameState.Stopping;
+        if (isAutoPlaying) StopAutoPlay();
+        socketManager.StopPingRoutine();   // its popup would replace the one below
+
+        if (slotView != null)
+            slotView.StopFailedSpin(ShowSpinAnswerMissingPopup);
+        else
+            ShowSpinAnswerMissingPopup();
+    }
+
+    private void ShowSpinAnswerMissingPopup()
+    {
+        if (currentState != GameState.Stopping) return;   // disconnected while the reels were stopping
+
+        if (popupManager != null)
+            popupManager.ShowErrorPopup("Connection Problem", "The server did not answer. Please restart the game.", true);
+    }
+
+    private IEnumerator RetryFreeSpinAfterError()
+    {
+        yield return new WaitForSeconds(1f);
+        while (popupManager != null && popupManager.IsAnyPopupActive())
+        {
+            yield return null;
+        }
+
+        if (isInFreeSpins) RequestSpin();
+    }
+
     internal void OnSpinResultReceived(SpinResult result)
     {
+        if (currentState != GameState.Spinning)
+        {
+            Debug.LogWarning($"[Spin] Ignoring a result that arrived while the game was {currentState}.");
+            return;
+        }
+
+        Debug.Log($"[FreeSpin sync] clientInFree={isInFreeSpins} clientRemaining={freeSpinsRemaining} serverRemaining={(result.hasServerSpinsRemaining ? result.serverSpinsRemaining.ToString() : "none")} pomPom={result?.pomPom?.active} win={result?.winAmount}");
         lastResult = result;
         CurrentFreeGamesState = result?.freeGames;
 
@@ -396,8 +522,32 @@ public class GameManager : MonoBehaviour
         return map;
     }
 
+    /// <summary>
+    /// True when the client is in free spins but the server handled this spin as a
+    /// normal paid one: not a free spin, no remaining count, and no new trigger.
+    /// </summary>
+    private bool HasServerEndedFreeSpins(SpinResult result)
+    {
+        return isInFreeSpins &&
+            !result.isServerFreeSpin &&
+            !result.isFreeSpinActive &&
+            !result.hasServerSpinsRemaining &&
+            result.freeSpinData?.isTriggered != true;
+    }
+
     private void ApplyFreeGamesState(SpinResult result)
     {
+        if (HasServerEndedFreeSpins(result))
+        {
+            Debug.LogWarning($"[FreeSpin desync] The server ended the free spins with {freeSpinsRemaining} left on the client. Ending them after this spin.");
+
+            // ProcessSpinResult sees 0 remaining and opens the normal end screen.
+            // This spin was paid, so its win stays out of the free spins total.
+            freeSpinsRemaining = 0;
+            uiManager.UpdateFreeSpinCount(freeSpinsUsed, totalFreeSpinsAwarded);
+            return;
+        }
+
         ServerFreeGamesState state = result.freeGames;
 
         if (state != null)
@@ -445,6 +595,12 @@ public class GameManager : MonoBehaviour
         {
             uiManager.UpdateFreeSpinCount(freeSpinsUsed, totalFreeSpinsAwarded);
         }
+    }
+
+    internal bool ShouldPlayPomPomCelebration()
+    {
+        return isInFreeSpins && lastResult?.pomPom != null && lastResult.pomPom.active &&
+        lastResult.pomPom.totalMultiplier > 0 && lastResult.winAmount > 0;
     }
 
     private void ProcessSpinResult()
@@ -683,7 +839,7 @@ public class GameManager : MonoBehaviour
 
     private IEnumerator DelayBeforeNextFreeSpin()
     {
-        yield return new WaitForSeconds(0.3f);
+        yield return new WaitForSeconds(NextFreeSpinDelay);
 
         // Preserve the free-game presentation lock between rounds.
         while (uiManager.IsSpecialWinActive)
@@ -700,11 +856,15 @@ public class GameManager : MonoBehaviour
         isInFreeSpins = false;
         freeSpinsRemaining = 0;
         totalFreeSpinsAwarded = 0;
-        AudioManager.Instance?.PlayMainBg();
 
         uiManager.OnFreeSpinsEnded(totalRoundWin, totalSpinsUsed);
 
         currentState = GameState.Idle;
+    }
+
+    internal void ShowNormalReels()
+    {
+        slotView?.ReplacePomPomBadgesWithScatter();
     }
 
     internal void CompleteFreeSpinPresentation()
